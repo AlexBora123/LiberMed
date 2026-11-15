@@ -1,6 +1,7 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
 @layer components {
   .skeu-card {
     @apply rounded-2xl border border-slate-300 bg-gradient-to-b from-white to-slate-100
@@ -8,4 +9,26 @@
       dark:border-slate-700 dark:from-slate-800 dark:to-slate-900
       dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.08),0_12px_28px_-10px_rgba(0,0,0,0.9)];
   }
+
+  /* Stilul comun al iconițelor: contur rotunjit, fără umplere implicită */
+  .ico {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.75;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  /* Antetul și bara de jos rămân pe loc la schimbarea paginii */
+  .site-header {
+    view-transition-name: site-header;
+  }
+  .bottom-nav {
+    view-transition-name: bottom-nav;
+  }
+}
+
+/* Fade scurt între pagini (Chrome/Edge; celelalte browsere ignoră regula) */
+@view-transition {
+  navigation: auto;
 }
