@@ -1,0 +1,4002 @@
+﻿[
+    {
+        "question":  "Hormonii pot acționa:",
+        "answers":  [
+                        {
+                            "text":  "pe musculatura netedă a uterului gravid - oxitocina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în combinație cu proteinele, stimulând genele ce codifică mARN specific - hormonii steroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru a asigura expulzia laptelui - prolactina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul tubilor contorți proximali și distali - vasopresina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul receptorilor membranelor celulare - insulina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte referitoare la localizarea glandelor endocrine:",
+        "answers":  [
+                        {
+                            "text":  "capul pancreasului - concavitatea duodenală, posterior de stomac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gonadele - cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul - presternal, în mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza - depresiune a osului etmoid denumită sella turcica",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroida - anterior de trahee",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Adenozin monofosfatul ciclic se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "poate să intervină în activitatea metabolică celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi activat de aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează sinteza proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează sub acțiunea unor mesageri secundari cum ar fi adenilat ciclaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează anumite enzime",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția hormonală a nucleilor hipotalamici:",
+        "answers":  [
+                        {
+                            "text":  "este controlată în totalitate prin feed-back pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este reprezentată de hormoni peptidici ce traversează sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată sanguin de lobul posterior al hipofizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este reprezentată de hormoni ce controlează alte glande endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează pe musculatura netedă prin ambii hormoni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Oxitocina:",
+        "answers":  [
+                        {
+                            "text":  "acționează pe celule musculare multinucleate din uter și glandele mamare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de nuclei hipotalamici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producția laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură aminică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon glandulotrop care acționează pe glanda mamară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul antidiuretic:",
+        "answers":  [
+                        {
+                            "text":  "are structură peptidică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este stocat temporar în adenohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește presiunea sanguină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizat de nucleii supraoptic și paraventricular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cazul deficitului său, apare poliurie (producere excesivă de urină)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul de creștere uman (HGH):",
+        "answers":  [
+                        {
+                            "text":  "poate duce la îngroșarea oaselor, atunci când este în exces la adulți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce lipoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează ieșirea aminoacizilor din celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează sinteza proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are structură peptidică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul adrenocorticotrop (ACTH):",
+        "answers":  [
+                        {
+                            "text":  "este un hormon sterolic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producția unor hormoni derivați din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește rata metabolismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează pigmentarea pielii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează activitatea unor enzime membranare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Somatotropul (STH):",
+        "answers":  [
+                        {
+                            "text":  "este alcătuit din 191 aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează catabolismul proteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se combină cu proteine stimulând activitatea unor gene, după ce trece prin membrana celulelor țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează lipogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o sinteză modulată de hipotalamus prin neurohormoni eliberați în vasele sistemului port hipotalamo-hipofizar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prolactina:",
+        "answers":  [
+                        {
+                            "text":  "stimulează ejecția laptelui de către glanda mamară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o structură inelară complexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează prin mesageri secundari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon glicoproteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are sinteza controlată de hipotalamus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "FSH-ul:",
+        "answers":  [
+                        {
+                            "text":  "provine din colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură glicoproteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează spermatogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producția de testosteron",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "LH-ul:",
+        "answers":  [
+                        {
+                            "text":  "acționează asupra celulelor interstițiale testiculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea foliculilor ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură sterolică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producția de hormoni polipeptidici la nivelul corpului galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are producția stimulată de hormoni hipotalamici transportați prin tractul nervos hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Boala Graves se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "exoftalmie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea ratei metabolice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bradicardie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gușă hipofuncțională",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creștere în greutate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mixedemul se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "secreție scăzută de T\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea metabolismului bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea densității osoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stare de slăbiciune generalizată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tahicardie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acțiunile PTH-ului sunt:",
+        "answers":  [
+                        {
+                            "text":  "activarea osteoblastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorbția intestinală a unui ion ce intră în compoziția hidroxiapatitei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția tubulară renală a calciului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea densității osoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activarea intestinală a vitaminei D",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la pancreas sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "corpul și coada vin în raport superior cu artera splenică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capul vine în raport cu porțiunea terminală a ductului biliar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat posterior de vena splenică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat anterior de artera mezenterică superioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are localizare retroperitoneală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina:",
+        "answers":  [
+                        {
+                            "text":  "stimulează glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producția de corpi cetonici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă glicogenogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează pe receptori celulari specifici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată din 51 de aminoacizi asamblați într-un lanț proteic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucagonul:",
+        "answers":  [
+                        {
+                            "text":  "inhibă glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberat în condiții de inaniție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are nivelul plasmatic crescut postprandial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează gluconeogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon sterolic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Diabetul zaharat se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "poliurie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoză în urina finală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea în exces de molecule de acid beta-hidroxi-butiric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "posibilitatea apariției cetoacidozei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Asemănările dintre diabetul insipid și cel zaharat sunt:",
+        "answers":  [
+                        {
+                            "text":  "sunt consecința hiposecreției unor hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzația excesivă de sete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intensificarea diurezei osmotice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența dezechilibrelor acido-bazice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența hiperglicemiei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Boala Addison se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "hiperpigmentarea pielii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiperhidratare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreție de glucocorticoizi și mineralocorticoizi, hormoni cu structură aminică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipertensiune arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezechilibre ionice ale sodiului și potasiului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sindromul Cushing se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "deshidratare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "slăbiciune musculară generalizată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzația excesivă de sete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotensiune arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tulburări în metabolismul carbohidraților, proteinelor și lipidelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Estrogenii:",
+        "answers":  [
+                        {
+                            "text":  "sunt secretați ca urmare a acțiunii stimulatoare a TSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "influențează activitatea osteoclastică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "îngroașă mucoasa uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează sinteza de proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea caracterelor sexuale feminine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind timusul sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "dimensiunile sale scad cu vârsta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă timozine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă o serie de hormoni implicați în maturarea și dezvoltarea limfocitelor T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ localizat în mediastinul inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ localizat în fața sternului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testosteronul are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "este produs de celulele interstițiale ale testiculelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "induce, până la pubertate, maturarea spermatozoizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie, la pubertate, la coborârea testiculelor în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon sintetizat din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează, la fat, diferențierea țesuturilor specifice sexului masculin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind hormonul luteinizant sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "stimulează creșterea tubilor seminiferi testiculari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon trop adenohipofizar, a cărui eliberare este reglată de un hormon hipotalamic, numit hormonul de eliberare al gonadotropinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producția de estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează formarea corpului galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează maturarea foliculilor ovarieni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la hormonul adrenocorticotrop sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "scade rata metabolismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează ejecția laptelui de către glanda mamară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează numai asupra zonei corticale a glandei suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează depunerea glicogenului în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția de glucocorticoizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul tireotrop:",
+        "answers":  [
+                        {
+                            "text":  "este transportat prin sistemul port hipotalamo-hipofizar la adenohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează captarea iodului de către glanda tiroidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează dezvoltarea glandei tiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă secreția glandei tiroide, atunci când este secretat în exces",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "influențează și secreția de calcitonină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasopresina:",
+        "answers":  [
+                        {
+                            "text":  "hiposecreția sa determină senzație excesivă de sete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "provoacă vasoconstricție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretată de lobul posterior hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește reabsorbția apei în tubii colectori renali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină scăderea presiunii sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din afirmațiile referitoare la glanda corticosuprarenală sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "secretă hormoni ce contribuie la reglarea echilibrului mineral și energetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjoară complet medulara",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni cu acțiune complementară cu cea a sistemului nervos simpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce mineralocorticoizi a căror secreție este reglată de concentrația sanguină a electroliților",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce și hormoni steroizi care influențează caracterele sexuale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucocorticoizii:",
+        "answers":  [
+                        {
+                            "text":  "au rol antiinflamator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretați în exces produc boala Addison",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin feed-back negativ influențează activitatea adenohipofizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "favorizează degradarea proteinelor în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează glicogenogeneza hepatică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Parathormonul:",
+        "answers":  [
+                        {
+                            "text":  "influențează absorbția calciului la nivelul mucoasei intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat de cele patru glande parotide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretat în exces produce deformări și scăderea densității oaselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat în funcție de nivelul calcemiei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină hipocalcemie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Efectele hormonilor produși de glanda tiroidă sunt:",
+        "answers":  [
+                        {
+                            "text":  "scăderea ratei metabolismului bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea cantității de oxigen consumată de celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea cantității de căldură produsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea maturării sistemului nervos la tineri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimularea creșterii osoase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele glande prezintă atât secreție exocrină cât și endocrină?",
+        "answers":  [
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "paratiroidele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipofiza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele glande prezintă doar secreție endocrină?",
+        "answers":  [
+                        {
+                            "text":  "ovarul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testiculul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epifiza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "paratiroidele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele trăsături nu caracterizează glanda hipofiză?",
+        "answers":  [
+                        {
+                            "text":  "prezintă în componența sa doi lobi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizată imediat înaintea chiasmei optice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată în partea inferioară a encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizată într-o depresiune a osului etmoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă în componența sa trei lobi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina are următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "stimulează glicogenogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează lipazele din sucul pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de celulele beta ale insulelor Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează pătrunderea glucozei din sânge în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează gluconeogeneza hepatică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "hormonul luteinizant este un glicolipid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrina este un hormon cu structură peptidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxina provine din aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii peptidici sunt alcătuiți din lanțuri scurte de aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii steroidieni provin din colesterol",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la glanda pineală sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "produce hormoni care nu influențează activitatea gonadelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conectată cu unele componente ale diencefalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în șaua turcească a osului sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin secreția de melatonină intervine în reglarea ritmului nictemeral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în peretele ventricului III",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte dintre hormonii non-steroidieni tropi și activitatea lor asupra altor glande endocrine:",
+        "answers":  [
+                        {
+                            "text":  "adrenocorticotropul - stimulează secreția de glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina - stimulează contracția mușchiului uterin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactina - stimulează secreția lactată la nivelul glandei mamare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul luteinizant - stimulează funcția endocrină a testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina - determină scăderea glicemiei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele repere anatomice privind glandele endocrine sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "tiroida este situată anterior față de laringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele suprarenale sunt localizate la polul inferior al rinichiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul este situat inferior față de trunchiul celiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "paratiroidele sunt localizate pe fața anterioară a tiroidei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epifiza este situată în peretele superior al ventriculului IV",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un hormon paracrin acționează asupra:",
+        "answers":  [
+                        {
+                            "text":  "asupra unor celule țintă situate în vecinătatea celulei care l-a produs",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asupra adenohipofizei, după ce a străbătut sistemul port hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asupra glandelor mamare, determinând eliberarea laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la distanță, asupra unor celule țintă din alte glande endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulei care l-a secretat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipotalamusul este conectat cu hipofiza prin:",
+        "answers":  [
+                        {
+                            "text":  "vase sanguine care pornesc din nucleul paraventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axoni ai neuronilor din nucleul supraoptic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "infundibul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre nervoase ale unor neuroni hipotalamici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați hormonii tropi:",
+        "answers":  [
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ACTH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "FSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii hormoni acționează asupra glandelor mamare?",
+        "answers":  [
+                        {
+                            "text":  "prolactina - stimulează producerea laptelui în perioada sarcinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogenii - determină eliberarea laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GnRH - prin stimularea secreției de FSH și LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un hormon proteic - responsabil de secreția de lapte după naștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina - stimulează ejecția laptelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "AMP-ul ciclic:",
+        "answers":  [
+                        {
+                            "text":  "provine din transformarea ADP-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sintetizat în celulele țintă sub acțiunea unei enzime de la nivelul membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un mesager secundar produs din adenozin trifosfat prin intervenția adenilat ciclazei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este produs din ATP prin acțiunea adenilat kinazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un mesager primar utilizat de hormonii proteici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tiroxina:",
+        "answers":  [
+                        {
+                            "text":  "are efecte asupra vaselor sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervine în scăderea numărului de receptori de la nivelul vaselor sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon cu structură aminică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește rata metabolismului bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretată de tiroidă sub acțiunea TSH",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind insulele Langerhans:",
+        "answers":  [
+                        {
+                            "text":  "secretă insulină la nivelul celulelor beta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc, la nivelul celulelor alfa, glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin celule alfa și beta care sintetizează enzime digestive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt mai numeroase decât structurile exocrine ale pancreasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă exclusiv hormoni hipoglicemianți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina are următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "gluconeogeneza din aminoacizi și moleculele lipidice acide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ieșirea glucozei din celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza hepatică de glicogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipoglicemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenoliza hepatică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glanda corticosuprarenală secretă:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormon adrenocorticotrop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mineralocorticoizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Aldosteronul:",
+        "answers":  [
+                        {
+                            "text":  "este un hormon corticosuprarenalian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are efect vasoconstrictor și antiinflamator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine în homeostazia electroliților corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează concentrația sanguină a ionilor de Na\u003csup\u003e+\u003c/sup\u003e și K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon steroidian",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii steroizi:",
+        "answers":  [
+                        {
+                            "text":  "acționează prin intermediul mesagerilor secundari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizonul are o structură inelară, complexă, alcătuită din carbon și hidrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează după fixarea pe receptori membranari din membrana celulei țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează prin intermediul unor receptori intracitoplasmatici din citoplasma celulei țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină modificări ale metabolismului celulelor țintă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la hormonii non-steroidieni:",
+        "answers":  [
+                        {
+                            "text":  "tiroxina este un hormon aminic derivat din aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot acționa prin intermediul adenilatciclazei situate la nivelul membranei celulelor țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteronul reglează concentrația de sodiu și potasiu din sânge și fluidele corporale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii gonadotropi sunt glicoproteine care acționează ca mesageri primari pe celulele țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucocorticoizii au rol antiinflamator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte cu privire la efectele hormonilor asupra metabolismului proteic:",
+        "answers":  [
+                        {
+                            "text":  "hormonul somatotrop stimulează transportul activ al aminoacizilor în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroxina influențează sinteza de proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalina produce glicogenoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogenii stimulează creșterea depozitelor de proteine din țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagonul promovează formarea glucozei din aminoacizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte cu privire la efectele metabolice ale hormonilor:",
+        "answers":  [
+                        {
+                            "text":  "glucagonul produce glicogenoliză și gluconeogeneză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul melanocitostimulator controlează pigmentarea pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testosteronul stimulează sinteza de proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul adrenocorticotrop stimulează eliberarea acizilor grași din depozite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul somatotrop în exces produce și creșterea exagerată a țesuturilor moi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte cu privire la efectele hormonilor pe aparatul cardiovascular:",
+        "answers":  [
+                        {
+                            "text":  "hormonul luteinizant stimulează formarea corpului galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostaglandinele produc contracția țesutului muscular neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactina stimulează producerea laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii tiroidieni cresc numărul de receptori din vasele sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul antidiuretic și glucocorticoizii produc vasoconstricție",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormonii secretați de glandele endocrine situate la nivelul abdomenului se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "melatonina influențează ritmul nictemeral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul produce timozine cu rol în maturarea limfocitelor T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteronul acționează pe tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretina influențează diferite procese digestive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calcitonina scade calcemia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați efectele hormonilor pe metabolismul lipidic:",
+        "answers":  [
+                        {
+                            "text":  "tiroxina stimulează eliberarea acizilor grași din depozite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina inhibă lipazele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul adrenocorticotrop crește rata metabolismului energetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina produce eliberarea acizilor grași din țesutul adipos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni cresc rata metabolismului bazal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte cu privire la efectele hormonilor pe oase:",
+        "answers":  [
+                        {
+                            "text":  "un hormon tiroidian stimulează creșterea osoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o proteină cu 191 de aminoacizi produsă de hipofiza anterioară inhibă dezvoltarea scheletului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parathormonul stimulează activarea osteoblastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteronul reglează echilibrul sodiului și al electroliților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calcitonina depune calciul în oase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați efectele hormonilor pe metabolismul glucidic:",
+        "answers":  [
+                        {
+                            "text":  "hormonii tiroidieni stimulează activitatea enzimelor asociate cu metabolismul glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH produce mobilizarea grăsimilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucocorticoizii au efecte și pe metabolismul glucidic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina favorizează pătrunderea glucozei în celule numai la nivel hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagonul stimulează gluconeogeneza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "anabolismul se desfășoară cu consum de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metabolismul include reacții de oxidare care presupun cedarea de electroni sau eliminarea unui atom de hidrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "catabolismul include glicoliza, ciclul Krebs și glicogenogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atât anabolismul cât și catabolismul presupun reacții mediate de enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adenozin trifosfatul conține adenină, riboză și trei grupuri sulfat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În caz de hiperglicemie au loc următoarele procese:",
+        "answers":  [
+                        {
+                            "text":  "secreția de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția de insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Chilomicronii:",
+        "answers":  [
+                        {
+                            "text":  "sunt metabolizați și în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin acizi grași cu lanț scurt de atomi de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt absorbiți din intestin direct în capilarele sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajung din celulele intestinale în capilarele limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează la nivelul celulelor mucoasei intestinale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Creșterea glicemiei se realizează prin:",
+        "answers":  [
+                        {
+                            "text":  "glicogenoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreție de insulină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele lipoproteine conțin cea mai mare cantitate de colesterol?",
+        "answers":  [
+                        {
+                            "text":  "LDL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "HDL și VLDL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "VLDL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LDL și VLDL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "HDL",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "prin gluconeogeneză, unii aminoacizi, glicerolul sau acidul lactic pot fi convertiți în glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpii cetonici sunt sintetizați pe parcursul anabolismului lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin glicoliză, din glucoză se formează acid piruvic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași esențiali trebuie să fie obținuți prin dietă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin beta-oxidare, acizii grași sunt convertiți în acetil-CoA la nivel mitocondrial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la metabolismul proteinelor:",
+        "answers":  [
+                        {
+                            "text":  "estrogenii favorizează degradarea proteinelor și creșterea depozitelor proteice în țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin transaminare pot fi sintetizați hepatic aminoacizi ne-esențiali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "catabolismul proteic este favorizat de glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anabolismul proteic este stimulat de testosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin dezaminare oxidativă se formează amoniac",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la metabolismul mineralelor se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "potasiul este principalul cation extracelular, participând la transmiterea impulsurilor nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cobaltul participă la hematopoieză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sulful intră în structura acizilor grași și a melaninei din stratul pigmentar al retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manganul este un activator enzimatic și participă la ciclul ureei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosforul și calciul intervin în formarea dinților și a oaselor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În drumul său spre ficat, un chilomicron absorbit la nivelul jejunului străbate următoarele vase, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "venei cave superioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductului limfatic drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trunchiului celiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductului toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venei porte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la termoreglare:",
+        "answers":  [
+                        {
+                            "text":  "prin radiație, căldura se pierde sub formă de radiații ultraviolete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pierderea de căldură se realizează prin radiație, evaporare, conducție și convecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii termici periferici detectează modificări ale temperaturii sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este controlată de hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la pierderea de căldură participă vasodilatația și transpirația",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate:",
+        "answers":  [
+                        {
+                            "text":  "enzimele pot cataliza atât procese anabolice, cât și procese catabolice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza trece din enterocit în sânge fără consum de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza trece din lumenul intestinal în enterocit prin transport activ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în catabolism, reacțiile chimice diverg de la căile metabolice principale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoza trece din enterocit direct în sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul glucidic sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "glicogenul este forma de depozit a glucozei în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicemia scade consecutiv stimulării procesului de gluconeogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru a putea fi transportați la celule, o mare parte din acizii grași sunt legați de albumină în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul de receptori membranari pentru insulină scade în diabetul zaharat de tip 2",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gluconeogeneza se realizează pornind doar de la aminoacizi care sunt transformați în glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul lipidic sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "glicerolul se poate transforma în glucoză prin procesul de gluconeogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în condiții normale, corpii cetonici sunt convertiți rapid în acetil-CoA",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "chilomicronii conțin acizi grași, colesterol, fosfolipide și proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "beta-oxidarea are loc la nivelul mitocondriilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipazele se găsesc atât în ficat cât și în țesutul adipos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul proteic sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "glucocorticoizii sunt hormoni catabolizanți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rata metabolismului bazai este consumul de energie pe unitatea de timp și pe kilogram corp în condiții bazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina stimulează eliberarea acizilor grași din țesutul adipos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii pot fi metabolizați în ficat prin 2 procese: transaminare și dezaminare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul are rol în sinteza de proteine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul lipidic sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "pH-ul sângelui este crescut în coma diabetică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acizi grași sunt metabolizați în mitocondrii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele de acetil-CoA rezultate din catabolismul lipidic se pot combina între ele formând acidul acetoacetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din procesul de beta-oxidare rezultă acetil-CoA",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza se transformă în glicogen prin 2 etape succesive",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul energetic sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "pentru măsurarea indirectă a producției de căldură a organismului se folosește calorimetrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "consumul energetic al organismului este direct proporțional cu căldura produsă de organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rata metabolică este mai mică după un prânz bogat în proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin măsurarea ratei consumului de oxigen de către organism se apreciază producția de căldură a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bărbații au o rată a metabolismului bazal mai mică decât femeile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reglarea temperaturii corporale sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "convecția este un mecanism de încălzire al corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii, prin contracție, conservă căldura în organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotalamusul primește aferențe atât de la receptorii termici centrali cât și de la cei periferici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "radiația este un proces prin care energia este transferată de la un atom la altul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perspirația folosește evaporarea ca mecanism de pierdere de căldură din organism",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre lipoproteine sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "LDL transportă colesterolul de la ficat la celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LDL conțin predominant proteine în structura lor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o concentrație mare de HDL este asociată cu nivele sanguine scăzute de colesterol și trigliceride",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "HDL au un conținut mai mare de colesterol decât VLDL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "VLDL conțin predominant trigliceride în structura lor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "la vegetarieni pot lipsi din organism unii aminoacizi esențiali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ureea formată în ficat poate fi eliminată atât prin urină cât și prin transpirație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin dezaminarea aminoacizilor se obține un produs care, ulterior, fiind utilizat în respirația celulară, poate furniza energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezaminaza este o enzimă esențială pentru formarea amoniacului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii esențiali pot fi sintetizați în ficat prin procesul de transaminare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind catabolismul:",
+        "answers":  [
+                        {
+                            "text":  "rezultă molecule mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacțiile diverg de la căile metabolice principale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "necesită energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mediat de enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează molecule mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind anabolismul sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "eliberează energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă molecule mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacțiile converg spre căile metabolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sintetizează molecule complexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprinde reacțiile prin care se sintetizează trigliceridele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind metabolismul glucidelor:",
+        "answers":  [
+                        {
+                            "text":  "se desfășoară în patru etape succesive: glicoliza, lanțul transportor de electroni, ciclul Krebs și chemiosmoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "respirația celulară se desfășoară în citoplasmă și mitocondrii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în procesul glicolizei se produce acid piruvic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în procesul respirației celulare se eliberează dioxid de carbon și apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "chemiosmoza furnizează energie pentru sinteza ATP-ului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glicogenogeneza:",
+        "answers":  [
+                        {
+                            "text":  "este un proces stimulat de insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă sinteza de glicogen când nivelul glicemiei este scăzut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă procesul de stocare a glucozei la nivelul ficatului sub acțiunea glucagonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un proces care se realizează în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă procesul de formare a glicogenului din aminoacizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind glicemia sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "scade sub influența hormonilor secretați în insulele Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când valoarea ei crește, se stimulează glicogenogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește prin stimularea gluconeogenezei și glicogenolizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește postprandial și în inaniție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește în urma absorbției intestinale a glucozei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Gluconeogeneza reprezintă:",
+        "answers":  [
+                        {
+                            "text":  "sinteza moleculei de glucoză din glicogen, în cazul scăderii aportului de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o sursă de glucoză în condiții de post alimentar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un proces stimulat în ficat de către insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un proces de sinteză a glucozei și din acid lactic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un proces complex stimulat de glucagon",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mecanismele de reglare ale metabolismului lipidic presupun:",
+        "answers":  [
+                        {
+                            "text":  "stimularea depunerii lipidelor în depozite de către adrenalină și noradrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea eliberării acizilor grași din țesutul adipos de către hormonul de creștere și glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimularea eliberării acizilor grași din țesutul adipos de către insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea lipazelor de către insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prevenirea degradării lipidelor de către tiroxină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind metabolismul lipidelor:",
+        "answers":  [
+                        {
+                            "text":  "o dietă săracă în lipide și bogată în glucide poate să producă cetoacidoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "beta-oxidarea acizilor grași are loc în mitocondria celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicerolul rezultat din descompunerea lipidelor este convertit în dihidroxi-aceton-fosfat (DHAP)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excesul de corpi cetonici scade pH-ul corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipogeneza reprezintă procesul de formare de trigliceride din glucide și aminoacizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mecanismele de reglare ale metabolismului proteic constau în:",
+        "answers":  [
+                        {
+                            "text":  "stimularea transportului activ al aminoacizilor în celule: hormonul de creștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea depozitelor de proteine din țesuturi: estrogenii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea ratei metabolismului celular și influențarea sintezei proteice: tiroxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimularea sintezei proteice: testosteronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimularea degradării proteinelor în celule: glucocorticoizii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "rata metabolismului bazal este crescută în cazul temperaturii scăzute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calorimetria este o metodă prin care se poate determina indirect producția de căldură a corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii tiroidieni cresc rata metabolismului bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conducția reprezintă procesul prin care energia este transferată de la un atom la altul în urma contactului direct dintre două obiecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "convecția apare când moleculele de aer ating corpul și primesc căldura prin conducție",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lipoliza, cu eliberarea acizilor grași din țesutul adipos, este produsă de:",
+        "answers":  [
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Degradarea intracelulară a proteinelor este determinată de:",
+        "answers":  [
+                        {
+                            "text":  "testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre efectele glucagonului se numără:",
+        "answers":  [
+                        {
+                            "text":  "lipogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolism proteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "posibilitatea de transformare a tuturor aminoacizilor în glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul ficatului se pot produce următoarele procese metabolice:",
+        "answers":  [
+                        {
+                            "text":  "glicogenogeneză sub acțiunea epinefrinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "catabolism proteic prin HGH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezaminarea aminoacizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formare de uree din amoniac și H\u003csub\u003e2\u003c/sub\u003eO",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneză sub acțiunea insulinei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre metabolism sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "în deficitul de insulină se poate forma o cantitate mare de corpi cetonici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dintre lipoproteine, HDL-urile conțin o cantitate predominantă de trigliceride",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicerolul se poate forma din compuși formați pe parcursul glicolizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dihidroxi-aceton-fosfatul rezultat din glicerol se poate transforma în glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în inaniție crește eliberarea de insulină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Postprandial (în starea de absorbție) se produc:",
+        "answers":  [
+                        {
+                            "text":  "scăderea insulinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea fracției insulină/glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea glucagonului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea glucagonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea insulinei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sub acțiunea substanțelor pirogene pot să apară:",
+        "answers":  [
+                        {
+                            "text":  "vasodilatația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frisonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasoconstricția",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "setarea termostatului hipotalamic la temperaturi mai joase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transpirația",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la minerale sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "manganul participă la ciclul ureei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fierul este component al citocromilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprul face parte din structura unor aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosforul este component al acizilor nucleici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cobaltul este component al vitaminei B\u003csub\u003e1\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la lipoproteine nu sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "LDL transportă colesterol de la ficat la celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LDL conține cel mai mare procent de proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "VLDL conține predominant trigliceride",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un nivel ridicat de LDL se asociază cu un risc mai scăzut de boală coronariană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația mică de HDL crește riscul de boală coronariană",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre metabolism sunt false:",
+        "answers":  [
+                        {
+                            "text":  "prin decarboxilarea aminoacizilor se formează un compus care se regăsește în secvența metabolică a glicolizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în ficat, prin transaminare, se formează aminoacizi ne-esențiali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin beta-oxidarea acizilor grași se formează fragmente de acetil-CoA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melatonina este un aminoacid esențial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul lactic se poate transforma în glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Molecula de Acetil-CoA poate fi implicată în:",
+        "answers":  [
+                        {
+                            "text":  "ciclul Krebs, ca substrat de degradare, în acest proces eliberându-se CO\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "degradarea glucozei sau a glicerolului, constituind rezultatul acestor procese",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul Krebs, ca sursă de energie, determinând formarea a 4 molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conversia în corpi cetonici - acetonă și acid beta-hidroxi-butiric - ce determină cetoacidoza diabeticului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procese de sinteză de acizi grași sub acțiunea enzimelor hepatice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Starea postprandială este caracterizată prin:",
+        "answers":  [
+                        {
+                            "text":  "utilizarea intracelulară a glucozei ca sursă energetică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transformarea excesului de glucoză în glicogen și lipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivel crescut de glucoză care, sub influența insulinei, va pătrunde în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinteză de proteine din aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procese metabolice care se desfășoară sub acțiunea insulinei și a glucagonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Metabolismul lipidic implică:",
+        "answers":  [
+                        {
+                            "text":  "metabolizarea hepatică a lipidelor, independent de cantitatea de lipide ingerate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "beta-oxidarea, prin care se eliberează 129 molecule de ATP dintr-un acid gras cu 16 atomi de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metabolizarea chilomicronilor - compuși rezultați din combinarea lipidelor cu proteine în interiorul enterocitului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transformarea trigliceridelor în acizi grași liberi și glicerol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul intracelular al diferitelor fracțiuni lipidice, prin combinarea lor cu albumina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pierderea căldurii corpului se produce prin:",
+        "answers":  [
+                        {
+                            "text":  "convecție - încălzirea moleculelor de aer aflate în contact cu corpul și care sunt înlocuite constant cu alte molecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "evaporare - sub formă de transfer energetic către moleculele de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "evaporare - sub formă de transpirație și inspirație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiație - sub formă de radiații ionice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conducție - transfer energetic între suprafața corpului și obiecte, aer, apă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reacțiile metabolice sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "reacțiile catabolice se produc cu consum energetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacțiile anabolice duc la formarea de molecule complexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reacția de reducere substratul devine oxidat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxidarea poate implica și eliminarea unui atom de hidrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reacția de oxidare substratul cedează electroni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte dintre minerale și rolul lor:",
+        "answers":  [
+                        {
+                            "text":  "magneziul - important pentru funcția nervilor și a celulelor musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "manganul - activator hormonal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fierul - component al citocromilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sulful - în structura unor vitamine și a melaninei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zincul - constituent enzimatic și al citocromilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Transportul lipidelor în plasmă este asigurat de:",
+        "answers":  [
+                        {
+                            "text":  "HDL ce conțin 20% colesterol și 5% trigliceride",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipoproteine cu densitate mare ce conțin 50% colesterol și 50% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "combinarea cu proteinele, pentru a putea fi eliminate din limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "combinarea acizilor grași cu fibrinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipoproteine cu densitate foarte mică ce conțin 60% trigliceride",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Metabolismul glucozei implică:",
+        "answers":  [
+                        {
+                            "text":  "utilizarea monozaharidelor absorbite intestinal și transportate la ficat prin vena portă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "polimerizarea glucozei prin glicogenoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intrarea glucozei în celulă sub acțiunea insulinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul glucozei spre toate celulele corpului pentru a fi utilizate în respirația celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicoliza, care este prima etapă a respirației celulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rata metabolismului bazal sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este mai accentuată în perioada copilăriei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "variază în funcție de activitatea hormonală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se măsoară în condiții postabsorbtive pentru a elimina cât mai multe variabile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este ușor mai crescută la sexul feminin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă consumul energetic pentru întreținerea funcțiilor metabolice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracteristicile proceselor anabolice sunt următoarele:",
+        "answers":  [
+                        {
+                            "text":  "sunt mediate de enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacțiile converg către căile metabolice principale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duc la formarea de glicogen, trigliceride și proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină formarea de molecule mici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se produc cu consum de energie degajată de ATP",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Starea de post prelungit este caracterizată prin:",
+        "answers":  [
+                        {
+                            "text":  "glicemie menținută homeostatic prin intervenția hormonului sintetizat de celulele beta ale insulelor Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "economisirea glucozei pentru a fi utilizată ca sursă energetică de sistemul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "utilizarea lipidelor ca sursă principală de energie pentru organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea secreției de insulină și glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transformarea hepatică a unor aminoacizi în glucoză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Catabolismul proteic implică:",
+        "answers":  [
+                        {
+                            "text":  "acțiunea glucocorticoizilor, care stimulează procesul de degradare proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acțiunea STH, care favorizează degradarea aminoacizilor în celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacții de degradare proteică sub acțiunea hormonilor sexuali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezaminarea urmată de formarea ureei ce va fi eliminată renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea de compuși intermediari ai glicolizei sau ai ciclului Krebs, utilizabili energetic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La reglarea temperaturii corpului participă:",
+        "answers":  [
+                        {
+                            "text":  "receptorii centrali din hipotalamus și măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanțele pirogene eliberate în reacții alergice sau inflamații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii periferici din abdomen și alte structuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrul termoreglator din hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesele de transpirație și vasodilatație care duc la creșterea temperaturii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acizii grași pot participa la:",
+        "answers":  [
+                        {
+                            "text":  "transformarea în corpi cetonici prin intermediul acetil-CoA",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transformarea într-un acid gras esențial, sub acțiunea enzimelor hepatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportul plasmatic, prin combinare cu albumina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "descompunere până la stadiul de dihidroxi-aceton-fosfat, compus intermediar al glicolizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradarea intracelulară prin betaoxidare cu formarea a 38 molecule de ATP",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesele catabolice sunt caracterizate prin:",
+        "answers":  [
+                        {
+                            "text":  "reacții ce converg spre căile metabolice principale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "degradarea moleculelor mici până la forme excretabile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacții ce se derulează prin glicoliză, ciclul Krebs, transportul de electroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacții ce nu necesită intervenția enzimatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberarea de energie ce poate fi depozitată sub formă de fosfocreatină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cetoacidoza:",
+        "answers":  [
+                        {
+                            "text":  "este favorizată de dieta bogată în glucide și săracă în lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune creșterea acidității corpului, cu risc de comă diabetică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate să apară în condiții de înfometare, datorită aportului scăzut de glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este evitată la persoana sănătoasă, prin convertirea corpilor cetonici în acetil-CoA",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este determinată de creșterea corpilor cetonici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele procese metabolice implică glucoza:",
+        "answers":  [
+                        {
+                            "text":  "descompunerea trigliceridelor în acizi grași și glicerol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza de glucoză din anumiți aminoacizi, glicerol sau acid lactic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezaminarea hepatică a aminoacizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea acidului piruvic dintr-o moleculă de glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinteza și depozitarea de glicogen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lipidele sunt implicate în:",
+        "answers":  [
+                        {
+                            "text":  "reducerea fluidității membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depozitarea în țesutul adipos a trigliceridelor recombinate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "descompunerea trigliceridelor cu formare de ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezvoltarea riscului pentru boli coronariene, mai ales dacă sunt transportate în plasmă în cantități mari sub formă de LDL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbția hepatică și musculară a chilomicronilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Moleculele esențiale sunt:",
+        "answers":  [
+                        {
+                            "text":  "molecule care se sintetizează la nivel hepatic, sub acțiunea enzimelor hepatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "molecule care nu sunt degradate niciodată, ci se păstrează ca atare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizi ce se găsesc în proteinele complete de origine animală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "molecule de aminoacizi sau acizi grași al căror aport este asigurat alimentar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizi grași ca acidul linolenic, linoleic și arahidonic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mineralele din organism participă la:",
+        "answers":  [
+                        {
+                            "text":  "participarea tuturor mineralelor în transportul de electroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea presiunii osmotice a fluidelor corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea unor procese din organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asistarea activității unor enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea normală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte referitoare la hormonii steroidieni:",
+        "answers":  [
+                        {
+                            "text":  "se combină cu proteine intracitoplasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intensifică activitatea unor enzime membranare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trec cu ușurință prin membrana celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează intracelular prin intermediul mesagerilor secundari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt liposolubili",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii steroidieni:",
+        "answers":  [
+                        {
+                            "text":  "au rol în dezvoltarea caracterelor sexuale, prin FSH și LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează concentrația de electroliți din sânge, prin mineralocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea caracterelor sexuale feminine, prin estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează concentrația de sodiu și potasiu, prin ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au efecte asupra metabolismului carbohidraților, proteinelor și lipidelor, prin glucocorticoizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În reacția „fight or flight” intervin:",
+        "answers":  [
+                        {
+                            "text":  "corticala glandelor suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medulara glandelor suprarenale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul nervos simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "norepinefrina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați glandele endocrine cu localizare la nivelul gâtului:",
+        "answers":  [
+                        {
+                            "text":  "paratiroidele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epifiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroida",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipofiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre acțiunile vasopresinei se numără:",
+        "answers":  [
+                        {
+                            "text":  "creșterea presiunii arteriale prin stimularea reabsorbției de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea metabolismului mineral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea volumului sanguin prin creșterea reabsorbției de sodiu, urmată de reabsorbția de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea reabsorbției apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasoconstricția",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la STH:",
+        "answers":  [
+                        {
+                            "text":  "promovează sinteza proteică și stocarea grăsimilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon trop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția sa este reglată în funcție de nivelul său sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează intracelular prin intermediul mesagerilor secundari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii stimulatori eliberați de hipotalamus nu au nicio influență asupra secreției de STH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În homeostazia calciului în organism:",
+        "answers":  [
+                        {
+                            "text":  "PTH-ul stimulează activitatea osteoclastelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parathormonul stimulează direct absorbția intestinală a calciului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calcitonina și parathormonul au acțiuni antagonice în reglarea concentrației calciului în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D reglează absorbția intestinală a calciului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calcitonina crește depunerea calciului în oase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina:",
+        "answers":  [
+                        {
+                            "text":  "stimulează pătrunderea glucozei în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează glicogenogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează gluconeogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scade nivelul sanguin al glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon peptidic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul:",
+        "answers":  [
+                        {
+                            "text":  "este un organ limfoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este absent la adolescenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în maturarea limfocitelor T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat cervical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este și o glandă endocrină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați hormonii peptidici:",
+        "answers":  [
+                        {
+                            "text":  "hormonul antidiuretic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii hormoni sunt proteici?",
+        "answers":  [
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ADH-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "somatotropul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul antidiuretic:",
+        "answers":  [
+                        {
+                            "text":  "este secretat de neurohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină creșterea presiunii arteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce diabet zaharat când secreția sa este scăzută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează asupra tubilor colectori renali stimulând reabsorbția apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon proteic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul somatotrop:",
+        "answers":  [
+                        {
+                            "text":  "este sintetizat de nucleii hipotalamici supraoptic și paraventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cauzează acromegalia atunci când este în exces în copilărie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "promovează sinteza proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină apariția nanismului în caz de deficit în copilărie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează lipogeneza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul adrenocorticotrop:",
+        "answers":  [
+                        {
+                            "text":  "scade rata metabolismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează creșterea organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în pigmentarea pielii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează pe zona corticală a glandei suprarenale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția hormonilor glucocorticoizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "FSH-ul:",
+        "answers":  [
+                        {
+                            "text":  "stimulează producerea de testosteron la nivel testicular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producerea spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "induce secreția de estrogeni și progesteron de către corpul galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea foliculilor ovarieni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În boala Graves apar următoarele simptome:",
+        "answers":  [
+                        {
+                            "text":  "puls accelerat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsă de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apetit crescut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea calciului în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea ratei metabolice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mixedemul are următoarele simptome:",
+        "answers":  [
+                        {
+                            "text":  "accelerarea pulsului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea în greutate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea depunerii calciului în oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "slăbiciune generalizată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apetit crescut",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Parathormonul:",
+        "answers":  [
+                        {
+                            "text":  "reglează activitatea osteoclastelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează creșterea osoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează activarea renală a vitaminei D",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce deformări și scăderea densității osoase atunci când este secretat în exces",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "influențează reabsorbția calciului în glomerulii renali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În sindromul Cushing apar următoarele simptome:",
+        "answers":  [
+                        {
+                            "text":  "hipertensiune arterială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "umflarea feței",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezechilibru al sodiului și potasiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ten închis la culoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "slăbiciune musculară generalizată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii hipofizari au următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "ACTH stimulează depunerea glicogenului în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "TSH stimulează direct creșterea organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH stimulează formarea corpului galben, producția de progesteron în ovare și de testosteron în testicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactina stimulează producția și ejecția laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH stimulează creșterea foliculilor și a tubilor seminiferi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Calcitonina:",
+        "answers":  [
+                        {
+                            "text":  "crește depunerea de Ca în oase și concentrația sanguină a Ca",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon secretat de paratiroide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează creșterea osoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade densitatea osoasă atunci când este secretată în exces",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are efecte opuse parathormonului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Parathormonul:",
+        "answers":  [
+                        {
+                            "text":  "în exces, duce la deformări ale oaselor și la scăderea densității osoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește concentrația sanguină a Ca, având efect antagonist calcitoninei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivel renal inhibă activarea vitaminei D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este hormonul secretat de paratiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează resorbția osoasă și activitatea osteoclastelor ca și calcitonina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina:",
+        "answers":  [
+                        {
+                            "text":  "este hormon hiperglicemiant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon eliberat postprandial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează pătrunderea glucozei în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon proteic secretat de celulele beta ale insulelor Langerhans",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsa acestui hormon duce la apariția diabetului insipid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucagonul:",
+        "answers":  [
+                        {
+                            "text":  "este secretat de celulele alfa și beta ale insulelor Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon care crește glicemia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește nivelul plasmatic al glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliberat în lipsa aportului alimentar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon hipoglicemiant",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipo- sau hipersecrețiile hormonale produc următoarele afecțiuni:",
+        "answers":  [
+                        {
+                            "text":  "boala Cushing - hipersecreție de glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "boala Addison - hiposecreție de catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Graves - hipersecreție de parathormon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mixedem - hiposecreție de tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gușa exoftalmică - scăderea secreției de T\u003csub\u003e3\u003c/sub\u003e și T\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul glucidic sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "insulina crește afinitatea transportorului membranar pentru glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsa răspunsului la insulină la nivel celular duce la apariția diabetului zaharat de tip II",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalina facilitează degradarea glicogenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagonul intensifică glicogenoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagonul facilitează reacțiile metabolice de degradare a glucozei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre hormonii steroidieni fac parte:",
+        "answers":  [
+                        {
+                            "text":  "prostaglandinele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "progesteronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucagonul:",
+        "answers":  [
+                        {
+                            "text":  "este un antagonist al insulinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește nivelul de acizi grași în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "îndepărtează glucoza din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează gluconeogeneza hepatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează sinteza de glicogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii non-steroidieni:",
+        "answers":  [
+                        {
+                            "text":  "acționează ca mesageri primari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc activitatea unor enzime membranare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se dizolvă în fosfolipide și trec cu ușurință prin membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alcătuiți exclusiv din atomi de carbon și hidrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se leagă de receptori de pe membrana celulelor țintă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii neurohipofizari:",
+        "answers":  [
+                        {
+                            "text":  "oxitocina stimulează contracțiile uterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sintetizați de neurohipofiză ca răspuns la stimuli veniți de la neuronii hipotalamici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sintetizați de unii nuclei hipotalamici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactina stimulează sinteza laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH-ul crește permeabilitatea membranei celulelor din peretele tubului contort proximal al nefronului și este reabsorbită mai multă apă din filtratul glomerular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la temperatura corpului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este menținută și prin ingerarea alimentelor cu efect termic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi influențată de impulsuri provenite de la receptori termici localizați în organele abdominale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este reglată mai eficient la bărbați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi influențată de conducție, procesul de pierdere a căldurii corporale sub forma radiațiilor infraroșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este reglată și cu ajutorul calcitoninei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii adenohipofizari:",
+        "answers":  [
+                        {
+                            "text":  "la adult, deficitul de STH produce acromegalia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la femei, FSH-ul stimulează activitatea corpului galben preovulator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbați, LH-ul stimulează producerea testosteronului în testicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "TSH-ul stimulează producerea tiroxinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinteza lor este controlată de hipotalamus, prin intermediul unor hormoni stimulatori sau inhibitori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "vitamina K este stocată la nivel hepatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina B\u003csub\u003e12\u003c/sub\u003e este absorbită în intestinul subțire în prezența factorului intrinsec",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D este activată la nivel renal de către calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina A este absorbită mai ușor în prezența bilei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D este secretată în intestin datorită activității sărurilor biliare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonul adrenocorticotrop:",
+        "answers":  [
+                        {
+                            "text":  "crește rata metabolismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producerea cortizolului la nivelul glandei corticosuprarenale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon trop cu acțiune paracrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează depunerea glicogenului în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon steroidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii tiroidieni T\u003csub\u003e3\u003c/sub\u003e și T\u003csub\u003e4\u003c/sub\u003e:",
+        "answers":  [
+                        {
+                            "text":  "stimulează maturarea sistemului nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scad rata metabolismului bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol în menținerea presiunii sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc activitatea enzimelor asociate cu metabolismul glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc depunerea de calciu în oase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Estrogenii:",
+        "answers":  [
+                        {
+                            "text":  "reduc grosimea peretelui uterin, sub influența hormonului foliculostimulant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi produși în hipofiza anterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt importanți pentru dezvoltarea glandei mamare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt produși în ovar, sub influența FSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sintetizați sub control hipotalamic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la parathormon:",
+        "answers":  [
+                        {
+                            "text":  "stimulează activitatea osteoclastelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește concentrația de calciu în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "favorizează depunerea de calciu în oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scade activarea renală a vitaminei D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretat de glandele paratiroide când scade nivelul calciului din sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la insulină se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "crește degradarea glicogenului în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de celulele beta din insulele Langerhans",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliberată postprandial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitează pătrunderea glucozei în celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade nivelul sanguin al glucozei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre hormonii glucocorticoizi:",
+        "answers":  [
+                        {
+                            "text":  "secreția lor este reglată de ACTH printr-un mecanism de feed-back pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol antiinflamator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt hormoni steroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pregătesc organismul pentru efort fizic intens și reacția „fight or flight”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc vasoconstricție",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "hiposecreția de tiroxină la copii produce cretinism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipersecreția de ADH produce diabetul insipid, caracterizat prin producere excesivă de urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreția de hormoni glucocorticoizi produce boala Addison, manifestată prin hipotensiune și stare generală de slăbiciune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inactivitatea celulelor beta din insulele Langerhans pancreatice produce diabet zaharat de tip 1",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deficitul de iod produce creșterea în dimensiuni a glandei tiroide, denumită gușă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre insulină se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este sintetizată doar în celulele beta din pancreas",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează lipoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon steroid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite stocarea glucozei la nivel hepatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliberată din pancreas în formă activă",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

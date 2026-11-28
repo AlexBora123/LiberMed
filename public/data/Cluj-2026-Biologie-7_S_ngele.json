@@ -1,0 +1,2002 @@
+﻿[
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la hemoglobină le considerați adevărate?",
+        "answers":  [
+                        {
+                            "text":  "dioxidul de carbon se leagă puternic de molecula de hemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un pigment de culoare roșie prezent în plasma sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din două lanțuri polipeptidice alfa și două beta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține fier care se combină rapid cu monoxidul de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "realizează cu oxigenul o combinație stabilă, oxihemoglobina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile cu privire la distrugerea globulelor roșii sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "globulele roșii îmbătrânite și deteriorate sunt distruse de macrofage în splină, ficat și măduva osoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bilirubina determină culoarea materiilor fecale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "biliverdina este transportată de la splină la ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bacteriile florei intestinale convertesc o parte din bilirubină în urobilinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fierul eliberat din hemoglobină este adus în măduva osoasă pentru noi sinteze de hemoglobină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asociațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "macrofage - celule fagocitare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anticorpii de grup sanguin anti-A și anti-B - anticorpi prezenți în ser",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele T - maturare în ganglionii limfatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Kupffer - fagocitoza globulelor albe îmbătrânite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trombocite - rol în hemostază și coagulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Eritrocitele:",
+        "answers":  [
+                        {
+                            "text":  "sunt prezente în limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin oxihemoglobină și carbaminohemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt elemente figurate anucleate, ca și leucocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin pe suprafață antigene A, B și Rh",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează în măduva roșie și în ganglionii limfatici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfocitele:",
+        "answers":  [
+                        {
+                            "text":  "au rol în sinteza de anticorpi prin fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 30% din totalul leucocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt celule cheie în reacțiile complexe ale sistemului imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt agranulocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol în hemostază și coagulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Plăcuțele sanguine prezintă următoarele proprietăți funcționale:",
+        "answers":  [
+                        {
+                            "text":  "numărul lor este de aproximativ 300.000/mm\u003csup\u003e3\u003c/sup\u003e de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol și în coagularea sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aderă de fibrele de colagen și formează o masă care umple leziunea din peretele vascular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt lipsite de nucleu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează agregate plachetare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Grupa sanguină AB:",
+        "answers":  [
+                        {
+                            "text":  "conține anticorpi anti-A și anti-B pe suprafața hematiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține anticorpi A și B în ser",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține anticorpi de grup sanguin în ser",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate primi sânge de la toate grupele sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate dona sânge tuturor grupelor sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce trăsături caracteristice au antigenele A și B?",
+        "answers":  [
+                        {
+                            "text":  "sunt anticorpi de grup sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente pe suprafața eritrocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt anticorpi prezenți pe suprafața hematiilor la persoanele de grup sanguin AB",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente și la persoane de grup 0",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente la persoanele de grup AB pe suprafața hematiilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce trăsături caracteristice au anticorpii de grup sanguin?",
+        "answers":  [
+                        {
+                            "text":  "sunt prezenți pe suprafața hematiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezenți în serul persoanelor de grup 0",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezenți în serul persoanelor de grup AB",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu trebuie să vină în contact cu antigenele de același tip",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt anticorpi prezenți în plasmă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Persoanele cu grup sanguin B și Rh negativ:",
+        "answers":  [
+                        {
+                            "text":  "pot dona sânge la persoane de grup B și Rh pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot primi sânge de la persoane de grup 0 și Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot dona sânge la persoane de grup AB indiferent de Rh",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot dona sânge la toate grupele sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot dona sânge la persoane de grup B și Rh negativ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt valabile pentru persoanele de grup AB și Rh pozitiv:",
+        "answers":  [
+                        {
+                            "text":  "prezintă pe suprafața hematiilor anticorpii A și B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă în ser antigenul Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin în ser antigenele A și B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot primi sânge de la persoane AB și Rh negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot primi sânge de la persoane 0 și Rh negativ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracteristicile plasmei sanguine sunt:",
+        "answers":  [
+                        {
+                            "text":  "îndeplinește rol și în transportul gazelor respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține albumine, globuline și fibrinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține neutrofile cu rol în coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține substanțe anorganice, reprezentate de proteine și lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține produși de degradare rezultați din metabolismul celular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sângele:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă 8% din greutatea corporală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține trombocite și eritrocite cu rol în coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține elemente figurate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tip de țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține o parte lichidă: plasma (45% din sânge)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Plasma sanguină conține:",
+        "answers":  [
+                        {
+                            "text":  "substanțe anorganice: glucoză, acizi grași, colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpi cu rol în imunitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteine cu rol în coagularea sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anioni: Na\u003csup\u003e+\u003c/sup\u003e, K\u003csup\u003e+\u003c/sup\u003e, Ca\u003csup\u003e2+\u003c/sup\u003e, Mg\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrinogen: 7% din totalul proteinelor plasmatice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Antigenul Rh:",
+        "answers":  [
+                        {
+                            "text":  "este un antigen prezent în serul persoanelor Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un anticorp prezent în serul persoanelor Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este important în afecțiunea cunoscută sub numele de eritroblastoză fetală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un antigen prezent pe suprafața eritrocitelor la persoanele Rh pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un antigen prezent pe suprafața eritrocitelor la persoanele Rh negativ",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind funcțiile sângelui sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "are rol în hemostază și coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la reglarea reflexă și umorală a organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă gazele respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la apărarea organismului prin intermediul leucocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă cataboliții la organele de excreție",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind rolurile albuminelor sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "favorizează trecerea apei din interstiții în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt proteine plasmatice, alături de globuline și fibrinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă hormonii spre celulele țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la menținerea vâscozității sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la menținerea echilibrului acido-bazic al organismului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre coagulare sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "fibrina este o proteină globulară, solubilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factorii tisulari de la nivelul vaselor lezate reacționează cu factorul VII al coagulării și cu calciul și determină activarea factorului VII",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorul plachetar este eliberat doar de plachetele sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tromboplastina este o glicoproteină care activează o proteină globulară numită trombină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în lipsa calciului procesul de coagulare nu are loc",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre eritroblastoza fetală se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "administrarea de RhoGAM mamelor Rh negativ cu făt Rh pozitiv la nașterea primului copil previne apariția bolii hemolitice a nou-născutului la cel de-al doilea copil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duce la distrugerea hematiilor fătului Rh negativ, proces numit hemoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi prevenită administrându-i mamei Rh pozitiv anticorpi anti Rh, imediat după nașterea primului copil Rh negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate să apară la fătul Rh negativ al unei mame Rh pozitiv, dacă mama este la a doua sarcină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala hemolitică a nou-născutului apare și la primul copil, când mama este Rh negativ și fătul este Rh pozitiv",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Eritrocitele au următoarele particularități funcționale:",
+        "answers":  [
+                        {
+                            "text":  "transportă cea mai mare parte a oxigenului destinat țesuturilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă carbaminohemoglobină, forma de transport a CO\u003csub\u003e2\u003c/sub\u003e în hematii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot prezenta pe suprafața lor antigenele A, B și Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin în citoplasmă un pigment numit hemoglobină, de aceea se numesc și corpusculi roșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă oxigenul și dioxidul de carbon de la plămâni la țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre leucocite sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "bazofilele au granulații citoplasmatice albastre și au rol și în reacțiile inflamatorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neutrofilele au în citoplasmă granulații citoplasmatice de culoare albastră-violacee și nucleul în formă de S",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele reprezintă aproximativ 30% din totalul leucocitelor și au nucleul bilobat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocitele au nucleul reniform și se transformă în macrofage în țesuturi, care au capacitatea de a fagocita microorganisme",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eozinofilele au granulații citoplasmatice roșii și nucleul cu 3-5 lobi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre eritrocite:",
+        "answers":  [
+                        {
+                            "text":  "numărul lor depășește 5,4 milioane pe milimetru cub de sânge în cazul unui bărbat care trăiește la altitudine mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente, la femeie, în număr de 4,8 milioane pe milimetru cub de sânge și au formă de disc biconvex, flexibil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se zbârcesc atunci când sunt suspendate într-un mediu hipoton",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt produse în număr crescut de celulele renale în caz de hipoxie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trec prin pereții capilarelor sanguine ale măduvei hematogene",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile cu privire la trombocite sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "formează, după câteva minute de la leziune, o masă care umple leziunea din peretele vascular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă componenta celulară a hemostazei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează din megacariocitele derivate din hemocitoblaști",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea numărului lor determină apariția hematoamelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea numărului lor duce la apariția tulburărilor de coagulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele procese fac parte din coagulare:",
+        "answers":  [
+                        {
+                            "text":  "activarea protrombinei pe cale intrinsecă sau extrinsecă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activarea tromboplastinei plachetare pe calea extrinsecă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agregarea plachetară la nivelul zonei lezate a vasului de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aderarea plachetelor la fibrele de colagen din peretele vascular lezat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transformarea fibrinogenului solubil în fibrină insolubilă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "monocitele pot fi crescute în infecții fungice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hematiile pot hemoliza și apoi agrega dacă se greșește grupa sanguină în cazul unei transfuzii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "persoanele cu grup de sânge B și Rh negativ nu prezintă pe suprafața hematiilor antigenul A și nici cel Rh, dar au la acest nivel anticorpul anti-A",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofilele pot fi crescute în infecții bacteriene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "grupa 0 este cea mai frecventă grupă din populație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind proteinele plasmatice:",
+        "answers":  [
+                        {
+                            "text":  "vâscozitatea sângelui depinde de cantitatea de albumine din plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gama globulinele pot participa la răspunsul imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aproximativ 7% din proteinele plasmatice sunt reprezentate de alfa și beta globuline",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportorii unor hormoni aparțin gama globulinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrinogenul este implicat în coagularea sângelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană de grupă sanguină AB:",
+        "answers":  [
+                        {
+                            "text":  "poate dona sânge unei persoane cu grupa sanguină 0",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă pe suprafața membranei plasmatice a hematiilor antigene A și B",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu poate primi sânge de la o persoană cu grupa sanguină 0",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține în plasmă anticorpi anti-A și anti-B",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține în plasmă anticorpi anti-A și anti-B",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele tipuri de leucocite prezintă granulații:",
+        "answers":  [
+                        {
+                            "text":  "bazofile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eozinofile",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele tipuri de granulocite participă la reacții alergice:",
+        "answers":  [
+                        {
+                            "text":  "monocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eozinofile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bazofile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neutrofile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele tipuri de leucocite au rol fagocitar:",
+        "answers":  [
+                        {
+                            "text":  "osteoclastele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eozinofile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofile",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În cursul hematopoiezei, plachetele sanguine:",
+        "answers":  [
+                        {
+                            "text":  "se formează din megacariocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sintetizate la nivelul ganglionilor limfatici din hemocitoblaști",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se desprind direct din citoplasma hemocitoblaștilor și sunt eliberate în circulație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "provin din diviziunea și maturarea macrofagelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în măduva roșie osoasă sub acțiunea eritropoietinei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la agranulocite:",
+        "answers":  [
+                        {
+                            "text":  "monocitele sunt tipul cel mai numeros de leucocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocitele pot traversa peretele vaselor de sânge prin diapedeză, devenind macrofage",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele conțin un nucleu mare, violet, reniform, care ocupă aproape toată celula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maturarea limfocitelor T se realizează în timus, sub acțiunea timozinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele B reprezintă precursorii plasmocitelor, celule producătoare de gama globuline",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La calea extrinsecă a coagulării participă:",
+        "answers":  [
+                        {
+                            "text":  "factorii VIII, IX, X, XI și XII ai coagulării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tromboplastina tisulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorul VII al coagulării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factori plachetari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la antigenul Rh se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este prezent pe membrana eritrocitelor unei mici părți din populație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate declanșa sinteza de anticorpi anti-Rh la o mamă Rh\u003csup\u003e+\u003c/sup\u003e cu un copil Rh\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul nașterii, poate pătrunde în circulația unei mame Rh\u003csup\u003e-\u003c/sup\u003e cu un copil Rh\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o gama globulină prezentă în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipsește de pe membrana hematiilor unei persoane Rh\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La calea comună a coagulării participă:",
+        "answers":  [
+                        {
+                            "text":  "protrombina, o enzimă inactivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrina solubilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factorul de coagulare VII",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele proteine plachetare: fibrinogenul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la rolurile hematiilor:",
+        "answers":  [
+                        {
+                            "text":  "au formă de disc biconcav",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt cele mai numeroase elemente figurate sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permit transportul oxigenului legat de mioglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervin în transportul sanguin al gazelor respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă o cantitate mică de dioxid de carbon combinat cu hemoglobina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hemoliza:",
+        "answers":  [
+                        {
+                            "text":  "presupune distrugerea splenică eritrocitelor tinere, după aproximativ 12 zile de viață",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate desfășura în splină, ficat și rinichi sub acțiunea macrofagelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate produce sub acțiunea unei soluții saline hipotone",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conduce la degradarea hemoglobinei cu formare de urobilinogen la nivelul splinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin degradarea hemului provenit din hemoglobină, conduce la formarea de pigmenți verzui (biliverdină)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La calea intrinsecă a coagulării participă:",
+        "answers":  [
+                        {
+                            "text":  "factorul VII al coagulării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrina insolubilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tromboplastina tisulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factori plachetari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "plasma sanguină conține o cantitate redusă de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macrofagele participă la fagocitarea și la prezentarea antigenelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele plasmatice traversează cu ușurință pereții capilarelor sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe parcursul formării eritrocitelor mature, din celulele tinere se pierd nucleul și organitele celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cheagul de sânge conține filamente de fibrină și elemente figurate sanguine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Serul sanguin:",
+        "answers":  [
+                        {
+                            "text":  "are o compoziție identică cu plasma sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține cantități crescute de fibrinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține proteine plasmatice implicate în coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează în urma hemolizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este rezultatul procesului de homeostazie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sângele conține:",
+        "answers":  [
+                        {
+                            "text":  "anioni - 1%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrinogen - 7%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "elemente figurate - 45%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apă - 99%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gama globuline - 40% din totalul proteinelor plasmatice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Albuminele:",
+        "answers":  [
+                        {
+                            "text":  "mențin pH-ul sângelui între 7,25-7,35",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă acizi grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă 7% din compoziția plasmei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la vâscozitatea sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sintetizate de plasmocite și participă la apărarea organismului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare cu privire la eritrocite sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "au marginile mai subțiri decât zona centrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un diametru de 7,8 μm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 47% din sânge la bărbat, procent care poartă numele de hematocrit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producția lor este reglată de renină, un hormon produs de rinichi în condițiile unui aport scăzut de oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se zbârcesc dacă sunt introduse într-o soluție hipotonă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hemoglobina se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "are în structura sa 4 grupări hem",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se leagă puternic de oxigen formând oxihemoglobina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă cea mai mare parte a dioxidului de carbon din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate transporta pe fiecare lanț polipeptidic până la 4 molecule de oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are 2 lanțuri alfa și 2 lanțuri beta, ce totalizează împreună aproximativ 150 de aminoacizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare cu privire la hemoglobină nu sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "este o proteină plasmatică formată din 4 lanțuri polipeptidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bilirubina este transportată de la splină la ficat prin vena splenică și vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon se poate transporta în plasmă sub formă de carbaminohemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare grupare hem poate lega slab un atom de oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lanțurile polipcptidice se pot degrada în biliverdină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană cu grupa de sânge 0, Rh pozitiv poate dona sânge Ia o persoană cu grupa:",
+        "answers":  [
+                        {
+                            "text":  "B, Rh pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "AB, Rh negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0, indiferent de Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "AB, indiferent de Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "A, Rh pozitiv",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană cu grupa de sânge B, Rh negativ nu poate primi sânge de la o persoană cu grupa:",
+        "answers":  [
+                        {
+                            "text":  "0, Rh pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "0, Rh negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "AB, Rh negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "AB, Rh pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B, Rh pozitiv",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Eozinofilele:",
+        "answers":  [
+                        {
+                            "text":  "sunt crescute numeric în infecții bacteriene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt crescute numeric în infecții fungice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă în citoplasmă granulații care au nativ culoarea roșie strălucitoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 1% din totalul elementelor figurate ale sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au nucleu bilobat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Monocitele:",
+        "answers":  [
+                        {
+                            "text":  "se transformă în țesuturi în celule care, după fagocitoza unor microorganism, prezintă antigenele acestora limfocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au un nucleu reniform și granulații violete în colorația Wright",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă 6-8% din totalul elementelor figurate ale sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot crește numeric în tuberculoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi atipice în mononucleoza infecțioasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trombocitele:",
+        "answers":  [
+                        {
+                            "text":  "aderă la fibrele de colagen din peretele vascular lezat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă componenta vasculară a hemostazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot duce la sângerări dacă numărul lor este prea mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează calea extrinsecă a coagulării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se pot forma la adult în diafiza osului compact din megacariocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hemoglobină se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este un pigment roșu, format din 4 lanțuri polipeptidice, 2 alfa și 2 beta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare lanț polipeptidic este atașat unei grupări hem ce conține un Fe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hemul se degradează în biliverdină, care se va transforma în bilirubină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul se fixează puternic de fierul hemului pentru a forma oxihemoglobina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monoxidul de carbon se combină rapid și mai puternic decât oxigenul cu Fe hemoglobinei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre grupele sanguine sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "antigenele A și B sunt molecule proteice prezente în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupa A prezintă anticorpi anti-B plasmatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul Rh este important atât în cazul unei sarcini în care mama are Rh negativ și fătul are Rh pozitiv pozitiv, cât și în transfuzii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anticorpul anti-A este prezent pe membrana hematiilor de grup B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupa B, Rh negativ poate dona sânge grupei AB, Rh pozitiv",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte referitoare la proteinele plasmatice:",
+        "answers":  [
+                        {
+                            "text":  "fibrinogen - proteină produsă de ficat implicată în coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "globuline alfa și beta - transport de hormoni, vitamine și alte substanțe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "albuminele - menținerea presiunii osmotice a sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hemoglobina - fixarea gazelor respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gama globuline - anticorpi implicați în stimularea apariției de antigene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hematii sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "au formă generală de disc biconcav, flexibil, cu diametrul de 7,8 μm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt saci plini cu hemoglobină, prin care fixează oxigenul pe care îl transportă la țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin fier, ceea ce duce la sedimentarea rapidă prin centrifugare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul procentual de hematii din volumul de sânge reprezintă hematocritul, care are valoare mai mare la femeie decât la bărbat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o organizare internă redusă, fără nucleu, dar cu organite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Rolul sângelui este de a:",
+        "answers":  [
+                        {
+                            "text":  "transporta produșii de metabolism spre organele de excreție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transporta hormonii în tot organismul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteja organismul de boli prin acțiunea unor celule sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transporta gazele respiratorii dizolvate plasmatic sau fixate pe hemoglobina leucocitară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transporta nutrienți și produși de metabolism",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul Rh sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "la persoanele Rh negativ pot fi prezente în plasmă antigene anti-A sau anti-B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii anti-Rh sunt prezenți în plasmă la 10-15% din populație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transfuziile de sânge de la persoane Rh pozitiv la persoane Rh negativ nu prezintă riscuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritroblastoza fetală poate să apară la al doilea făt Rh pozitiv, cu mamă Rh negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după o transfuzie cu sânge Rh pozitiv la o persoană Rh negativ apar în plasmă anticorpi anti-Rh",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Degradarea hemului implică:",
+        "answers":  [
+                        {
+                            "text":  "transformarea bilirubinei în biliverdină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "convertirea unei părți de bilirubină în urobilinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "convertirea biliverdinei în bilirubină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transformarea hemului în biliverdină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliminarea urobilinogenului doar prin materiile fecale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Plasma conține:",
+        "answers":  [
+                        {
+                            "text":  "nutrienți, hormoni și gaze dizolvate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produși de degradare ai metabolismului celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "7% proteine cu rol în coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "82% apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1% ioni, dintre care Na și CI în cantitățile cele mai mari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Activarea protrombinei pe cale extrinsecă presupune:",
+        "answers":  [
+                        {
+                            "text":  "activarea fibrinogenului de către trombină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activarea factorului VII prin acțiunea factorilor tisulari și a ionilor de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea activatorului protrombinei sub acțiunea tromboplastinei tisulare, a ionilor de calciu și a altor factori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervenția factorului plachetar sintetizat de trombocite sau de celulele endoteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea tromboplastinei plachetare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Adaptarea la scăderea oxigenării tisulare implică:",
+        "answers":  [
+                        {
+                            "text":  "secreția de eritropoetină de către celulele renale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traversarea peretelui capilarelor măduvei osoase de către hematiile mature",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția de eritropoetină de către celulele hepatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea de globule roșii din celule stem",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimularea producției de celule roșii în măduva spinării",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre tipurile de granulocite se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "fiecare dintre ele reprezintă aproximativ 1% din numărul total de leucocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două dintre ele, eozinofilele și bazofilele, au rol în reacțiile alergice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă granulații ce se colorează în albastru în cazul eozinofilelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate tipurile intervin în inflamații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea numărului de eozinofile este prezentă în infestații parazitare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "eritrocitele sunt produse în măduva roșie osoasă din hemocitoblaști (celule stem)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bărbații au 4,8 milioane de hematii/mililitru de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasarea hematiilor în soluții cu concentrații mai mici decât cea normală, soluții hipotone, duce la hemoliză, cu eliberarea hemoglobinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritropoieza este controlată de eritropoetină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "femeile au un hematocrit de 47%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Plachetele:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă fragmente de citoplasmă înconjurate de membrană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activează calea intrinsecă și extrinsecă a coagulării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt în număr de 15000 -30000/mm\u003csup\u003e3\u003c/sup\u003e de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervin în hemostază și coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează din megacariocite, derivate din hemocitoblaști",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În compoziția sângelui intră:",
+        "answers":  [
+                        {
+                            "text":  "limfocite, cea mai mare parte din elementele figurate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "92% apă și anionii Na, K, Ca, Mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrinogen și albumine, proteine sintetizate în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plasmă, 55% și elemente figurate, 45%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipide, glucoză și aminoacizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre distrugerea globulele roșii sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "lanțurile polipeptidice rezultate sunt desfăcute și eliberează aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt distruse și fagocitate de macrofage în splină, ficat, măduva osoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce după aproximativ 120 de zile de viață ale hematiei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fierul eliberat este refolosit pentru noi sinteze de hemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hemul se transformă succesiv în bilirubină, biliverdină, urobilinogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neutrofilele (leucocitele polimorfonucleare):",
+        "answers":  [
+                        {
+                            "text":  "au un nucleu cu 2-5 lobi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin în reacțiile alergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă granule ce se colorează cu coloranți neutri în albastru-violaceu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură fagocitoza la locul infecției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă 30% dintre leucocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "apărarea organismului este asigurată și de elemente figurate ale sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anticorpii anti-Rh se găsesc întotdeauna în plasma persoanelor Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "răspunsul imun se realizează și prin gamaglobuline",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antigenul Rh are importanță doar în transfuzii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii anti-A participă la apărarea organismului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În calea comună a coagulării intervin următoarele componente:",
+        "answers":  [
+                        {
+                            "text":  "trombina - activată în prezența Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protrombina - proteină globulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorul plachetar - eliberat de plachete și celulele endoteliale din vasele de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tromboplastina - derivată din plachete, în prezența Ca\u003csup\u003e2+\u003c/sup\u003e și a unor factori de coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factorul VII al coagulării - activat de factorii tisulari la nivel vascular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Leucocitele pot fi:",
+        "answers":  [
+                        {
+                            "text":  "prezente în mediul tisular, după ce traversează pereții capilarelor prin diapedeză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăzute numeric în anemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agranulocite - monocitele, neutrofilele și macrofagele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agranulocite - limfocitele și monocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "granulocite - eozinofilele, neutrofilele și bazofilele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hemostaza:",
+        "answers":  [
+                        {
+                            "text":  "este inițiată de formarea tromboplastinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează pierderile de sânge la locul leziunii prin formarea agregatului plachetar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "implică aderarea plachetelor de fibrele de colagen din peretele vascular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină formarea agregatelor plachetare la nivelul leziunii vasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o reacție ce se produce după coagulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrinogenul:",
+        "answers":  [
+                        {
+                            "text":  "este o proteină prezentă în plasma sanguină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la procesul de coagulare, transformându-se în fibrină solubilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 7% din substanțele organice din plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un fosfolipid sintetizat de ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o proteină plasmatică care transportă acizi grași și hormoni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la grupele sanguine:",
+        "answers":  [
+                        {
+                            "text":  "grupa sanguină 0 și Rh\u003csup\u003e+\u003c/sup\u003e poate dona sânge tuturor grupelor sanguine, indiferent de Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factorul Rh, similar grupelor sanguine din sistemul AB0, este important în cazul transfuziilor sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o persoană de grup sanguin B și Rh\u003csup\u003e-\u003c/sup\u003e poate dona sânge unei persoane de grup AB și Rh\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antigenul Rh este prezent în plasma persoanelor Rh\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii anti-A și anti-B sunt prezenți în serul persoanelor de grup AB",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "hematiile pot conține pe suprafața membranei anticorpii anti-Rh, anti-A și anti-B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macrofagele ajung în țesuturi prin diapedeză și se transformă în monocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele T se maturează în timus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plachetele sanguine intervin în formarea agregatelor plachetare, dar nu și în coagularea sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macrofagele au ca funcție principală fagocitoza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre eozinofile se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "numărul lor crește în parazitoze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la inflamație, similar bazofilelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "numărul lor scade în reacții alergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un nucleu care prezintă 2-5 lobi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 30% din numărul total de leucocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Serul sanguin:",
+        "answers":  [
+                        {
+                            "text":  "are o compoziție identică cu plasma sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține gama globuline cu rol de anticorpi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă fluidul care rămâne după consumarea proteinelor de coagulare din plasmă pe parcursul procesului de coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în compoziția sa proteine sintetizate de plasmocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi folosit pentru studii imunologice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Plasma conține următoarele substanțe anorganice:",
+        "answers":  [
+                        {
+                            "text":  "bicarbonați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ioni Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sulfați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Ca\u003csup\u003e2+\u003c/sup\u003e și fibrinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sângele poate transporta următoarele substanțe chimice:",
+        "answers":  [
+                        {
+                            "text":  "elemente figurate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormoni steroidieni și non-steroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritropoietină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compuși azotați de degradare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gaze respiratorii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Bilirubina rezultată din metabolizarea hemoglobinei:",
+        "answers":  [
+                        {
+                            "text":  "este excretată de ficat în bilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un pigment verzui rezultat din descompunerea grupării hem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în ficat și circulă spre splină prin vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este reabsorbită din urină și este excretată de intestinul gros, fiind responsabilă de culoarea caracteristică a materiilor fecale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este transformată în urobilinogen de bacteriile prezente în căile urinare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Macrofagele:",
+        "answers":  [
+                        {
+                            "text":  "sunt cele mai mici elemente figurate sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul nodulilor limfatici, prezintă limfocitelor anticorpii conținuți de microorganismele fagocitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previn răspunsul imun prin fagocitoza microorganismelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule cu nucleu foarte mare, care rezultă prin fragmentarea megacariocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în țesuturi prin diferențierea unor agranulocite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte referitoare la funcțiile elementelor figurate sanguine:",
+        "answers":  [
+                        {
+                            "text":  "limfocitele au un rol posibil în reacțiile alergice, distrugând celulele străine prin fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele T și B sunt celule cheie ale sistemului imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neutrofilele se adună rapid la locul unei infecții",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plachetele sanguine nu sunt celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematiile transportă gaze respiratorii",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

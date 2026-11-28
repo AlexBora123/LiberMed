@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Sunt articulații imobile:",
+        "answers":  [
+                        {
+                            "text":  "artrodia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amfiartrozele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinartrozele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diartrozele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate cele de mai sus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele sunt proprietăți ale mușchilor scheletici:",
+        "answers":  [
+                        {
+                            "text":  "elasticitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extensibilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contractilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate cele de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsul corect despre structura mușchiului:",
+        "answers":  [
+                        {
+                            "text":  "originea musculară este întotdeauna unică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "originea mușchiului se prinde pe osul mobil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inserția mușchiului se prinde pe osul fix",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fascia mușchiului este acoperită de epimisium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inervația vegetativă a mușchiului determină reacții vasomotorii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele oase nu face parte din neurocraniu:",
+        "answers":  [
+                        {
+                            "text":  "sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "palatin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "etmoid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele nu sunt oase lungi:",
+        "answers":  [
+                        {
+                            "text":  "radius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tibie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femur",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se dezvoltă prin osificare encondrală următoarele oase, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "tibia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parietalul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carpienele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Potențialul de acțiune se propagă în lungul fibrei musculare cu o viteză de:",
+        "answers":  [
+                        {
+                            "text":  "45–90 mm/s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "300 mm/s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "30 mm/s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "30 m/s",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "30 cm/s",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre proprietățile mușchilor dispare în urma denervării:",
+        "answers":  [
+                        {
+                            "text":  "contractilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extensibilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tonusul muscular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elasticitatea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsul corect despre coaste:",
+        "answers":  [
+                        {
+                            "text":  "ultimele două coaste nu au cartilaj costal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coastele false se articulează cu sternul prin cartilaje individuale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul costal se articulează cu vertebrele toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ultimele două coaste sunt coaste false",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastele false nu se articulează cu sternul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii mușchi sunt fusiformi:",
+        "answers":  [
+                        {
+                            "text":  "piramidal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drept abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "triceps brahial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "marele dorsal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trapez",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsul corect despre contracțiile izometrice:",
+        "answers":  [
+                        {
+                            "text":  "tensiunea rămâne constantă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "variază și lungimea, și tensiunea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lungimea mușchiului variază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul prestează lucru mecanic extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "energia chimică se pierde sub formă de căldură",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii mediali ai coapsei realizează:",
+        "answers":  [
+                        {
+                            "text":  "abducție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rotație laterală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extensie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adducție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flexie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Orificiile de conjugare se formează prin suprapunerea:",
+        "answers":  [
+                        {
+                            "text":  "apofizelor transverse",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurilor vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arcurilor vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orificiilor vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pediculilor vertebrali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fac parte din elementele structurale ale artrodiilor:",
+        "answers":  [
+                        {
+                            "text":  "capsula articulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suprafețele articulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana sinovială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentele articulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate cele de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă despre secusa musculară:",
+        "answers":  [
+                        {
+                            "text":  "poate fi izometrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amplitudinea este proporțională cu intensitatea stimulului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "faza de contracție este mai lungă decât faza de relaxare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "durata totală este de 0,1 s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sumația secuselor se numește tetanos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Curburile coloanei vertebrale:",
+        "answers":  [
+                        {
+                            "text":  "lordozele sunt în regiunile toracală și sacrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cifozele sunt în regiunile cervicală și lombară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lordozele au concavitatea posterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cifozele sunt concave posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lordozele sunt curburi în plan frontal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Baza anatomică a elasticității musculare este reprezentată de:",
+        "answers":  [
+                        {
+                            "text":  "membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele conjunctive din mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele contractile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele elastice din perimisium",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sarcomer",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă despre manifestările contracției musculare:",
+        "answers":  [
+                        {
+                            "text":  "potențialul de placă motorie se formează prin sumația potențialelor de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manifestările chimice sunt inițiate prin mecanismul de cuplare excitație-contracție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesele chimice asigură energia necesară proceselor mecanice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metabolismul muscular este exclusiv anaerob",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un stimul unic cu valoare prag determină o contracție musculară unică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt mușchi extensori:",
+        "answers":  [
+                        {
+                            "text":  "mușchii anteriori ai antebrațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii posteriori ai antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchii posteriori ai coapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii anteriori ai brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii mediali ai coapsei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsul corect despre compoziția chimică a oaselor:",
+        "answers":  [
+                        {
+                            "text":  "osul conține 20% reziduu uscat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricea organică conține 90–95% fibre de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sărurile minerale dau osului rezistența la tensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărurile minerale sunt reprezentate de matricea organică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul conține 80% apă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fac parte din mușchii mediali ai coapsei:",
+        "answers":  [
+                        {
+                            "text":  "croitor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adductor scurt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adductor lung",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adductor mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt mușchi de formă patrulateră:",
+        "answers":  [
+                        {
+                            "text":  "marele dorsal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piramidalul abdomenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "marele drept abdominal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre structura mușchiului scheletic:",
+        "answers":  [
+                        {
+                            "text":  "corpul mușchiului este format din fibre musculare striate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "septurile sunt reprezentate de perimisium",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sub fascie se află epimisiumul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fascia este acoperită de endomisium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți rolurile funcționale ale oaselor:",
+        "answers":  [
+                        {
+                            "text":  "rol metabolic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rol de pârghii ale aparatului locomotor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rol antitoxic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rol de protecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt pârghii de ordinul I:",
+        "answers":  [
+                        {
+                            "text":  "articulațiile intervertebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "articulația craniului cu coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "articulația dintre oasele gambei și picior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "articulația dintre osul brațului și oasele antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care mușchi se găsesc în loja anterioară a coapsei:",
+        "answers":  [
+                        {
+                            "text":  "cvadricepsul femural",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adductorul mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semimembranosul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "croitorul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă despre manifestările chimice ale contracției musculare:",
+        "answers":  [
+                        {
+                            "text":  "procesele chimice asigură energia necesară proceselor mecanice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt reprezentate de potențialul de acțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metabolismul este anaerob în primele 45–90 secunde",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metabolismul este permanent anaerob",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul mâinii este format din:",
+        "answers":  [
+                        {
+                            "text":  "14 falange",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "5 oase carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "8 oase carpiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "8 oase metacarpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele oase nu fac parte din viscerocraniu:",
+        "answers":  [
+                        {
+                            "text":  "vomer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "palatin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornet nazal inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre osificare:",
+        "answers":  [
+                        {
+                            "text":  "osificarea epifizelor este prima care începe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osificarea de membrană dă naștere oaselor membrelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajele diafizoepifizare sunt primele care se osifică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osificarea encondrală dă naștere oaselor bolții cutiei craniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt mușchi din loja posterioară și laterală a antebrațului:",
+        "answers":  [
+                        {
+                            "text":  "extensori ai degetelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensori ai antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensori ai mâinii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pronatori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre manifestările termice ale contracției:",
+        "answers":  [
+                        {
+                            "text":  "manifestările termice se datorează fenomenelor electrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "randamentul contracției este de 30%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "randamentul contracției este de 70%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "70% din energia chimică se transformă în energie calorică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre articulațiile sinoviale:",
+        "answers":  [
+                        {
+                            "text":  "între oasele care se articulează se poate interpune țesut fibros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mișcările depind de forma suprafețelor articulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcările se pot realiza în jurul unui ax, a două sau trei axe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au mare mobilitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele oase nu prezintă diafiză și epifiză:",
+        "answers":  [
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tibie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rotulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre rolurile oaselor:",
+        "answers":  [
+                        {
+                            "text":  "osul conține 20% reziduu uscat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele rețin substanțe toxice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "matricea este alcătuită 90–95% din fibre de colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărurile minerale sunt reprezentate în principal de substanța fundamentală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre contracțiile fibrei musculare:",
+        "answers":  [
+                        {
+                            "text":  "în contracțiile auxotonice, toată energia se pierde sub formă de căldură",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lungimea mușchiului rămâne neschimbată în contracțiile izometrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în contracțiile izotonice, lungimea variază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "susținerea posturii este realizată prin contracție izotonică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "faza de relaxare a secusei durează 0,05 s",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un stimul unic cu valoare prag determină o contracție numită tetanos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secusa are o fază de latență care durează cca 0,04 s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secusa este întotdeauna izotonică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Proprietățile mușchilor au următoarele caracteristici, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "baza anatomică a elasticității este sarcomerul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sarcomerul este cuprins între două benzi H",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tonusul muscular este controlat voluntar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensibilitatea are ca bază anatomică fibrele elastice din perimisium",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt oase nepereche:",
+        "answers":  [
+                        {
+                            "text":  "mandibulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lacrimal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre centura pelvină:",
+        "answers":  [
+                        {
+                            "text":  "articulația cu sacrul formează simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele coxale sunt formate prin sudarea a trei oase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oasele coxale se articulează anterior cu sacrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pelvisul osos este format de oasele coxale și sacru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false despre coloana vertebrală:",
+        "answers":  [
+                        {
+                            "text":  "corpurile vertebrale sunt situate anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul vertebral adăpostește măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă scheletul axial al trunchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arcurile vertebrale sunt orientate posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele contracții musculare sunt secuse:",
+        "answers":  [
+                        {
+                            "text":  "diastola cardiacă și frisonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția în urma reflexului miotatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracția voluntară a mușchiului biceps",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistola și diastola",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt proprietăți ale mușchilor scheletici:",
+        "answers":  [
+                        {
+                            "text":  "automatismul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tonusul muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extensibilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii mușchi nu sunt circulari:",
+        "answers":  [
+                        {
+                            "text":  "orbicular al buzelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piramidal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragma",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sfincterul anal extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre osificarea desmală:",
+        "answers":  [
+                        {
+                            "text":  "realizează creșterea în lungime a oaselor lungi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dă naștere oaselor bazei craniului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă, parțial, la formarea claviculei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează creșterea în grosime a oaselor lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce oase nu sunt vizibile în vederea laterală a craniului:",
+        "answers":  [
+                        {
+                            "text":  "nazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lacrimal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vomer",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt mușchi antero-laterali ai toracelui:",
+        "answers":  [
+                        {
+                            "text":  "pectoral mic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dințat mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subclavicular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pectoral mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte despre structura mușchiului scheletic:",
+        "answers":  [
+                        {
+                            "text":  "porțiunea centrală este tendinoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extremitățile sunt de culoare albă-sidefie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inervația este și somatică, și vegetativă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "originea este întotdeauna unică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre tetanos:",
+        "answers":  [
+                        {
+                            "text":  "tetanosul complet este sumația totală a secuselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate contracțiile voluntare sunt tetanosuri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tetanosul apare ca urmare a unui stimul unic cu valoare prag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tetanosul incomplet apare la o stimulare de frecvență joasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Coloana vertebrală este formată din:",
+        "answers":  [
+                        {
+                            "text":  "12 vertebre toracale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "8 vertebre cervicale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4–5 vertebre lombare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4–5 vertebre coccigiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Articulațiile cu un grad de mobilitate sunt:",
+        "answers":  [
+                        {
+                            "text":  "amfiartroze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sindesmoze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artrodii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinostoze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următorii mușchi se găsesc în peretele antero-lateral al abdomenului:",
+        "answers":  [
+                        {
+                            "text":  "transvers abdominal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oblic intern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pătrat lombar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii scheletici asigură:",
+        "answers":  [
+                        {
+                            "text":  "mimica",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mișcările voluntare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tonusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "postura",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii profunzi din loja posterioară a gambei realizează:",
+        "answers":  [
+                        {
+                            "text":  "extensia degetelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexia degetelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensia gambei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extensia labei piciorului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false despre cartilajele de creștere:",
+        "answers":  [
+                        {
+                            "text":  "sunt înlocuite de țesut osos în jurul vârstei de 20–25 de ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele acestora proliferează numai spre diafiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe baza lor se realizează creșterea în grosime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe baza lor se realizează creșterea în lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt oase late ale trunchiului:",
+        "answers":  [
+                        {
+                            "text":  "scapulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coxal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rolul hematopoietic al oaselor nu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "la adulți, toate oasele conțin măduvă roșie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la copii, toate oasele conțin măduvă hematogenă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la vârstnici, măduva din canalul central este galbenă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la copii, numai oasele late conțin măduvă hematogenă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fac parte din arcul vertebral:",
+        "answers":  [
+                        {
+                            "text":  "apofiza spinoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiza transversă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofizele articulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pediculul vertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul piciorului este format din:",
+        "answers":  [
+                        {
+                            "text":  "toate răspunsurile sunt corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "8 oase tarsiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5 oase metatarsiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "7 oase tarsiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre mușchi:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul croitor este cel mai lung mușchi al corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul biceps este mușchi fusiform",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul cvadriceps este situat în loja anterioară a coapsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul triceps este mușchi fusiform",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

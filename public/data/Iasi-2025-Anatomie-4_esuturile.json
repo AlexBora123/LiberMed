@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Afirmația corectă cu privire la țesuturi este:",
+        "answers":  [
+                        {
+                            "text":  "țesuturile conjunctive sunt alcătuite din celule adaptate pentru recepționarea și transmiterea de semnale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesuturile conjunctive pot transporta și depozita diverse substanțe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutul nervos este compus din celule care acoperă suprafața corpului și căptușește cavitățile din interiorul acestuia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesuturile musculare sunt alcătuite din matrice înconjurată de substanța fundamentală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în organismul uman se găsesc cinci tipuri fundamentale de țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul epitelial:",
+        "answers":  [
+                        {
+                            "text":  "este ancorat de țesutul conjunctiv prin intermediul unei membrane bazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din celule care nu se divid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este bine vascularizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana bazală este compusă numai din lipoproteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizat la interiorul corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă cu privire la joncțiunile celulare:",
+        "answers":  [
+                        {
+                            "text":  "desmozomii sunt joncțiuni punctiforme între celule, ce prezintă filamente de cheratină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trei tipuri de joncțiuni pot fi întâlnite în țesuturile umane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiunile de tip „gap” apar în țesuturile epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "joncțiunile strânse asigură fixarea celulelor între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiunile de tip „gap” au mici canale pentru a permite schimburile de ioni și diverse molecule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt corecte:\u003cbr\u003e\n1. sângele transportă oxigen, nutrimente, reziduuri, anticorpi, hormoni\u003cbr\u003e\n2. cartilajul asigură amortizarea șocurilor\u003cbr\u003e\n3. țesutul adipos asigură amortizarea șocurilor\u003cbr\u003e\n4. țesutul muscular conectează mușchii de oase și oasele între ele",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mezoteliul este un:",
+        "answers":  [
+                        {
+                            "text":  "epiteliu simplu pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu simplu cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu tranzițional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu pseudostratificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu stratificat pavimentos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a epiteliului stratificat pavimentos?",
+        "answers":  [
+                        {
+                            "text":  "reglează temperatura corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la absorbția nutrienților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite schimbul de gaze între țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă substanțe enzimatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură protecția țesuturilor subiacente",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se găsește epiteliul stratificat pavimentos în organism?",
+        "answers":  [
+                        {
+                            "text":  "în canalele glandelor sudoripare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mucoasa stomacală și intestinală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în tubii testiculari și foliculii ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în epidermul pielii și la nivelul mucoaselor deschise către exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în rinichi și în glandele salivare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este tipul de epiteliu care căptușește canalele glandelor sudoripare?",
+        "answers":  [
+                        {
+                            "text":  "epiteliu stratificat cubic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu simplu cilindric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu simplu cuboid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu stratificat pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu pseudostratificat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este caracteristica principală a uroteliului atunci când vezica urinară este relaxată?",
+        "answers":  [
+                        {
+                            "text":  "celulele sunt plate și alungite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sunt cilindrice și se află într-un singur strat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sunt rotunjite și pot forma 6-7 straturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele sunt pavimentoase și aranjate în 2 straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sunt cubice și dispuse într-un singur strat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este tipul de epiteliu care tapetează uretra masculină?",
+        "answers":  [
+                        {
+                            "text":  "epiteliu stratificat pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu stratificat cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu simplu pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uroteliu (epiteliu tranzițional)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu pseudostratificat cubic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele glande sunt un exemplu de glande seromucoase?",
+        "answers":  [
+                        {
+                            "text":  "glandele pituitare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sudoripare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele salivare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este caracteristica principală a glandelor merocrine?",
+        "answers":  [
+                        {
+                            "text":  "celulele glandei sunt modificate genetic pentru a produce secreția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția este eliberată prin exocitoză fără a afecta celulele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele glandei se divid rapid pentru a produce mai multe secreții",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele se dezintegrează pentru a elibera secreția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția este eliberată printr-un canal specific, care se închide ulterior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele glande sunt un exemplu de glande tubulo-acinoase?",
+        "answers":  [
+                        {
+                            "text":  "glandele salivare submandibulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sudoripare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sebacee",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este diferența principală între membranele mucoase și cele seroase?",
+        "answers":  [
+                        {
+                            "text":  "membranele mucoase se găsesc doar în cavitățile interne, iar cele seroase protejează pielea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranele mucoase sunt formate dintr-un singur strat de celule, iar cele seroase au mai multe straturi de celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranele mucoase tapetează cavitățile interne, iar cele seroase căptușesc căile respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranele mucoase sunt bogate în fibre de colagen, iar cele seroase în fibre elastice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranele mucoase tapetează căile de acces către exteriorul organismului, iar cele seroase căptușesc cavitățile interne și acoperă organele viscerale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele celule este responsabilă pentru distrugerea substanțelor străine din țesutul conjunctiv lax?",
+        "answers":  [
+                        {
+                            "text":  "mastocitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibroblastul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macrofagul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se întâlnește țesutul conjunctiv dens ordonat?",
+        "answers":  [
+                        {
+                            "text":  "splină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tendoane, ligamente și aponevroze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol joacă histamina în țesutul conjunctiv lax?",
+        "answers":  [
+                        {
+                            "text":  "asigură contracția musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oferă suport celulelor nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicată în reacțiile alergice și în inflamații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajută la creșterea fibroblastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în formarea fibrelor de colagen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce se întâmplă cu condroblastele pe măsură ce produc fibrele de cartilaj?",
+        "answers":  [
+                        {
+                            "text":  "rămân active și continuă să producă fibre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se transformă în osteocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se transformă în fibroblaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "părăsesc cartilajul și ajung în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "devin inactive și se transformă în condrocite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt corecte:\u003cbr\u003e\n1. hidroxiapatita este constituită din fosfat de calciu\u003cbr\u003e\n2. osul este mult mai rezistent decât cartilajul deoarece conține săruri organice de calciu și fosfați\u003cbr\u003e\n3. mușchiul neted nu necesită un control nervos voluntar pentru contracție\u003cbr\u003e\n4. celulele musculare netede au striații",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă despre cartilajul hialin?",
+        "answers":  [
+                        {
+                            "text":  "este cel mai răspândit cartilaj și se găsește la extremitățile oaselor lungi și la nivelul nasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține multe fibre elastice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește doar în oasele lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o mare rezistență la tensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai puțin răspândit cartilaj din organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce conține substanța fundamentală a cartilajului?",
+        "answers":  [
+                        {
+                            "text":  "hormoni și enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteine și proteoglicani",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "minerale și vitamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipide și glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acizi grași și amine biogene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul spongios se diferențiază de osul compact prin:",
+        "answers":  [
+                        {
+                            "text":  "conține mai multe fibre elastice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține măduvă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat în epifizele oaselor lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o rețea de lamele osoase subțiri numite trabecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mai dur decât osul compact",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă despre mușchiul neted?",
+        "answers":  [
+                        {
+                            "text":  "celulele sale pot fi unite prin joncțiuni comunicante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi atașat de oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sub control voluntar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în peretele inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are striații microscopice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol au neuronii motori?",
+        "answers":  [
+                        {
+                            "text":  "realizează procesul de învățare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "recepționează impulsuri din mediul extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interpretează stimulii și transmit răspunsurile către creier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmit impulsuri către mușchi și glande pentru a obține un răspuns adecvat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmit impulsuri între diferite părți ale sistemului nervos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se găsește osul spongios în corpul uman?",
+        "answers":  [
+                        {
+                            "text":  "la nivelul diafizei oaselor lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar în oasele craniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în doar anumite oase mici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în epifizele oaselor lungi și în interiorul oaselor late",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exclusiv în vertebre",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este unitatea structurală de bază a osului compact la adulți?",
+        "answers":  [
+                        {
+                            "text":  "osteonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lacuna",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "condrocitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibra de colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trabecula",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt false:\u003cbr\u003e\n1. țesutul muscular scheletic este alcătuit din fibre alungite, striate și este sub control voluntar\u003cbr\u003e\n2. macrofagele, mastocitele și limfocitele pot fi întâlnite în țesutul conjunctiv lax\u003cbr\u003e\n3. celulele țesutului adipos apar microscopic sub forma unor celule cu nucleul și citoplasma dispuse la periferia celulei\u003cbr\u003e\n4. joncțiunile aderențiale au mărimea spațiului intercelular de 2 nm",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "țesut conjunctiv elastic se găsește între vertebre adiacente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv lax se găsește între celulele ficatului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutul conjunctiv dens neordonat acoperă mușchii, oasele și cartilajele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutul conjunctiv pigmentar se găsește în structura ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul elastic se găsește în urechea externă, laringe",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "neuronii senzitivi sunt aceleași celule cu neuronii intercalari, în timp ce neuronii motori sunt prelungiri ale neuronilor senzitivi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzitivi sunt localizați în sistemul nervos central, iar neuronii motori sunt localizați doar în organe interne",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzitivi sunt implicați în transmiterea impulsurilor către creier, iar neuronii motori sunt implicați în transmiterea impulsurilor către mușchi și glande",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii motori recepționează stimuli din mediul extern, iar neuronii senzitivi interpretează acești stimuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzitivi transmit impulsuri către mușchi și glande, în timp ce neuronii motori transmit informații din mediul extern către sistemul nervos central",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre sindromul Marfan este corectă?",
+        "answers":  [
+                        {
+                            "text":  "este cauzat de o mutație genetică responsabilă pentru producerea fibrelor de colagen, care sunt esențiale pentru rezistența oaselor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este afectat țesutul conjunctiv elastic, iar unul dintre cele mai grave riscuri este disecția aortică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pacienții afectați prezintă membre extrem de scurte și articulații rigide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o afecțiune care afectează doar sistemul osos, fără implicații asupra țesutului conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pacienții afectați nu au un risc mai mare de a dezvolta probleme cardiovasculare",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

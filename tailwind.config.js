@@ -2,9 +2,9 @@
 export default {
   darkMode: 'class',
   content: [
-  "./index.html",
-  "./despre/**/*.html",
-  "./src/**/*.{js,css}",
+    "./index.html",
+    "./**/*.html",
+    "./src/**/*.{js,css}",
   ],
   theme: {
     extend: {

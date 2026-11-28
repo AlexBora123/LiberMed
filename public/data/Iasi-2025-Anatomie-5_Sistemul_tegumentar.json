@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "pielea nu joacă niciun rol în sinteza vitaminei D, acest proces având loc exclusiv în rinichi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melanina este un pigment produs de melanocite, care protejează pielea de razele ultraviolete, iar cantitatea de melanină este independentă de culoarea pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea nu poate absorbi substanțe, iar glandele sale nu sunt implicate în excreția de substanțe din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea reglează temperatura corpului prin evaporare, radiație și constricția vaselor de sânge, în funcție de necesitățile organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pielea protejează organismul doar prin formarea unei bariere fizice împotriva infecțiilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "suprafața pielii alcătuiește o barieră fizică împotriva infecțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana bazală a epidermului este o barieră mecanică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul tegumentar asigură reglarea temperaturii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea este cu atât mai întunecată cu cât cantitatea de melanină prezentă e mai mică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul extern al epidermului constituie o barieră împotriva substanțelor hidrosolubile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt corecte:\u003cbr\u003e\n1. sistemul tegumentar poate să absoarbă vitaminele liposolubile\u003cbr\u003e\n2. la nivelul pielii subțiri epidermul prezintă cinci straturi\u003cbr\u003e\n3. în stratul germinativ se găsesc celule dendritice epidermice, care aparțin sistemului imunitar\u003cbr\u003e\n4. cheratina este sintetizată de către melanocite",
+        "answers":  [
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "în stratul spinos au loc mai multe diviziuni celulare decât în stratul bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul spinos este alcătuit din cheratinocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul lucid apare doar în zona palmelor și a tălpilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Merkel sunt sensibile la atingere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul granulos conține atât cheratohialin, cât și cheratină, în cantități mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt false:\u003cbr\u003e\n1. stratul de deasupra stratului granulos se numește stratul spinos\u003cbr\u003e\n2. celulele din stratul cornos provin din celulele produse în stratul lucid\u003cbr\u003e\n3. stratul bazal este stratul cel mai superficial al epidermului\u003cbr\u003e\n4. stratul spinos se descuamează și este încontinuu reînnoit",
+        "answers":  [
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "stratul papilar al dermului conține țesut conjunctiv lax",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele epidermului primesc substanțe nutritive prin intermediul vaselor sanguine din derm, stratul cornos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul reticular al dermului conține glande sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul trimite înspre epiderm niște proiecții, numite papile dermice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul hrănește epidermul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre piele este corectă?",
+        "answers":  [
+                        {
+                            "text":  "pielea nu joacă un rol în metabolismul vitaminei D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea conține receptori care detectează senzațiile de presiune, durere și temperatură",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pielea absoarbe numai apă, fără a putea absorbi vitamine sau alte substanțe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea nu este implicată în procesul de reglare a temperaturii corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea are un rol important în protecția organismului, dar nu și în excreția de substanțe",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă:",
+        "answers":  [
+                        {
+                            "text":  "membrana bazală a epidermului contribuie la protecția structurilor subiacente printr-o barieră mecanică, dar nu are niciun rol în prevenirea invaziei microorganismelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melanina are rol în formarea vitaminei D în piele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul extern al epidermului nu constituie o barieră împotriva substanțelor hidrosolubile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele aflate în piele excretă apă, substanțe lipidice și ioni precum cei de sodiu, sub forma transpirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pielea nu joacă un rol semnificativ în reglarea temperaturii corpului, deoarece procesul de conservare a căldurii se face exclusiv prin transpirație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt corecte:\u003cbr\u003e\n1. alopecia este o afecțiune rezultată din creșterea abundentă a firului de păr\u003cbr\u003e\n2. lanugo reprezintă firele de păr mai groase, ce apar la pubertate\u003cbr\u003e\n3. sebumul conține în principal glucide și substanțe uleioase\u003cbr\u003e\n4. papila dermică furnizează substanțe nutritive firului de păr",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre structura pielii este corectă:",
+        "answers":  [
+                        {
+                            "text":  "hipodermul este un strat având un rol esențial în formarea dermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epidermul este alcătuit din epiteliu simplu pavimentos, având o structură uniformă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul pielii groase, cum ar fi cea de pe palme și tălpi, epidermul este alcătuit din patru straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiunea derm-epiderm este regiunea unde celulele epidermului se întâlnesc cu celulele țesutului conjunctiv al dermului, fiind o zonă ondulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epidermul este un strat gros și conține vase sanguine, asigurând astfel un aport direct de oxigen și substanțe nutritive pentru celulele sale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la structura epidermului este corectă:",
+        "answers":  [
+                        {
+                            "text":  "stratul granulos conține celule aplatizate, dar acestea nu conțin cheratină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul spinos conține celule moarte, care nu produc cheratină și nu au rol în protecția împotriva infecțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Merkel sunt sensibile la atingere și se află exclusiv în stratul cornos al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul bazal este stratul cel mai superficial al epidermului și este responsabil de formarea majorității celulelor epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul lucid apare doar la nivelul pielii groase și este alcătuit din cheratinocite moarte care conțin eleidină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce substanță este sintetizată în stratul granulos al epidermului?",
+        "answers":  [
+                        {
+                            "text":  "cerumenul, care captează substanțele străine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipide, care formează bariera impermeabilă a pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eleidină, care se transformă în cheratină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melanină, care protejează pielea de radiațiile solare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cheratohialin, care ajută la formarea cheratinei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă:",
+        "answers":  [
+                        {
+                            "text":  "epidermul conține celule care sunt dispuse în cinci straturi în pielea groasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epidermul este alcătuit dintr-un singur strat de celule, care se divid rapid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epidermul este alcătuit din epiteliu simplu cuboidal și are un singur strat celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele din epiderm sunt dispuse într-un singur strat de celule moarte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epidermul este complet vascularizat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri este caracteristică doar pielii groase?",
+        "answers":  [
+                        {
+                            "text":  "strat cornos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "strat lucid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "strat spinos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "strat bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "strat granulos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul principal al cheratinocitelor din epiderm?",
+        "answers":  [
+                        {
+                            "text":  "să producă melanină pentru a proteja pielea de razele UV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "să regenereze epidermul prin diviziune celulară activă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "să detecteze senzațiile de atingere și presiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "să furnizeze substanțele nutritive celulelor din epiderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "să creeze bariera impermeabilă prin producerea de cheratină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația adevărată despre celulele din stratul cornos al epidermului:",
+        "answers":  [
+                        {
+                            "text":  "sunt celule care ajută la procesul de respirație celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin substanțe nutritive care sunt transmise către derm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule moarte, plate, ce conțin cheratină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă melanină pentru a proteja pielea de radiațiile UV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt încă active și se divid rapid pentru a înlocui celulele moarte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lanugo este un tip de păr extrem de delicat ce acoperă:",
+        "answers":  [
+                        {
+                            "text":  "fătul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dosul palmelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ceafa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abdomenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suprafața internă a coapselor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este falsă:",
+        "answers":  [
+                        {
+                            "text":  "melanocitele se găsesc în stratul bazal al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția glandelor sebacee ajunge în foliculul pilos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea reprezintă aproximativ 35% din greutatea totală a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul subcutanat, bogat în grăsime, aflat sub derm, se numește hipoderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "materialul proteic din care este alcătuită unghia este rezultatul metabolismului unor celule localizate sub cuticulă, de la baza unghiei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "unghiile conțin lipide produse de către celulele aflate sub cuticulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la capătul distal, unghia este parțial acoperită de către cuticulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un exemplu de afecțiune a glandelor ceruminoase este acneea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare fir de păr este asociat cu o glandă sebacee, un mușchi erector al firului de păr și cu terminații nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea părului începe după o lună de la naștere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă:",
+        "answers":  [
+                        {
+                            "text":  "dermul este principalul strat al pielii care protejează împotriva radiațiilor UV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul este legat și comunică cu epidermul prin intermediul membranei bazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dermul este responsabil doar pentru producerea de melanină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul prezintă trei straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul reglează temperatura corpului prin controlul glandelor ceruminoase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de celule sunt responsabile pentru creșterea firului de păr?",
+        "answers":  [
+                        {
+                            "text":  "celulele din stratul bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele din stratul cornos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Merkel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele dendritice epidermice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melanocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce afecțiune este asociată cu creșterea deficitară a firului de păr?",
+        "answers":  [
+                        {
+                            "text":  "psoriazis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiperkeratoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acnee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alopecia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eczemele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "cea mai mare parte a rezistenței mecanice a pielii este conferită de către derm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea absoarbe anumiți hormoni steroizi secretați de glande",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele apocrine secretă un material translucid, de culoare albă, ce este descompus de către bacterii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capătul proximal al unghiei este acoperit parțial de către cuticulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul germinativ, denumit și stratul lucid, este situat pe membrana bazală, în vecinătatea dermului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este adevărată:",
+        "answers":  [
+                        {
+                            "text":  "celulele din bulb sunt hrănite prin vasele de sânge din papila dermică, iar aceste celule sunt responsabile de creșterea continuă a firului de păr",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alopecia este o afecțiune cauzată exclusiv de inflamația glandei sebacee asociate foliculului pilos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliculul pilos este conectat direct cu stratul cornos al epidermului printr-o rețea de fibre de colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iritațiile, prin reducerea fluxului sanguin, pot stimula creșterea firului de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "papila dermică din bulbul foliculului pilos furnizează substanțe nutritive doar glandei sebacee asociate firului de păr",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre unghii și rolul lor este corectă:",
+        "answers":  [
+                        {
+                            "text":  "unghiile sunt formate din celule care produc proteine liposolubile, cum ar fi melanina, pentru a conferi culoare unghiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unghiile sunt formate din cheratină produsă de celulele aflate la baza unghiei, sub cuticulă, iar acest proces include cheratinizarea celulelor care formează placa unghială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona lunulei unghiei este situată la capătul distal, fiind vizibilă doar la nivelul unghiilor de la picioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unghiile au rol de protecție, dar nu oferă nicio contribuție structurii degetului în activități fizice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele care formează unghia sunt produse de glandele sebacee aflate în derm",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "glandele apocrine sunt influențate de stimuli emoționali și sexuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alte două tipuri de glande apocrine cutanate sunt glandele ceruminoase și glandele sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele apocrine sunt distribuite pe întreaga suprafață a corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele eccrine se află în principal la nivelul zonelor axilare și inghinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele apocrine produc transpirație apoasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul principal al glandelor sebacee:",
+        "answers":  [
+                        {
+                            "text":  "secretarea unei substanțe numite sebum, care menține pielea și părul suplu și previne pierderea de apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea de transpirație care reglează temperatura corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea de cerumen în canalul auditiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlul sensibilității tactile a pielii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "hipodermul este structurat de fascia superficială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "incapacitatea de a produce melanină se întâlnește într-o afecțiune numită albinism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii tegumentari specializați detectează senzații precum presiunea, durerea, atingerea și temperatura",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul cornos, cel mai superficial strat al epidermului, este alcătuit dintr-un rând de celule pavimentoase moarte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "finalizarea sintezei de vitamina D are loc în rinichi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "firele de păr se așează perpendicular pe piele în situații de stres și de frig intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fascia superficială depozitează grăsime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliculii piloși au atașați mușchi striați, numiți mușchii erectori ai firului de păr",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glanda sebacee secretă lipide ce lubrifiază firul de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermul hrănește epidermul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele elemente anatomice aparțin unghiei, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "cuticula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lunula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipocondru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "patul unghial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul unghiei",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

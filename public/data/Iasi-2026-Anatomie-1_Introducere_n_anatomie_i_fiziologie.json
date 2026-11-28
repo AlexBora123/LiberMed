@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "question":  "Componentele majore ale sistemului imunitar sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "macrofagele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematiile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "structurile limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele B",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă despre homeostazie:",
+        "answers":  [
+                        {
+                            "text":  "valoarea de referință a unui mecanism de feed-back o reprezintă valoarea normală a unui factor variabil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "feed-back-ul pozitiv produce un răspuns final specific",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mecanismul principal este feed-back-ul pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în menținerea homeostaziei nu sunt implicate toate sistemele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "homeostazia nu este afectată de durere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "nasul este situat lateral față de ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagul este situat anterior față de trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femurul este localizat proximal față de tibie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glezna este situată proximal față de femur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colonul ascendent și colonul descendent sunt ipsilaterale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În subdiviziunea abdominală se află următoarele organe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "splină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intestine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rect",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă referitoare la cavitățile și regiunile corpului:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea pericardică este situată medial față de cavitățile pleurale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral de regiunea epigastrică se află hipocondrul stâng și drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea abdomino-pelvină se mai numește cavitate peritoneală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea hipogastrică se află inferior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral de regiunea ombilicală se află regiunile iliace",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Componentele majore ale sistemului nervos sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "nervi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "structuri limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organe de simț",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă referitoare la funcțiile sistemului muscular și nervos:",
+        "answers":  [
+                        {
+                            "text":  "sistemul muscular protejează corpul și oferă suport pentru locomoție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos coordonează funcțiile organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componentele majore ale sistemului endocrin sunt hipofiza, tiroida, glandele salivare și alte glande",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul endocrin primește stimuli și integrează informații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul muscular acoperă și protejează corpul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre componentele majore ale sistemului digestiv fac parte:",
+        "answers":  [
+                        {
+                            "text":  "glandele suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele paratiroide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele parotide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele sudoripare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă sistem de organe - rol fiziologic:",
+        "answers":  [
+                        {
+                            "text":  "sistemul nervos - interacționează cu agenții străini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul endocrin - oferă suport pentru locomoție și mișcare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul digestiv - integrează chimic activitățile organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul urinar - îndepărtează deșeurile metabolice din sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul circulator - colectează oxigen și elimină dioxid de carbon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Planul care împarte corpul într-o parte superioară și una inferioară se numește:",
+        "answers":  [
+                        {
+                            "text":  "mediosagital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasagital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transversal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coronal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă referitoare la cavitățile corpului uman:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea abdomino-pelvină este separată de cavitatea toracică printr-un mușchi de formă biconcavă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea hipogastrică se află imediat superior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "subdiviziunea abdominală se mai numește cavitate peritoneală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pericardică este localizată în mediastin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalul rahidian se află în cavitatea ventrală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Foița viscerală a peritoneului învelește următoarele organe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Poziția anatomică a glandei tiroide este:",
+        "answers":  [
+                        {
+                            "text":  "superior față de laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "posterior față de laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior față de osul hioid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior față de hipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior față de epiglotă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă referitoare la nivelurile structurale și procesele metabolice ale organismului:",
+        "answers":  [
+                        {
+                            "text":  "sistemul de organe este compus din mai multe organe cu funcții complementare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele se combină între ele pentru a forma atomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organul reprezintă un grup de celule care îndeplinesc aceeași funcție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histologia studiază structurile corpului care sunt vizibile fără microscop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolismul reprezintă descompunerea materiei organice cu producere de energie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mecanismul principal prin care organismul își păstrează homeostazia este:",
+        "answers":  [
+                        {
+                            "text":  "catabolismul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolismul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metabolismul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "feed-back-ul negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "feed-back-ul pozitiv",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Indicați poziția anatomică corectă a pancreasului în raport cu organele învecinate:",
+        "answers":  [
+                        {
+                            "text":  "superior față de ligamentul falciform",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caudal față de colonul sigmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior față de apendicele vermiform",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior față de ductul cistic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anterior față de marea curbură a stomacului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă privind poziția și relațiile anatomice ale oaselor membrelor superioare:",
+        "answers":  [
+                        {
+                            "text":  "capul radial este localizat distal față de articulația acromio-claviculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesul stiloid este localizat la capătul distal al radiusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiusul și ulna se articulează distal cu oasele carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza coracoidă este localizată proximal față de tuberozitatea deltoidiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "olecranul este situat proximal față de fosa glenoidă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Femurul este localizat distal față de:",
+        "answers":  [
+                        {
+                            "text":  "fibulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "falange",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele tarsiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul coxal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Tuberozitatea tibiei este localizată proximal față de:",
+        "answers":  [
+                        {
+                            "text":  "rotulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capul fibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "condilul lateral femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maleola laterală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "condilul lateral tibial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Indicați stratul epidermic față de care stratul lucid al epidermului este situat profund:",
+        "answers":  [
+                        {
+                            "text":  "stratul cornos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana bazală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul spinos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul granulos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă sistem de organe, funcția acestuia și componentele majore:",
+        "answers":  [
+                        {
+                            "text":  "nervos - protejează corpul - structuri limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imunitar - interacțiune cu agenții străini - macrofage",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "digestiv - absorbția nutrienților - vase de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "schelet - locomoție - mușchi striați și netezi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endocrin - integrează informații - hipofiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți definiția falsă referitoare la termenii care descriu poziția relativă și orientarea structurilor corpului:",
+        "answers":  [
+                        {
+                            "text":  "inferior - în partea de jos a unei structuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dorsal - în partea din spate a corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caudal - în partea de jos a unei structuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ipsilateral - de cealaltă parte a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cranial - în partea de sus a unei structuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Planul care divide corpul în două jumătăți inegale (stângă și dreaptă) se numește:",
+        "answers":  [
+                        {
+                            "text":  "transversal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mediosagital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasagital",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În mediastin se află următoarele organe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămâni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vase limfatice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Regiunea hipogastrică se află:",
+        "answers":  [
+                        {
+                            "text":  "superior față de flancul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior față de flancul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imediat inferior față de hipocondrul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior față de regiunile iliace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior față de regiunea ombilicală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu nivelurile de organizare a corpului uman, următoarele sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "organele sunt alcătuite dintr-un singur tip de țesut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesuturile sunt grupuri de celule asemănătoare funcțional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemele de organe au funcții complementare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organismul reprezintă cel mai înalt nivel de organizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atomii se combină pentru a forma molecule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În contextul reglării glicemiei postprandiale, selectați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "insulina determină intrarea glucozei în celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "feedback-ul pozitiv scade glicemia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea glicemiei stimulează eliberarea insulinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mecanismul este un exemplu de feedback negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "homeostazia glicemiei este menținută",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Într-o tuse severă cu durere toracică, următoarele afirmații sunt corecte, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "pericardul acoperă inima",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inflamația foițelor pleurale se numește pleurezie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pleura permite alunecarea plămânilor fără frecare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul seros reduce frecarea între foițe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pleurală se află în mediastin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre afirmațiile referitoare la anatomia microscopică, selectați excepția:",
+        "answers":  [
+                        {
+                            "text":  "celulele musculare au structuri subcelulare specifice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anatomia macroscopică nu folosește microscopul optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "electronomicroscopul mărește obiectele prin fascicul de electroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histologia studiază celulele și țesuturile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesuturile nervoase nu pot fi vizualizate cu microscopul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la homeostazie, următoarele afirmații sunt corecte, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "temperatura și presiunea sunt factori fizici importanți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mecanismele de feedback mențin parametrii constanți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa și oxigenul sunt compuși chimici necesari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "homeostazia nu poate fi afectată de boli",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "homeostazia permite funcționarea normală a celulelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre afirmațiile referitoare la reproducerea umană, selectați excepția:",
+        "answers":  [
+                        {
+                            "text":  "reproducerea sexuată implică combinarea genetică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reproducerea asexuată la om permite formarea unui nou individ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovulele și spermatozoizii sunt celule haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fertilizarea produce un zigot diploid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diviziunea celulară este esențială pentru procesele de creștere și reparație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta care conține toate afirmațiile corecte despre membrane seroase: 1. pleura căptușește cavitatea pleurală și acoperă plămânii; 2. pericardul căptușește cavitatea toracică și acoperă toate organele toracice; 3. peritoneul are doar o foiță, vizibilă la suprafața organelor abdominale; 4. membranele seroase secretă lichid seros pentru a împiedica frecarea între organe; 5. inflamația foițelor seroase se numește ascită.",
+        "answers":  [
+                        {
+                            "text":  "3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă referitoare la structurile și delimitările cavității toracice:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea pericardică este situată medial față de cavitățile pleurale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma separă cavitatea toracică de cavitatea abdomino-pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este delimitată de coaste și mușchii intercostali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pleurală se află lateral față de cavitatea pericardică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mediastinul include plămânii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsul care conține numai enunțuri corecte despre mecanismele de feedback: 1. feedback negativ scade producția unui factor când depășește valoarea de referință; 2. feedback pozitiv amplifică îndepărtarea de valoarea de referință până se ajunge la răspunsul dorit; 3. feedback negativ este responsabil pentru procese precum coagularea sângelui; 4. feedback pozitiv poate fi implicat în naștere sau expulzia placentei; 5. feedback negativ nu contribuie la menținerea homeostaziei.",
+        "answers":  [
+                        {
+                            "text":  "1, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă referitoare la subdiviziunile și regiunile cavității abdomino-pelviene:",
+        "answers":  [
+                        {
+                            "text":  "cadranele abdomino-pelviene nu au utilitate în practica clinică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipocondrul drept și stâng se află lateral de regiunea epigastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea hipogastrică se află inferior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea epigastrică se află superior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flancurile stâng și drept se află lateral de regiunea ombilicală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nivelurile de organizare structurală ale corpului uman, selectați răspunsul care conține doar afirmațiile corecte: 1. atomii se combină pentru a forma molecule; 2. celula reprezintă unitatea fundamentală a organismelor vii; 3. țesuturile sunt alcătuite din mai multe tipuri de organe; 4. organele sunt grupuri de celule care îndeplinesc aceeași funcție; 5. sistemele de organe îndeplinesc funcții complementare.",
+        "answers":  [
+                        {
+                            "text":  "2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3, 4, 5",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă despre procesele și funcțiile fundamentale ale organismului:",
+        "answers":  [
+                        {
+                            "text":  "anabolismul produce energie prin descompunerea materiei organice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "catabolismul produce energie prin descompunerea materiei organice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea reprezintă capacitatea organismului de a răspunde la stimuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reproducerea sexuată implică unirea ovulului cu spermatozoidul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcarea poate fi voluntară sau involuntară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți grupul de afirmații care conține numai enunțuri corecte despre membrane seroase și rolul lor: 1. pleura căptușește cavitatea pleurală și acoperă plămânii; 2. pericardul acoperă doar partea superioară a inimii; 3. peritoneul acoperă unele organe abdominale și pelviene; 4. lichidul seros secretat de membrane favorizează frecarea între organe.",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la cavitatea abdomino-pelviană, afirmația falsă este:",
+        "answers":  [
+                        {
+                            "text":  "subdiviziunea abdominală conține stomacul, intestinele și ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "subdiviziunea pelviană include vezica urinară și rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipogastricul se află inferior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flancurile stâng și drept se află lateral de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea epigastrică se află inferior față de regiunea ombilicală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați termenul corect pentru inflamația foițelor pleurale:",
+        "answers":  [
+                        {
+                            "text":  "pericardită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pneumotorax",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mediastinită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pleurezie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peritonită",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

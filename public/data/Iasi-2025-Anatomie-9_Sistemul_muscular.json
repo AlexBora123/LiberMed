@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Funcțiile mușchiului croitor nu includ:",
+        "answers":  [
+                        {
+                            "text":  "permite mișcarea articulației șoldului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite încrucișarea picioarelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează flexia coapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite mișcarea articulației genunchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rotește gamba lateral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte mușchi-funcție:",
+        "answers":  [
+                        {
+                            "text":  "fesierul mijlociu - adducția coapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierul mare - abducția gambei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierul mare - flexia membrului inferior în articulația șoldului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierul mijlociu - rotația coapsei medial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fesierul mic - adducția coapsei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre mușchii fesieri:",
+        "answers":  [
+                        {
+                            "text":  "fesierul mic este inervat de nervul fesier inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierii mare și mijlociu sunt inervați de nervul fesier superior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierul mare are origine doar pe suprafața laterală a ilionului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesierii mijlociu și mic au inserția pe aceeași structură osoasă de la nivelul femurului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fesierul mare are originea pe tractul iliotibial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul pectoral mic, față de pectoralul mare:",
+        "answers":  [
+                        {
+                            "text":  "este inervat de nervul pectoral lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constituie o parte semnificativă a peretelui anterior al axilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are formă triunghiulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un mușchi depresor al umărului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul pectoral medial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul croitor se inseră pe:",
+        "answers":  [
+                        {
+                            "text":  "suprafața medială a tibiei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosa iliacă a ilionului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spina iliacă antero-superioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trohanterul mare al femurului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trohanterul mic al femurului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte: \u003cbr\u003e\n1. mușchi gastrocnemian - nervul tibial, 2. mușchi semimembranos - nervul femural, 3. mușchi solear - nervul fibular profund, 4. mușchiul biceps femural - nervul fibular comun, 5. mușchiul fesier mare - nervul fesier inferior",
+        "answers":  [
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Privind mușchiul trapez, sunt corecte afirmațiile: \u003cbr\u003e\r\n1. mobilizează centura pectorală, 2. realizează abducția umărului și antebrațului, 3. are formă triunghiulară, 4. prezintă originea pe osul occipital și apofizele unor vertebre sacrate și lombare, 5. este inervat de nervul toracic lung, 6. se inseră pe acromionul de la nivelul claviculei, 7. se inseră pe spina scapulei, 8. realizează elevația umărului",
+        "answers":  [
+                        {
+                            "text":  "3, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3, 7, 8",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6, 7, 8",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Participă la mișcările unei articulații sferoidale mușchiul/mușchii:",
+        "answers":  [
+                        {
+                            "text":  "pectoral mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rotund pronator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "palmar lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "supinator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibial anterior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul cu originea pe corpurile vertebrelor T12-L5, care produce flexia trunchiului, este corect că:",
+        "answers":  [
+                        {
+                            "text":  "fibrele sale au un traiect paralel cu cel al fibrelor mușchiului care rotește gamba medial și flectează coapsa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe trohanterul mic al femurului, trecând peste o articulație sferoidală și o singură sinartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de același nerv care inervează un alt mușchi al coapsei, ce își realizează inserția prin tendonul patelar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră printr-o structură ce conține fibre de colagen dispuse în fascicule cu traiecte aleatorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele sunt corecte despre mușchii umărului și ai brațului: \u003cbr\u003e\r\n1. mușchiul biceps brahial se inseră pe olecranon, 2. mușchiul pectoral mic își are originea pe coastele I-III, 3. mușchiul pectoral mare formează o parte semnificativă din peretele anterior al axilei, 4. mușchiul triceps brahial este inervat de nervul radial, 5. mușchiul deltoid este inervat de nervul axilar, 6. mușchiul pectoral mare este inervat de nervul pectoral lateral",
+        "answers":  [
+                        {
+                            "text":  "1, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4, 5, 6",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 3, 4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 6",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un pacient străpuns în flancul stâng prezintă următorii mușchi afectați\u003cbr\u003e\n1. oblicul intern, 2. transversul abdominal, 3. oblicul extern. \u003cbr\u003e\nStabiliți ordinea, dinspre profund spre superficial:",
+        "answers":  [
+                        {
+                            "text":  "2, 1, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 3, 1",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3, 2",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii care realizează masticația sunt următorii, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "zigomatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pterigoidian lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maseter",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pterigoidian medial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul dorsalul mare se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "se inseră pe tuberculul mare al humerusului printr-un tendon lat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul accesor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite flexia brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un mușchi al peretelui inferior al trunchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcționează ca antagonist al pectoralului mare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul psoas mare se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se află pe fața posterioară a coapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează extensia coapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul femural",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are origine în același loc ca mușchiul iliac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are inserție pe corpurile vertebrelor T12-L3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Realizează flexia plantară a piciorului: \u003cbr\u003e\n1. mușchiul tibial anterior, 2. mușchiul gracilis, 3. mușchiul gastrocnemian, 4. mușchiul croitor, 5. mușchiul solear, 6. mușchiul peronier lung, 7. mușchiul peronier scurt",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5, 6",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre mușchii coapsei nu face parte mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "adductor lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "croitor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "popliteu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gracilis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adductor mare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din compartimentul posterior al coapsei face parte mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "adductor mic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sartorius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "triceps femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gracilis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "biceps femural",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți mușchii gambei: \u003cbr\u003e\n1. tibial anterior, 2. tibial posterior, 3. gastrocnemian, 4. extensor scurt al degetelor, 5. croitor, 6. rotund pronator, 7. biceps brahial, 8. triceps brahial, 9. deltoid, 10. fesier mare, 11. fesier mic",
+        "answers":  [
+                        {
+                            "text":  "4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "9, 10, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "5, 6, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7, 8, 9",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți mușchii membrului superior: \u003cbr\u003e\n1. tibial anterior, 2. tibial posterior, 3. gastrocnemian, 4. extensor scurt al degetelor, 5. croitor, 6. rotund pronator, 7. biceps brahial, 8. triceps brahial, 9. deltoid, 10. fesier mare, 11. fesier mic",
+        "answers":  [
+                        {
+                            "text":  "5, 6, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "9, 10, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6, 7, 8, 9",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți mușchii antebrațului: \u003cbr\u003e\n1. tibial anterior, 2. tibial posterior, 3. gastrocnemian, 4. extensor scurt al degetelor, 5. croitor, 6. rotund pronator, 7. biceps brahial, 8. triceps brahial, 9. deltoid, 10. fesier mare, 11. fesier mic",
+        "answers":  [
+                        {
+                            "text":  "6",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7, 8, 9",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul musculocutanat inervează mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "trapez",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "brahioradial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mare dințat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "triceps brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "brahial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul axilar inervează mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "triceps brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deltoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rotund pronator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pătrat pronator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul toracodorsal inervează mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "mare dorsal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pectoral mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trapez",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mare dințat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pectoral mic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul toracic lung inervează mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "triceps brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dințat anterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pectoral mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "biceps brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pectoral mic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul dințat anterior are inserție pe fața posterioară a scapulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul mare pectoral este inervat de nervul axilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul deltoid este un adductor important al brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "originea mușchiului biceps brahial este pe scapulă prin două capete: lung și mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile de mai sus sunt false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul triceps brahial este inervat de nervul:",
+        "answers":  [
+                        {
+                            "text":  "median",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toracodorsal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ulnar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul gracilis este inervat de nervul:",
+        "answers":  [
+                        {
+                            "text":  "ischiadic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fesier superior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "obturator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fesier inferior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul femural inervează următorii mușchi cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "adductor lung",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vast intermediar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drept femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "psoas iliac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "croitor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul tibial posterior este inervat de nervul femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul fesier mare este inervat de nervul fesier superior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semitendinosul este inervat de nervul fibular profund",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul tibial anterior este inervat de nervul fibular profund",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate afirmațiile de mai sus sunt false",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii mușchi au inserția pe mandibulă cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "zigomatic mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maseter",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pterigoidian lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pterigoidian medial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În loja antero-laterală a gambei sunt situați mușchii: \u003cbr\u003e\n1. tibial anterior, 2. extensori ai degetelor, 3. gastrocnemian, 4. peronier lung, 5. peronier scurt, 6. solear",
+        "answers":  [
+                        {
+                            "text":  "2, 4, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 6",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul biceps brahial nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este situat în partea anterioară a brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul musculocutanat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are origine pe procesul coronoid al scapulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are inserție pe radius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are două capete de origine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul sternocleidomastoidian nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "produce flexia capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe apofiza mastoidă a mandibulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un mușchi pereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înclină capul lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte dintre mușchii gâtului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul triceps brahial se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "face parte dintre mușchii anteriori ai brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are trei capete de inserție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are origine printr-un capăt pe spina scapulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul median",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe ulnă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul brahial se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "are origine pe fața posterioară a humerusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte dintre mușchii posteriori ai brațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină flexia brațului la nivelul cotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul ulnar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are inserție pe extremitatea proximală a radiusului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația corectă privind mușchiul croitor:",
+        "answers":  [
+                        {
+                            "text":  "este format din fibre musculare netede",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat sub mușchiul cvadriceps",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul obturator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are originea pe spina iliacă antero-superioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află în loja posterioară a coapsei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următorii mușchi este ischiogambier:",
+        "answers":  [
+                        {
+                            "text":  "adductor scurt",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drept femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adductor lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "biceps femural",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "psoas iliac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul solear nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este inervat de nervul tibial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află situat superficial față de mușchiul gastrocnemian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dă forma moletului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează flexia plantară a piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe calcaneu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul peronier lung se pot afirma următoarele cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "produce flexia plantară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe cuneiformul lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are origine pe porțiunea superioară a fibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce eversia piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe primul metatarsian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul temporal nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "realizează masticația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe mandibulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are origine pe osul temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din aceeași categorie ca mușchiul zigomatic (mimicii)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un mușchi pereche",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre mușchii care au rol în realizarea expresiilor faciale nu face parte:",
+        "answers":  [
+                        {
+                            "text":  "zigomatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orbicular al gurii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maseter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "buccinator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orbicular al ochiului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți mușchii care determină flexia capului:",
+        "answers":  [
+                        {
+                            "text":  "splenius al capului și drept anterior al capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lung al capului și splenius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lung al gâtului și longissimus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semispinal al capului și longissimus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lung al gâtului și drept anterior al capului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii gâtului nu includ mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "mușchii care coboară osul hioid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "buccinator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splenius al capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "longissimus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sternocleidomastoidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii anteriori ai antebrațului nu includ mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "flexor profund al degetelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexor radial al carpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "palmar lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abductor lung al policelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flexor superficial al degetelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii posteriori ai coapsei nu includ mușchiul:",
+        "answers":  [
+                        {
+                            "text":  "capătul lung al bicepsului femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semimembranos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semitendinos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capătul scurt al bicepsului femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iliopsoas",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii care comprimă cavitatea abdominală sunt următorii, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "mare dorsal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oblic intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transvers abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oblic extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drept abdominal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul expirației pot fi implicați următorii mușchi, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "transversul abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pectoralul mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oblic intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oblic extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dreptul abdominal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este un mușchi inspirator:",
+        "answers":  [
+                        {
+                            "text":  "intercostal extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "drept abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mare dorsal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intercostal intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "subscapular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structurile cu rol în susținerea organelor pelvine sunt următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul coccigian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul pubococcigian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul iliococcigian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma urogenitală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii antero-laterali ai abdomenului se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "sunt mușchi nepereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la flexia trunchiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprind mușchii drepți abdominali, care se află posterior de mușchiul pectoral mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt mușchi înguști",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt incluse 2 perechi de mușchi drepți",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

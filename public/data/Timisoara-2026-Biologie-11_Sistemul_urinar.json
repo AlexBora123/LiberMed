@@ -1,0 +1,3002 @@
+﻿[
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la funcțiile sistemului urinar:",
+        "answers":  [
+                        {
+                            "text":  "funcția primară a sistemului urinar este realizată de rinichi împreună cu alte organe asociate (structuri anexe)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii și structurile anexe asigură reglarea echilibrului acido-bazic în mediul intracelular, prin reglarea presiunii sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcția primară a sistemului urinar constă în reglarea compoziției și a concentrației lichidului interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii contribuie la menținerea presiunii sângelui prin reglarea volumului plasmei sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "principala funcție a sistemului urinar este formarea urinei din serul sanguin (un fluid complet lipsit de proteine)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la funcția sistemului urinar:",
+        "answers":  [
+                        {
+                            "text":  "reglează concentrația plasmatică a unor cationi (Na⁺, K⁺) și anioni (CO₃²⁻, HCO₃⁻)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este asigurată exclusiv de către rinichi prin procesul de filtrare a sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "principala funcție a sistemului urinar este formarea urinei din plasma sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine în reglarea concentrației plasmatice a carbonaților, nu și a bicarbonaților sau a calciului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "constă în menținerea concentrației electroliților intracelulari (sodiu, glucoză)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Constituie componente ale sistemului urinar următoarele:",
+        "answers":  [
+                        {
+                            "text":  "rinichii, organe pereche, localizați în cavitatea abdominală, retroperitoneal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica urinară, situată în cavitatea abdominală, posterior de simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureterul (organ pereche, tubular, care asigură transportul urinei de la rinichi la vezica urinară)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "structurile anexe (ureterul, uretrele)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "structurile anexe (ureterele, vezica urinară)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați elementele anatomice care fac parte din sistemul urinar:",
+        "answers":  [
+                        {
+                            "text":  "ureterul, organ pereche, tubular, care se întinde de la rinichi până la vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica urinară, organ nepereche, extensibil, situat posterior de simfiza pubiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra, formațiune tubulară, cu dimensiuni egale la ambele sexe și orientare anatomică specifică la sexul masculin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichiul, organ pereche, situat în cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra, organ pereche, conduce urina de la baza vezicii urinare spre spre uretere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul urinar include:",
+        "answers":  [
+                        {
+                            "text":  "ureterele, cu rol în transportul urinei spre vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii, organe pereche, cu rol în producerea urinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra, prin care se elimină urina din vezica urinară prin procesul micțiunii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica urinară, în care, între micțiuni, se acumulează până la 800 ml urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alte structuri anexe prin care urina este condusă la rinichi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structurile anexe ale sistemului urinar sunt reprezentate de:",
+        "answers":  [
+                        {
+                            "text":  "prostata, glandă endocrină, cu rol în micțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calicele mari, formate din confluența calicelor mici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureterele, care continuă pelvisul renal în afara rinichilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra, mai scurtă la femei decât la bărbați și poziționată anterior de vagin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pelvisul renal, formațiune bombată aflată la ieșirea din rinichi, în care se deschid tubii colectori",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rinichi este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "sunt organe pereche, situate în cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare rinichi prezintă la polul inferior o glandă suprarenală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe abdominale retroperitoneale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizați pe peretele abdominal posterior, acoperiți în întregime de peritoneul visceral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizați subdiafragmatic, de o parte și de alta a coloanei vertebrale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte cu privire la rinichi:",
+        "answers":  [
+                        {
+                            "text":  "sunt în număr de doi, dispuși retroperitoneal, cel stâng fiind situat mai sus decât cel drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poziția lor în cavitatea abdominală este menținută de către țesutul adipos și țesutul conjunctiv de vecinătate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situați lateral de coloana vertebrală și cântăresc minim 250 g",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt situați lateral de coloana vertebrală toracolombară și cântăresc în medie 175 g",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc medial de coloana vertebrală toracală și cântăresc minim 250 g",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmațiile adevărate privind localizarea și raporturile anatomice ale rinichilor:",
+        "answers":  [
+                        {
+                            "text":  "sunt dispuși în cavitatea abdominală, subdiafragmatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stabilesc prin polul lor superior raporturi cu glandele suprarenale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt dispuși retroperitoneal, în cavitatea abdominală, de o parte și de alta a coloanei vertebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt în număr de doi, în cavitatea pelvină (pelviană), lateral de coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuși lateral de coloana vertebrală, supradiafragmatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre localizarea și relațiile anatomice ale rinichilor este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la polul superior al fiecărui rinichi se află glanda suprarenală (o glandă endocrină care secretă hormoni derivați din colesterol, prin zona ei corticală, și catecolamine prin zona ei medulară)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii sunt dispuși subdiafragmatic, în cavitatea abdominală, posterior de seroasa peritoneală (peritoneu)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "polul superior al rinichiului stâng se află la o distanță mai mare de diafragmă decât cel al rinichiului drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe marginea medială, fiecare rinichi prezintă o convexitate ce cuprinde hilul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichii sunt dispuși supradiafragmatic, în cavitatea toracoabdominală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre morfologia și relațiile anatomice ale rinichiului este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la o persoană adultă, rinichiul este aproximativ de mărimea unui pumn și cântărește în medie 175 de grame",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în raport cu diafragma, rinichiul drept este situat mai jos decât rinichiul stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe marginea medială, fiecare rinichi prezintă o zonă concavă, hilul renal, la nivelul căruia intră în rinichi artera renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichiul stâng vine în raport anatomic cu lobul drept al ficatului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichiul stâng vine în contact cu splina, pe suprafața căreia lasă o depresiune, amprenta renală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Analizați cu atenție următoarele enunțuri. Răspunsul este A dacă enunțurile 1 și 3 sunt corecte, B dacă enunțurile 4 și 5 se referă la hilul renal și sunt ambele corecte, C dacă afirmațiile 3 și 5 sunt corecte, D dacă afirmațiile referitoare la polul superior al rinichilor sunt corecte și E dacă 1, 2, 4 sunt corecte:\u003cbr\u003e\n1. În raport cu diafragma, polul superior al rinichiului stâng este situat mai sus față de polul superior al rinichiului drept\u003cbr\u003e\n2. La polul superior al rinichiului drept se află glanda suprarenală dreaptă\u003cbr\u003e\n3. La exterior, rinichii sunt înveliți de o capsulă de țesut conjunctiv dens, de culoare albicioasă\u003cbr\u003e\n4. Pe fața anterioară a rinichiului se găsește o depresiune numită hilul renal\u003cbr\u003e\n5. Pe marginea medială a rinichilor se află hilul renal, la nivelul căruia intră în rinichi artera renală",
+        "answers":  [
+                        {
+                            "text":  "E",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "D",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "A",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la rinichi, selectați răspunsurile în care prima afirmație este falsă și cea de a doua adevărată:",
+        "answers":  [
+                        {
+                            "text":  "prezintă hilul renal, prin care intră în rinichi vena renală, provenită din vena cavă inferioară. La nivelul hilului intră în rinichi artera renală, ramură din trunchiul celiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă hilul renal – o convexitate pe marginea laterală. Sunt înveliți la exterior de o capsulă de țesut conjunctiv fibros (capsula renală)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt înveliți la exterior de o capsulă fibroasă, capsula Bowman. Rinichii sunt organe pline, care prezintă pe secțiune frontală cortexul și medulara",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona corticală cuprinde piramidele renale. Între piramidele renale se găsesc coloanele renale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt înveliți la exterior de capsula renală, formată din țesut conjunctiv dens neordonat. La interior, imediat sub capsulă, rinichiul prezintă zona medulară, care cuprinde piramidele renale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți dintre răspunsurile de mai jos pe cele care conțin o primă afirmație adevărată și a doua falsă, referitoare la aspecte anatomice și structurale ale rinichilor:",
+        "answers":  [
+                        {
+                            "text":  "vascularizația fiecărui rinichi este reprezentată de către o arteriolă renală și o venă suprarenală. Sistemul urinar are ca funcție primară reglarea compoziției și concentrației lichidului interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o secțiune frontală prin rinichi evidențiază două regiuni distincte: corticala renală și medulara renală. La adult, fiecare rinichi cântărește în medie 75 de grame",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în hilul fiecărui rinichi se află o arteră renală (care intră în rinichi) și o venă renală (care părăsește rinichiul). Fiecare rinichi eliberează urina într-o structură sub formă de pâlnie, denumită ureter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe suprafața medială a rinichiului se descrie la exterior o depresiune (concavitate) denumită hil. Rinichii sunt organe peritoneale (intraperitoneale), situate în cavitatea pelviană pe peretele anterior al acesteia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra este situată în continuarea pelvisului renal. Nefronul reprezintă structura la nivelul căreia se formează urina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la vascularizația rinichiului:",
+        "answers":  [
+                        {
+                            "text":  "vena renală se formează din unirea capilarelor venoase glomerulare și drenează sângele rinichiului spre vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vascularizația arterială a rinichilor este asigurată de cele două artere renale, ramuri ale aortei toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera renală, ramură a arterei aorte abdominale, pătrunde prin hilul renal în rinichi, unde se ramifică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în rinichi, artera renală se divide în artere din ce în ce mai mici, până la nivel de arteriole aferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena renală stângă (afluent al venei cave inferioare) primește și sângele venei gonadale stângi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "ramificațiile arterei renale care ajung în corticala renală dau naștere arteriolelor aferente (vizibile doar microscopic)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din capilarele peritubulare, sângele este drenat în final în vene de dimensiuni mici, care vor conflua în vene mai mari și acestea vor drena în final în vena renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera renală dă naștere direct rețelei capilare peritubulare a nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriola aferentă se află la originea capilarelor glomerulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena renală, care drenează sângele din rinichi, se deschide în sistemul port hepato-renal, iar acesta în venele cave",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe o secțiune frontală prin rinichi, se observă:",
+        "answers":  [
+                        {
+                            "text":  "calicele mici, calicele mari și pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "două regiuni distincte, una externă, corticala renală și una profundă, medulara renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pelvisul renal (un organ cavitar care colectează urina din calice și se continuă cu ureterul)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula renală care căptușește pelvisul renal și se continuă cu ureterul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubii uriniferi (proximali și distali) situați în zona medulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri anatomice se găsesc intrarenal:",
+        "answers":  [
+                        {
+                            "text":  "piramidele renale, formațiuni triunghiulare din zona medulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coloanele renale, prelungiri ale zonei medulare în corticala renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calicele mici, care se deschid în calicele mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "papilele renale, care se deschid în calicele mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calicele mari (rezultate fiecare din unirea câtorva calice mici)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la zona corticală a rinichiului:",
+        "answers":  [
+                        {
+                            "text":  "este reprezentată de calicele mari și mici, care converg spre pelvisul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține coloanele renale (prelungiri ale corticalei printre piramidele renale)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține ansele Henle, la nivelul cărora se reabsoarbe glucoza din filtratul glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține glomeruli renali și capsulele Bowman, arteriole aferente și eferente și porțiuni din tubii nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată la periferia rinichiului, sub capsulă, și trimite prelungiri în medulara renală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte referitoare la zona medulară a rinichiului:",
+        "answers":  [
+                        {
+                            "text":  "este formată din glomeruli care se continuă cu tubii colectori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține numeroase formațiuni triunghiulare cu baza spre hilul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află la periferia rinichiului, sub capsula renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține piramide renale, printre care se află coloane renale (prelungiri ale corticalei)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține părți din structura nefronilor (ansele Henle) și capilare peritubulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la piramidele renale:",
+        "answers":  [
+                        {
+                            "text":  "sunt orientate cu baza spre zona corticală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de la vârful lor pornesc calicele mari, care confluează în pelvisul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au vârful orientat spre corticala renală și prevăzut cu o papilă renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au în componență tubii colectori, în care ajunge urina de la mai mulți nefroni din zonă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au vârful orientat spre calicele mici și baza spre cortexul renal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați răspunsurile corecte:",
+        "answers":  [
+                        {
+                            "text":  "calicele mici se unesc și se deschid în pelvisul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "papilele renale, denumite și calice mici, se deschid în calicele mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calicele mari converg și se deschid în pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pelvisul renal se continuă cu ureterul, care conduce urina spre vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "câteva calice mici se unesc pentru a forma un calice mare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte referitoare la pelvisul renal:",
+        "answers":  [
+                        {
+                            "text":  "este o structură cu rol în procesul de filtrare a urinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ cavitar în formă de pâlnie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se continuă cu un tub lung numit ureter, care ajunge în vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "modul în care calicele mari converg pentru a forma pelvisul renal se observă pe o secțiune a rinichiului în plan frontal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschide la nivelul vezicii urinare – o structură cavitară situată în hipogastru",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate cu privire la nefron:",
+        "answers":  [
+                        {
+                            "text":  "este format dintr-o capsulă glomerulară (Bowman), o rețea de capilare (glomerulul) și un sistem tubular cu rol în transportul filtratului glomerular (care suferă modificări cantitative și calitative, transformându-se în urină)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă structura la nivelul căreia se formează urina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este unitatea funcțională a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "numărul de nefroni este foarte mare, aproximativ 10\u003csup\u003e5\u003c/sup\u003e per rinichi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se compune dintr-un glomerul, căruia îi corespunde un singur tub colector cu mai multe segmente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura nefronului se regăsesc următoarele elemente:",
+        "answers":  [
+                        {
+                            "text":  "două arteriole, una aferentă și alta eferentă, care încadrează glomerulul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un sistem tubular, cu rol în transportul filtratului glomerular (respectiv, al urinei)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o capsulă fibroasă (țesut conjunctiv fibros neordonat) – capsula Bowman",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un glomerul (rețea de capilare arteriale) situat în cortexul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilare glomerulare provenite din arteriola aferentă, care aduce la glomerul sângele ce urmează a fi epurat de reziduurile metabolice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Din structura nefronului fac parte următoarele:",
+        "answers":  [
+                        {
+                            "text":  "mai mulți glomeruli care se găsesc atât în corticala, cât și în medulara renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ansa Henle, care se continuă cu tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o succesiune de tubi la nivelul cărora au loc procese de reabsorbție și secreție tubulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un singur glomerul, localizat în medulara renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o rețea de capilare (glomerulul), constând în terminații ale arteriolei aferente (vas de dimensiuni microscopice)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Din structura nefronului fac parte următoarele:",
+        "answers":  [
+                        {
+                            "text":  "tubul contort proximal, ansa Henle și tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul colector – în care ajunge urina de la un singur nefron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul – rețea de capilare care se reunesc formând arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula glomerulară – rețea macroscopică de capilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul – rețea de capilare rezultate din ramificarea arteriolei aferente",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmațiile false referitoare la nefron:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul glomerulului se termină sub formă de rețea arteriolele aferente de dimensiuni microscopice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alcătuirea porțiunii tubulare a unui nefron participă o unică structură – capsula ce înconjoară glomerulul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele părăsește glomerulul renal prin arteriolele eferente, care ulterior formează rețeaua capilarelor peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele peritubulare drenează în vene mici, care confluează între ele, dând naștere unor vene mai mari, iar acestea formează în cele din urmă vena renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capsula Bowman sau capsula glomerulară are o structură conjunctiv-fibroasă și învelește capilarele peritubulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nefronul are în componența sa următoarele structuri, excepând:",
+        "answers":  [
+                        {
+                            "text":  "trei segmente tubulare care se succed în ordinea: tub contort proximal, ansa Henle, tub colector",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o rețea de capilare arteriale (capilarele peritubulare) înconjurate de capsula Bowman",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula glomerulară, fibroasă (capsula Bowman)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o capsulă cu pereți permeabili în care intră fluidul provenit din plasma sanguină (filtrat prin fante submicroscopice)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ansa Henle, cu două ramuri, una descendentă și alta ascendentă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din structura nefronului fac parte următoarele elemente:",
+        "answers":  [
+                        {
+                            "text":  "glomerulul (fiecare nefron prezintă un singur glomerul)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul colector, situat pentru fiecare nefron, în continuarea tubului contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubul contort distal, aflat în continuarea ramurii ascendente a ansei Henle",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula glomerulară, în concavitatea căreia se capilarizează arteriola eferentă, formând rețeaua peritubulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubul contort proximal, aflat în continuarea capsulei Bowman",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "din arteriola aferentă sângele trece direct în arteriola eferentă, care se recapilarizează la nivelul glomerulului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele din capilarele venoase peritubulare se reîntoarce la glomerul prin arteriola eferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele peritubulare transportă filtratul glomerular spre tubii uriniferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele arterial pătrunde în glomerulul renal prin arteriola aferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele peritubulare, provenite din arteriola eferentă, formează o rețea în jurul tubilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați răspunsurile corecte cu privire la vasele de sânge de la nivelul nefronului:",
+        "answers":  [
+                        {
+                            "text":  "din arteriolele aferente se formează rețeaua capilarelor peritubulare, care vor drena în vasele renale de tip venos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din arteriolele aferente, de dimensiuni microscopice, se formează rețeaua de capilare glomerulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin arteriola aferentă pătrunde în glomerul sângele care a fost adus la rinichi de artera renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele peritubulare drenează în vene mici, care confluează apoi pentru a forma vene mai mari, care se vor uni în final pentru a forma vena renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în jurul capsulei glomerulare este dispusă rețeaua capilarelor peritubulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la glomerulul renal, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul său, sângele intră prin arteriola aferentă și iese prin arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin procesul de filtrare tubulară, realizează trecerea fluidului din plasma sanguină în capsula glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin procesul de filtrare, realizează trecerea plasmei sanguine și a eritrocitelor în capsula Bowman",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o rețea de capilare care se găsește între două arteriole, aferentă și eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format dintr-o rețea de capilare provenite din arteriola aferentă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre tubii nefronului, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "ansa Henle, prima porțiune tubulară, se continuă cu tubul contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramura ascendentă a ansei Henle se continuă cu tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul contort distal se deschide în tubul colector, care adună urină de la mai mulți nefroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ansa Henle prezintă o ramură descendentă, ansa propriu-zisă și o ramură ascendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul contort distal se află în continuarea tubului proximal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre tubii nefronului nu este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "tubul contort distal este situat în continuarea capsulei Bowman",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul contort distal reprezintă continuarea ramurii ascendente a ansei Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubul contort proximal este situat în continuarea ansei Henle",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul contort proximal este situat în cortexul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ansa Henle continuă tubul contort proximal și are forma literei „U”",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Urina se formează la nivelul diferitelor părți componente ale nefronului prin:",
+        "answers":  [
+                        {
+                            "text":  "trecerea apei prin osmoză, datorită proteinelor prezente în capsula Bowman",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția tubulară, prin care sunt transportate (din tubi în sânge) proteine și alte macromolecule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția tubulară, prin care se realizează transportul unor substanțe din capilarele peritubulare (din sânge) în tubul contort distal (în filtratul glomerular)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrarea plasmei, cu o rată de aproximativ 105 ml/min la femei – 125 ml/min la bărbați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trecerea din capilarele glomerulare în capsula glomerulară a fluidului provenit din plasma sanguină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la fiziologia nefronului:",
+        "answers":  [
+                        {
+                            "text":  "secreția tubulară este un proces activ care, prin modificarea concentrației urinare a unor ioni, contribuie la menținerea homeostaziei sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția apei la nivelul tubului contort distal al nefronului și al tubului colector este stimulată de către ADH (hormonul antidiuretic)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin filtrare, eritrocitele trec din capilarele glomerulare în filtratul glomerular, fiind responsabile de culoarea chihlimbarie a urinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul glomerulului și al capsulei Bowman are loc filtrarea plasmei sanguine și se formează filtratul glomerular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera renală se evidențiază pe o secțiune frontală a rinichiului și provine din artera aortă abdominală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesul de filtrare este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "are ca rezultat concentrația finală a urinei (menținută și după procesele de reabsorbție și secreție)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune trecerea serului sanguin și a proteinelor plasmatice din capsula glomerulară în tubul contort proximal, rezultând filtratul glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune trecerea fluidului din plasma sanguină în capsula glomerulară, rezultând filtratul glomerular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc deoarece permeabilitatea capilarelor glomerulare este mai mare decât cea a altor capilare din corp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se realizează pe seama presiunii sanguine mai mari în capilarele glomerulare comparativ cu alte capilare din corp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Filtrarea reprezintă procesul prin care:",
+        "answers":  [
+                        {
+                            "text":  "apa și moleculele mici din plasmă trec din vasele de sânge glomerulare în capsula Bowman, de unde vor ajunge în tubul proximal al nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presiunea sângelui din capilarele glomerulare este mai mare decât presiunea din capilarele care vascularizează alte organe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanțele cu moleculă mare dizolvate în plasmă (glucoza, aminoacizii, polipeptidele) sau diferiți ioni trec din capilarele glomerulare în capsula glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanțele trec din urină înapoi în sânge la nivelul capilarelor glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanțele cu moleculă mare dizolvate în plasmă (proteinele) trec pasiv din capilarele glomerulare în capsula glomerulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la filtrarea glomerulară se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este un mecanism activ realizat cu consum de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc cu o rată de filtrare glomerulară de aproximativ 105 ml de plasmă/minut, la femei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "forțează trecerea moleculelor de glucoză prin mecanism activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură trecerea moleculelor mici și a apei prin „filtrul glomerular” în capsula Bowman, fiind condiționată de presiunea hidrostatică a sângelui în arteriola aferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este favorizată de presiunea hidrostatică negativă a sângelui din capilarele glomerulare și peritubulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la filtrarea glomerulară:",
+        "answers":  [
+                        {
+                            "text":  "prin glomerulii renali se filtrează la bărbat aproximativ 125 ml de plasmă în interval de o oră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulii nefronilor renali filtrează 7,5 litri de plasmă într-o oră",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arteriola eferentă are un diametru mai mic decât cea aferentă, ceea ce va genera o presiune mai mare în arteriola aferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endoteliul capilar glomerular, cu permeabilitate mai mică decât alte capilare din corp, nu va permite trecerea apei în capsula Bowman",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă trecerea plasmei sanguine prin „filtrul glomerular”, reprezentat de fantele submicroscopice ale capilarelor glomerulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "plasma sanguină este filtrată prin fantele submicroscopice ale capilarelor glomerulare, rezultatul fiind filtratul glomerular (în medie, aproximativ 180 l/zi)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul glomerulului are loc reabsorbția glucozei și a aminoacizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanțele cu moleculă mică trec din capilarele glomerulare în capsula glomerulară prin procesul de filtrare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin glomerulii nefronilor renali se filtrează aproximativ 7,5 litri de plasmă sanguină pe oră, ceea ce corespunde unei rate a filtrării de aproximativ 125 ml/minut, la bărbați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția tubulară este un proces pasiv, prin care compuși chimici cum sunt creatinina, protonii și unii hormoni proteici, trec din sânge în filtratul ajuns în tubi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de filtrare glomerulară:",
+        "answers":  [
+                        {
+                            "text":  "excretă moleculele din capilarele peritubulare în tubii nefronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură trecerea apei și a moleculelor mici din plasma capilarelor glomerulare în interiorul capsulei Bowman",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este trecerea fluidului din plasma sanguină în capsula glomerulară prin fante submicroscopice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă urina la uretere și de aici la vezica urinară, la uretră și în exteriorul organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare deoarece permeabilitatea capilarelor glomerulare este mai mare decât a altor capilare din corp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel glomerular se filtrează:",
+        "answers":  [
+                        {
+                            "text":  "aproximativ 12,5 de ml de plasmă pe minut la bărbați (rată de filtrare tubulară)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 7,5 l de plasmă sanguină pe oră",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elementele figurate – eritrocite, trombocite, leucocite – prezente în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 105 ml de plasmă pe minut la femei (rată de filtrare glomerulară)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apă, glucoză, aminoacizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "arteriola aferentă – capilarizare – rețea de capilare cu fante submicroscopice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tub contort proximal – microvilozități – suprafață mărită de contact cu lumenul tubului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtratul glomerular – absența proteinelor – prezența glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula glomerulară – capsula Bowman – continuare directă cu ansa Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtratul glomerular – absența glucozei – prezența proteinelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la rețeaua capilarelor peritubulare:",
+        "answers":  [
+                        {
+                            "text":  "este o rețea de capilare care se formează prin recapilarizarea arteriolei aferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în această rețea, sângele ajunge direct din arteriola aferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește sângele care a trecut prin glomerulul renal și arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul ei ajung prin reabsorbție cantități variabile de apă, săruri și alte molecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul ei ajung substanțele reabsorbite din tubii uriniferi ai nefronilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubului contort proximal:",
+        "answers":  [
+                        {
+                            "text":  "există milioane de microvilozități în perete, cu rolul de a mări foarte mult suprafața de contact cu conținutul lumenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajunge filtratul glomerular care a străbătut ansa Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au loc procese de reabsorbție a ionilor de sodiu prin transport activ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajunge filtratul glomerular care părăsește capsula glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au loc procese de reabsorbție a unor ioni (Na⁺ și K⁺) și a moleculelor proteice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte cu privire la reabsorbția tubulară:",
+        "answers":  [
+                        {
+                            "text":  "se desfășoară doar prin mecanisme active de transport și de aceea se numește transport selectiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportul moleculelor este în general efectuat de transportori membranari specifici (transport selectiv)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele transportoare specifice transferă substanțele din celulele tubulare în interstițiu și de aici în sângele capilarelor peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc în toate segmentele tubulare ale nefronului (tub contort proximal, ansa Henle, tub contort distal)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza și aminoacizii se reabsorb fiecare printr-un transport activ, utilizând ATP ca sursă de energie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubului contort proximal:",
+        "answers":  [
+                        {
+                            "text":  "are loc reabsorbția apei prin osmoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ionii de clor se reabsorb prin transport activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc filtrarea plasmei sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția ionilor se face atât prin mecanisme active (Na⁺), cât și pasive (Cl⁻)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de sodiu și a altor ioni se realizează prin osmoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor proximali ai nefronilor are loc:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția cationilor de sodiu creează un gradient electric de o parte și de alta a peretelui tubului, gradient care va facilita transportul pasiv al ionilor de clor în capilarele peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrarea plasmei sanguine cu formarea filtratului glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de sodiu prin difuziune facilitată din capilarele peritubulare în lumenul tubului proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin transport activ a ionilor de sodiu, a glucozei și a aminoacizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția apei prin osmoză, ca urmare a gradientului osmotic creat prin concentrarea NaCl în capilarele peritubulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "ca urmare a gradientului electric, ionii de Cl⁻ părăsesc filtratul glomerular urmând ionii de Na⁺, ceea ce va conduce la concentrarea NaCl în capilarele peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin acumularea ionilor de Na⁺ în capilarele peritubulare, în cursul procesului de reabsorbție tubulară, se creează o diferență de sarcină electrică (gradient electric) de o parte și de alta a peretelui tubului proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osmoza asigură reabsorbția glucozei la nivelul tubului proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin concentrarea NaCl în capilarele peritubulare se creează un gradient osmotic între acestea și tubul proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin acumularea ionilor de Na⁺ în capilarele glomerulare, în cursul procesului de filtrare, se creează o diferență de sarcină electrică (gradient electric) de o parte și de alta a peretelui tubului proximal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați informațiile corecte referitoare la procesul de reabsorbție în tubul proximal și la modificările pe care acesta le produce în compoziția filtratului:",
+        "answers":  [
+                        {
+                            "text":  "în tubul contort proximal se reabsorb ureea, amoniacul, filtratul glomerular și acidul uric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin osmoză a apei din filtratul glomerular duce la egalizarea concentrației NaCl între capilarele peritubulare și tubul proximal (fluidul din tubul proximal devine izoton cu plasma din capilarele peritubulare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în tubul contort proximal se reabsorb proteine cu greutate moleculară mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția Na⁺ prin osmoză crește concentrația de Na⁺ a filtratului glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în tubul contort proximal se reabsorb glucoza și sodiul prin transport activ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor proximali are loc:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția prin transport activ a ionilor de sodiu din fluidul tubului proximal în capilarele peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apariția unui gradient electric de-o parte și de alta a peretelui tubului datorită acumulării Na⁺ în capilarele peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția anionilor de clor prin transport facilitat de gradientul electric creat de o parte și de alta a peretelui tubului, ionii de clor urmând pasiv ionii de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția pasivă a ionilor de sodiu și a celor de clor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de sodiu prin transport facilitat, din capilarele peritubulare în fluidul tubului proximal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reabsorbția tubulară la nivelul tubului proximal al nefronului se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "asigură transportul din capilarele peritubulare în lumenul tubului al unor cantități fixe de apă și de compuși organici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este rezultatul particularităților structurale (pereții tubului conțin milioane de microvilozități care cresc suprafața de absorbție) și funcționale (prezența unor transportori membranari specifici) la acest nivel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se realizează prin transport activ pentru glucoză și aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa, sărurile și ureea sunt reabsorbite în totalitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa se deplasează în gradient osmotic, în direcția concentrației mai mari a clorurii de sodiu, pe care o diluează până când filtratul din tubul proximal devine izoton cu plasma din capilarele peritubulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Reabsorbția glucozei și a aminoacizilor se realizează:",
+        "answers":  [
+                        {
+                            "text":  "în ansa Henle (izoosmotic)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în tubul contort distal prin osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în tubul contort proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin transport pasiv (cu consum de ATP)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin transport activ (cu consum de ATP)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul ansei Henle:",
+        "answers":  [
+                        {
+                            "text":  "acumularea de sare în interstițiul medularei determină hipertonicitatea acestuia și crearea unui gradient osmotic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa se reabsoarbe din ramura descendentă a ansei, dinspre porțiunea proximală spre cea distală, precum și la vârful ansei Henle",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc reabsorbția ionilor de sodiu și clor în ramura ascendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc reabsorbția ionilor de sodiu și clor în ramura descendentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acumularea de sare în interstițiul medularei creează un gradient electric, datorită căruia apa din filtratul ajuns în ramura ascendentă trece în interstițiu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ansa Henle:",
+        "answers":  [
+                        {
+                            "text":  "prezintă o ramură descendentă și una ascendentă, în fiecare realizându-se atât reabsorbția apei în cantitate mare, cât și cea a ionilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o ramură descendentă, în care se realizează reabsorbția ionilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o ramură descendentă, în care se realizează reabsorbția apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o ramură ascendentă, în care se realizează reabsorbția masivă a apei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o ramură ascendentă, în care se realizează reabsorbția ionilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul ansei Henle au loc:",
+        "answers":  [
+                        {
+                            "text":  "pătrunderea filtratului glomerular din ramura ascendentă a ansei în tubul contort proximal (după reabsorbția selectivă din tubul proximal)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pătrunderea filtratului glomerular din tubul contort proximal în ramura descendentă a ansei (după reabsorbția selectivă din tubul proximal)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția în totalitate a apei, sodiului și clorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ieșirea Na⁺ și Cl⁻ în interstițiul medularei la nivelul ramurii ascendente, pe care o străbate fluidul din tub",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procese de reabsorbție prin transport activ a apei, sodiului și produșilor azotați",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la ansa Henle și la mecanismul contracurent:",
+        "answers":  [
+                        {
+                            "text":  "ansa Henle propriu-zisă se află superficial în medulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acumularea de sare în interstițiul medularei determină hipertonicitatea acesteia și, deci, un gradient osmotic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul ramurii ascendente a ansei Henle, ionii de sodiu și cei de clor ies în țesuturile din jurul tubilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca urmare a gradientului osmotic creat de acumularea de NaCl, moleculele de apă părăsesc ramura descendentă a ansei și vârful acesteia, trecând în interstițiul medularei, pentru a ajunge în cele din urmă în circulația sanguină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca urmare a gradientului osmotic creat de acumularea de NaCl, moleculele de apă părăsesc ramura ascendentă a ansei trecând în interstițiul medularei, pentru a ajunge în cele din urmă în circulația sanguină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mecanismul contracurent al circulației apei sunt false următoarele:",
+        "answers":  [
+                        {
+                            "text":  "acumularea de ioni de sodiu și clor în medulara rinichiului determină ieșirea apei din ramura descendentă, din ansa propriu-zisă (structuri ale nefronului) și din tubul colector",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipertonicitatea interstițiului medularei va determina, prin gradient osmotic (datorat clorurii de sodiu), trecerea apei din filtrat în interstițiu, în ramura descendentă și vârful ansei Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acumularea de ioni de sodiu și clor în medulara rinichiului determină ieșirea apei din anumite structuri ale nefronului (cum este tubul colector) în interstițiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliminarea ureei favorizează circulația apei, care se deplasează către fluxul sanguin, contribuind la concentrarea urinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliminarea ureei favorizează circulația apei, care se deplasează către papila renală și pelvisul renal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ramura ascendentă a ansei Henle, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la acest nivel, intră ionii de natriu și cei de clor din interstițiul medularei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul ei nu se reabsoarbe apă (sau doar în cantități foarte mici)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urcă din medulară înapoi în corticală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite reabsorbția ionilor de natriu și clor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este foarte permeabilă pentru apă, care se reabsoarbe prin mecanismul contracurent",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre structurile nefronului este considerată impermeabilă pentru apă?",
+        "answers":  [
+                        {
+                            "text":  "tubul proximal (aflat în continuarea capsulei glomerulare)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul (rețea de capilare)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramura ascendentă a ansei Henle (care urcă din medulară spre corticală)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul colector și capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramura descendentă a ansei Henle (care coboară spre profunzimea medularei)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de reabsorbție tubulară selectivă:",
+        "answers":  [
+                        {
+                            "text":  "recuperează nutrienți, săruri și apă din lichidul tubului proximal și distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă urina la uretere, apoi la vezica urinară, uretră și în exteriorul organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forțează apa și moleculele mici din plasmă să treacă din capilarele glomerulare în tubul nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă substanțe în capilarele peritubulare pentru a le întoarce în curentul sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excretă moleculele din capilarele peritubulare în tubii nefronului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesele de formare a urinei este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "secreția tubulară constă în transportul anumitor constituenți chimici din sângele din capilarele peritubulare în fluidul din tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin filtrare, substanțele dizolvate în plasmă (moleculele mici, cum este glucoza) trec din capilarele glomerulare în capsula Bowman",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrarea are loc și la nivelul tubului proximal și distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul reabsorbției, prin celulele epiteliale tubulare sunt transportate din lumenul tubului în capilarele peritubulare cantități variabile de săruri, apă și alte molecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin filtrare, substanțele dizolvate în plasmă (molecule mari, cum sunt proteinele) trec din capilarele glomerulare în capsula Bowman",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubului contort distal se realizează:",
+        "answers":  [
+                        {
+                            "text":  "prin difuziune, filtrarea apei din capilarele glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția amoniacului, a creatininei și a acidului uric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin transport activ, reabsorbția clorurii de sodiu și de potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin transport pasiv, reabsorbția ionilor (natriu, clor, potasiu)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția apei sub influența hormonului antidiuretic – ADH",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor contorți distali are loc:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția apei sub influența ADH-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția selectivă a ionilor prin transport activ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția unor medicamente și a unor hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția glucozei și a potasiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrarea plasmei sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de secreție tubulară:",
+        "answers":  [
+                        {
+                            "text":  "este un proces pasiv, care realizează transportul compușilor chimici în sânge din fluidul tubular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează transportul unor compuși chimici din capilarele peritubulare în fluidul din tubi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc în tubii nefronului (mai ales în tubul contort distal) și în tubii colectori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un proces activ, care realizează transportul compușilor chimici din sânge în fluidul din tubi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc predominant în tubii contorți proximali și în capsula glomerulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt secretate la nivelul tubilor nefronului:",
+        "answers":  [
+                        {
+                            "text":  "ionii de clor, medicamente (acid uric), ioni de amoniu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritropoietină și renină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creatinina, ionii de potasiu, protonii (H⁺)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii, glucoza și proteinele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele medicamente (antibiotice)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "pentru că tubul colector (în drumul său spre pelvisul renal) coboară în medulara renală hipertonă, apa este extrasă din acest tub prin osmoză, ajungând în final înapoi în circulația sanguină generală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consecutiv proceselor care au loc la nivelul tubului contort distal, filtratul devine urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consecutiv proceselor care au loc la nivelul tubului contort distal, urina se transformă în filtrat glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru că tubul colector (în drumul său spre pelvisul renal) coboară în medulara renală hipotonă, apa este extrasă din acest tub prin osmoză, ajungând în final înapoi în circulația sanguină generală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția tubulară este un proces activ, în care anumiți compuși chimici sunt transportați din sângele capilarelor peritubulare în fluidul din tubul contort distal și tubul colector",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de secreție tubulară:",
+        "answers":  [
+                        {
+                            "text":  "excretă moleculele sau ionii din capilarele peritubulare în tubii nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă urina la uretere, apoi la vezica urinară, uretră și în exteriorul organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "modifică concentrația ionilor pentru a menține homeostazia sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "forțează apa și moleculele mici din plasmă să treacă din capilarele glomerulare în tubul nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un proces activ în care anumiți compuși chimici sunt transportați din sânge în filtratul ajuns în tubi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Direcția de traversare a structurilor componente ale nefronului de către filtratul glomerular este:",
+        "answers":  [
+                        {
+                            "text":  "tub proximal – ansa propriu-zisă – ramură ascendentă a ansei Henle – ramură descendentă a ansei Henle – tub distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tub proximal – ramură descendentă a ansei Henle – ansa propriu-zisă – ramură ascendentă a ansei Henle – tub distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ramură descendentă a ansei Henle – ramură ascendentă a ansei Henle – tub proximal – tub distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramură ascendentă a ansei Henle – ramură descendentă a ansei Henle – tub proximal – tub distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tub distal – ramură ascendentă a ansei Henle – ramură descendentă a ansei Henle – ansa propriu-zisă – tub proximal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte cu privire la aspectele funcționale ale nefronului:",
+        "answers":  [
+                        {
+                            "text":  "glomerulul și capsula glomerulară realizează filtrarea plasmei sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în tubii proximali, celulele prezintă la polul apical microvilozități",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în tubii distali are loc secreția unor medicamente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în ansa Henle, sodiul este reabsorbit prin transport activ în ramura ascendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în tubii proximali se face reabsorbția apei prin transport activ",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ADH și rolul său în controlul eliminării apei din organism, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "este un hormon secretat de hipotalamus și eliberat de lobul posterior al hipofizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deschide, printr-un mecanism chimic complex, porii din membranele celulare și permite trecerea apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția sa este inhibată când receptorii din hipofiză percep modificări ale concentrației unor ioni în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în caz de exces de apă în organism, prin intermediul receptorilor hipotalamici, este inhibată secreția de ADH, ca urmare, scade reabsorbția apei în tubii distali și colectori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în caz de deshidratare, prin intermediul receptorilor hipotalamici, scade eliberarea de ADH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ADH și rolul său în controlul eliminării apei din organism, nu este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "când receptorii hipotalamici detectează o scădere a concentrației ionilor de sodiu, dar și a altor ioni în sânge, are loc inhibarea secreției de ADH și scăderea reabsorbției de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la exces de apă în organism, crește secreția de ADH, ceea ce va duce la eliminare crescută de apă și urină diluată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează printr-un mecanism complex, care determină închiderea porilor membranei celulelor din peretele tuturor tubilor nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul controlează permeabilitatea membranei celulelor din peretele tubilor distali și colectori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu intervine în reabsorbția apei în tubul colector",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "ADH-ul este eliberat din lobul posterior al glandei hipofize atunci când:",
+        "answers":  [
+                        {
+                            "text":  "există un exces de apă în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația plasmatică a ionilor este scăzută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația ionilor de sodiu sau a altor ioni din sânge este crescută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organismul este deshidratat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii chimici din hipotalamus sunt stimulați de variațiile concentrației sodiului (de creșterea acesteia)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Eliberarea ADH-ului din lobul posterior al glandei hipofize este inhibată atunci când:",
+        "answers":  [
+                        {
+                            "text":  "crește osmolaritatea plasmei (concentrație plasmatică a ionilor crescută)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organismul este deshidratat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii chimici din hipotalamus sunt stimulați de creșterea concentrației sodiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația ionilor de sodiu (sau a altor ioni) din sânge este scăzută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "există un exces de apă în organism",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre aldosteron și rolul său în reglarea funcției renale, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "stimulează secreția potasiului din sânge în fluidul tubului contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excesul secreției hormonului apare în boala Addison",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează eliminarea apei și reabsorbția potasiului la nivelul tubilor proximali ai nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are ca efect stimularea reabsorbției ionilor de sodiu din tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretat de către cortexul glandelor suprarenale, acționează în principal asupra tubului contort distal al nefronului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Rolul aldosteronului este de a:",
+        "answers":  [
+                        {
+                            "text":  "stimula reabsorbția ionilor de sodiu din tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimula eliminarea potasiului din organism (prevenind astfel tulburări ale funcției cardiace)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimula secreția ionilor de sodiu în fluidul din tubul contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimula reabsorbția apei (apa „urmează” ionii de sodiu)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimula secreția potasiului din sânge în fluidul tubului contort distal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "renina este o substanță eliberată de rinichi și care intervine în mecanismele de reglare a presiunii arteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezechilibrul sodiului și potasiului, deshidratarea, hipotensiunea sunt semne ale afecțiunii denumite boala Addison",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția insuficientă de aldosteron reprezintă o caracteristică a afecțiunii denumite boala Addison",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea potasiului din sânge este rezultatul unui catabolism proteic exagerat, stimulat de aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesul de reabsorbție tubulară este neselectiv, fiind reabsorbiți toți compușii din filtratul glomerular prin transport pasiv",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre urină și compoziția acesteia, sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "este un lichid care are în mod obișnuit culoare galbenă sau chihlimbarie și un conținut de apă de aproximativ 95%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă lichidul rezultat din procesele de filtrare, reabsorbție și secreție care au loc la nivelul nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în urină nu se regăsesc amoniacul și acidul uric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în compoziția urinei intră compuși azotați (ureea), ca și diferiți ioni și săruri, care se pot regăsi în procent de aproximativ 5%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un lichid de culoare verzuie, datorată biliverdinei (pigment rezultat din degradarea hemului), cu un conținut în apă de aproximativ 75%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În urină pot fi prezente anumite substanțe:",
+        "answers":  [
+                        {
+                            "text":  "pigmenți derivați din substanțe prezente în dietă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urobilinogenul, produs din bilirubină în intestin (sub acțiunea bacteriilor locale), de unde este transportat la ficat și de aici, prin circulația sanguină, la rinichi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpi cetonici, în cantități crescute la persoanele sănătoase și scăzute la persoanele cu diabet zaharat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormoni și diferite medicamente (spre exemplu, unele antibiotice)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uree, sintetizată în ficat, prin metabolizarea aminoacizilor și utilizarea grupărilor amino (-NH₂) ale acestora",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre uree se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se sintetizează în ficat, prin ciclul ornitinei (o serie ciclică de reacții enzimatice pe care le parcurge amoniacul)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un produs al metabolismului lipidelor în procesul de conversie a acestora la compuși furnizori de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inofensivă pentru celulele organismului, indiferent de concentrație, eliminarea ei prin urină fiind facultativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "odată sintetizată, trece în circulația sanguină și va ajunge la rinichi, de unde va fi eliminată prin urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un produs rezidual al catabolismului aminoacizilor și al utilizării grupărilor aminice rezultate din dezaminarea acestora",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate cu privire la uree:",
+        "answers":  [
+                        {
+                            "text":  "este o substanță organică, sintetizată în ficat prin ciclul ureei (sau ciclul ornitinei)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în structura chimică a moleculei de uree se regăsesc atomi de azot, carbon, oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în procesul de formare a urinei, ureea, alături de alte reziduuri azotate, părăsește lumenul tubului colector în porțiunea lui profundă, acumulându-se în profunzimea medularei renale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în procesul de formare a urinei, ureea se acumulează în corticala renală, unde contribuie la creșterea concentrației moleculelor organice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o substanță anorganică, extrem de toxică pentru toate celulele organismului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ionii prezenți în urină, sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "cationii, ioni cu sarcină negativă, sunt reprezentați de clor și fosfați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrațiile plasmatice ale sodiului și potasiului sunt influențate de aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ionul sulfat și ionul de clor sunt anioni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calciul (Ca²⁺) și magneziul (Mg²⁺) aparțin cationilor și sunt bivalenți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "potasiul și sodiul sunt cationi monovalenți, a căror concentrație urinară este reglată de aldosteron",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre anionii din urină este fals că:",
+        "answers":  [
+                        {
+                            "text":  "sunt ioni cu sarcină negativă, monovalenți (K⁺), bivalenți (calciul) sau trivalenți (sulfații)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ SO₄²⁻, PO₄³⁻",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfații nu aparțin acestei categorii de ioni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ ionul de amoniu (NH₄⁺) sub forma clorurii de amoniu (NH₄⁺Cl\u003csup\u003e-\u003c/sup\u003e)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Cl⁻ este un anion monovalent",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre caracteristicile și compoziția urinei umane:",
+        "answers":  [
+                        {
+                            "text":  "culoarea galben, galben pai sau chihlimbariu a urinei poate fi dată de urobilinogen sau de pigmenți derivați din substanțele prezente în dietă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezența hematiilor în urină are în general o cauză patologică – sângerare în sistemul urinar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de obicei tulbure imediat după micțiune, devine clară și transparentă prin depozitare mai îndelungată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cantitatea de urină eliminată în 24 de ore este de aproximativ 1500 ml",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urina nu conține în mod normal urobilinogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile care conțin în enunț o primă afirmație falsă și o a doua, adevărată, referitor la caracteristicile urinei umane:",
+        "answers":  [
+                        {
+                            "text":  "în prezența hematiilor, urina dobândește o culoare roșie. Prin păstrare, urina dobândește miros amoniacal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urina nu are în mod obișnuit culoarea galbenă sau chihlimbarie, ci roșie. Urina conține urobilinogen, pigment rezultat prin acțiunea bacteriilor asupra bilirubinei din intestin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul urinar este cuprins în mod normal în intervalul de la 2 la 4 (ușor acid). Urina este de obicei clară sau transparentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "densitatea urinei este mai scăzută dimineața. Prezența eritrocitelor în urină este întotdeauna normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpii cetonici, rezultați din metabolizarea proteinelor, sunt prezenți în cantități mari în urină în mod normal. Cantitatea de urină produsă pe zi este de aproximativ 1–2 litri",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesul de excreție renală, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "asigură transportul urinei prin uretere la vezica urinară, uretră și în exteriorul organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "recuperează nutrienți, săruri și apă din lichidul tubului proximal și distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "elimină urina din calicele mari în pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este procesul prin care apa și moleculele mici din plasmă sunt forțate să treacă din capilarele glomerulare în tubul nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură transportul urinei din pelvisul renal la ureter",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte referitoare la uretere:",
+        "answers":  [
+                        {
+                            "text":  "transportă urina de la rinichi la vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin în peretele lor fibre musculare care produc unde peristaltice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparțin structurilor anexe ale sistemului urinar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunea lor superioară se deschide în vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă plasmă de la rinichi la vezica urinară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la uretere:",
+        "answers":  [
+                        {
+                            "text":  "sunt organe tubulare cu un traiect descendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elimină urina din vezică la exterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă urina la vezica urinară prin unde peristaltice, produse de mușchii netezi prezenți în pereții lor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se întind de la rinichi la vezica urinară, având o lungime de aproximativ 25–30 cm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc în continuarea pelvisului renal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate cu privire la ureter:",
+        "answers":  [
+                        {
+                            "text":  "transportă urina la vezica biliară prin unde peristaltice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ tubular scurt în care se acumulează urina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea lui superioară se află în continuarea pelvisului renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub lung prin care urina este condusă în vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunea lui inferioară se deschide în vezica urinară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la vezica urinară, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "se află poziționată posterior de simfiza pubiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă colul vezical la nivelul căruia se deschid ureterele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate acumula până la 600 ml de urină, pe care îi elimină prin procesul de micțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în subdiviziunea inferioară a cavității abdomino-pelviene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află poziționată anterior de simfiza pubiană",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte referitoare la vezica urinară:",
+        "answers":  [
+                        {
+                            "text":  "elimină prin uretră urina acumulată între două micțiuni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se umple progresiv prin procesul de micțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ cavitar, nedistensibil, aflat în continuarea uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ cavitar în care se acumulează urina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este capabilă de o extensie considerabilă, acumulând până la 600 ml de urină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la vezica urinară:",
+        "answers":  [
+                        {
+                            "text":  "prezintă o tunică mucoasă ca strat exterior al peretelui vezicii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin procesul de micțiune (urinare) elimină urina acumulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o cavitate cu pereți alcătuiți din musculatură striată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește urina din uretere sub formă de jeturi, cu un flux de 5 ml pe minut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o cavitate cu pereți formați din fibre musculare netede",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vezica urinară este fals că aceasta:",
+        "answers":  [
+                        {
+                            "text":  "prezintă inferior colul vezical, care se continuă cu uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin orificiile ureterale, asigură trecerea urinei din uretere în vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă trei orificii de comunicare cu ureterele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin orificiile uretrale asigură trecerea urinei din uretere în vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin orificiul uretral asigură trecerea urinei în uretră",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la uretra masculină:",
+        "answers":  [
+                        {
+                            "text":  "este înconjurată în porțiunea terminală, peniană, de prostată (glanda prostatică)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în eliminarea spermei și a urinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub care conduce urina de la baza vezicii urinare la exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschide la exteriorul corpului prin orificiul uretral intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o lungime de aproximativ 15 cm atunci când penisul este relaxat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la uretră, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la femei, este poziționată ventral față de vagin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la bărbați, este înconjurată de glanda prostatică (în porțiunea inițială, denumită uretră prostatică)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub care se află în continuarea pelvisului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbați, prezintă trei porțiuni (prostatică, membranoasă și peniană)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ care secretă urina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din structurile anexe ale sistemului urinar fac parte:",
+        "answers":  [
+                        {
+                            "text":  "tubii seminiferi contorți și ductul deferent la bărbat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezica urinară, organ cavitar distensibil ce poate acumula până la 600 ml urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra, care se deschide la exterior prin orificiul uretral extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ureterul, organ tubular, care continuă pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica urinară, organ cavitar poziționat anterior față de simfiza pubiană",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce alte organe, în afară de cele ale sistemului urinar, sunt considerate organe excretorii?",
+        "answers":  [
+                        {
+                            "text":  "intestinul gros, prin procesul de defecație (excretă produși de degradare ai metabolismului)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânii, care excretă dioxidul de carbon și degajă o cantitate redusă de apă (produși reziduali ai procesului de respirație celulară)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pielea, pentru că excretă prin transpirație cantități variabile de săruri, amoniac, uree, acid uric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul, la nivelul căruia este catabolizată hemoglobina eritrocitară (din hem rezultând pigmenți biliari)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intestinul, care, prin celulele epiteliale ale mucoasei care îl tapetează, elimină săruri de fier și de calciu și apă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la rolul fiecărui organ în cadrul sistemului urinar:",
+        "answers":  [
+                        {
+                            "text":  "rinichii reglează volumul plasmei sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ureterele asigură eliminarea urinei din vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureterele transportă urina de la rinichi la vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra asigură golirea vezicii urinare (prin micțiune)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra transportă urina la vezica urinară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați răspunsurile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "micțiunea este procesul de acumulare a urinei în vezica biliară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea în volum a prostatei poate împiedica curgerea normală a urinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "micțiunea este procesul de eliminare a urinei din vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "incontinența urinară este micțiunea care se produce involuntar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "incontinența urinară este micțiunea care se produce voluntar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile greșite dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "capsula Bowman – capsula care cuprinde unul sau doi glomeruli – capsulă cu pereți impermeabili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrare – procesul care are loc în nefron, la nivelul glomerulului și capsulei acestuia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul renal – mănunchi de capilare venoase – origine în rețeaua peritubulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula Bowman – capsula renală cu structură conjunctiv-fibroasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichi – reglarea volumului plasmei sanguine – participare la reglarea presiunii sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți dintre cele de mai jos asocierile corecte, referitoare la segmentele nefronului și fiziologia acestora:",
+        "answers":  [
+                        {
+                            "text":  "filtrare – glomerul și capsulă glomerulară – trecerea unor substanțe din sânge în filtrat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreție tubulară – tub contort distal – trecerea unor substanțe (creatinină, amoniac) din sânge în filtrat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbție neselectivă – tub contort proximal și colector – ansa Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbție selectivă – tub contort proximal, ansa Henle",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrare – tub distal al nefronului și tub colector – filtrarea apei și a proteinelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți, dintre cele de mai jos, asocierile corecte între structura anatomică și procesul care se desfășoară la acel nivel:",
+        "answers":  [
+                        {
+                            "text":  "secreție tubulară – tub colector",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excreție – tub colector",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreție tubulară – capilare glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbție selectivă – calice mici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrare – tub contort distal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "rinichii – organe tubulare care au rol în producerea urinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele suprarenale – glande endocrine situate la polul superior al rinichilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele suprarenale – glande care produc hormoni proteici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "micțiune – procesul de acumulare a urinei în vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uretra – tub prin care se elimină urina de la vezica urinară spre exterior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte referitoare la vascularizația rinichiului:",
+        "answers":  [
+                        {
+                            "text":  "vena renală – vas prin care sângele venos pătrunde în rinichi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele peritubulare – rețea vasculară care se formează din arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele peritubulare – rețea vasculară care se formează din arteriola aferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriole aferente – vase de calibru foarte mic, vizibile doar microscopic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera renală – vas prin care sângele arterial pătrunde în rinichi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "capsula Bowman – capsula glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii – organe cu rol în formarea urinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichii – organe situate în cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul renal – rețea de capilare arteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nefronul – unitate funcțională a rinichiului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "piramidele renale – structuri care aparțin zonei medulare a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "medulara renală – regiunea internă a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corticala renală – regiunea externă a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piramidele renale – structuri care aparțin zonei corticale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coloanele renale – prelungiri ale cortexului în medulara renală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "bazinetul – pelvisul osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "papila renală – vârful piramidelor renale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calicele mari – unirea calicelor mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calicele mici – unirea calicelor mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureterele – mici tuburi musculare care descind până la uretră",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre asocierile de mai jos, selectați-le pe cele corecte:",
+        "answers":  [
+                        {
+                            "text":  "capsula Bowman – structură renală cu pereți permeabili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtratul – fluid derivat din plasmă, obținut prin filtrare glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urina – plasma cu compoziția nemodificată la trecerea prin tubii renali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rețeaua capilarelor peritubulare – rețea de capilare glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul nefronilor – echivalentul numărului de glomeruli",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre asocierile de mai jos, selectați-le pe cele greșite:",
+        "answers":  [
+                        {
+                            "text":  "uretra – organ tubular situat între rinichi și vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul – organ excretor – organ cavitar anex al tubului digestiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "micțiune – proces de eliminare a urinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezica urinară – organ cavitar, structură anexă a sistemului urinar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureter – organ tubular situat între vezica urinară și rect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile de mai jos reprezintă funcții ale rinichiului?",
+        "answers":  [
+                        {
+                            "text":  "reglarea osmolarității plasmei sanguine și a presiunii sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea volumului plasmei sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea concentrației ionilor din plasmă și menținerea homeostaziei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea concentrației produșilor reziduali din sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul și eliminarea nutrienților (glucoză, aminoacizi, acizi grași) din lichidele tisulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile de mai jos descriu proprietăți anatomice și structurale ale rinichilor?",
+        "answers":  [
+                        {
+                            "text":  "la nivelul hilului renal, părăsește rinichiul vena renală, care drenează în vena cavă inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situați lateral de coloana vertebrală, în subdiviziunea abdominală a cavității abdomino-pelviene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul hilului renal se află artera renală (ramură a porțiunii abdominale a aortei) și vena renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coloanele renale reprezintă prelungiri ale corticalei renale în zona medulară a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare rinichi prezintă la exterior o proeminență pe suprafața medială, denumită hil sau pelvis renal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre componentele sistemului excretor, se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "uretra este un organ tubular care conduce urina de la vezica urinară spre exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la bărbați, la ieșirea din rinichi, pelvisul renal se continuă cu uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureterele se întind de la rinichi la vezica urinară și au o lungime de aproximativ 25–30 cm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pelvisul renal, ureterele și vezica urinară sunt organele care produc urina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichii sunt localizați pe peretele abdominal posterior, retroperitoneal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În rinichi și căi urinare, urina se deplasează în direcția:",
+        "answers":  [
+                        {
+                            "text":  "calicele mari – calicele mici – ureter – pelvis renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pelvis renal – ureter – vezica urinară – uretra",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glomerul – tubii nefronului – tubii colectori – calicele mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calicele mici – calicele mari – pelvis renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glomerul – tubul colector – tubul contort distal – ansa Henle",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "rinichii, în număr de doi, sunt situați retroperitoneal și sunt susținuți în poziție de țesut conjunctiv și adipos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezultatul final al activității rinichiului este formarea urinei (aproximativ 1500 ml/24 de ore)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtratul glomerular este drenat din rețeaua de capilare peritubulare într-o venă care părăsește rinichiul prin hil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția și secreția tubulară au loc la nivelul unor porțiuni tubulare ale nefronului denumite uretere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrarea este procesul prin care fluidul provenit din plasma sanguină intră în capsula Bowman prin fante submicroscopice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "urina conține aproximativ 95% apă și 5% substanțe solide (reziduuri organice, ioni și săruri)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urina rezultă în urma proceselor de filtrare, secreție și excreție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea urinei este rezultatul a trei procese: filtrare, reabsorbție selectivă și secreție tubulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul urinar, cu valori care variază de la 4,6 la 8, este total independent de dietă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "potasiul este secretat din sânge în fluidul din tubul contort distal sub acțiunea aldosteronului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți dintre răspunsurile de mai jos pe cele care conțin două afirmații adevărate:",
+        "answers":  [
+                        {
+                            "text":  "pereții tubului contort proximal conțin milioane de microvilozități cu rolul de a mări suprafața de contact cu conținutul lumenului. Celulele sanguine și proteinele nu ajung în mod normal în filtrat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichiul intervine în controlul concentrației produșilor de degradare din sânge. Nefronul reprezintă unitatea funcțională a rinichilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urina are un pH acid care nu este influențat de dietă. Ureterul este situat în întregime în cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în structura nefronului intră o rețea de capilare microscopice numită glomerul. Fluidul care trece prin filtrare în capsula Bowman se numește filtrat glomerular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permeabilitatea membranei celulelor peretelui tubului colector este controlată de ADH. Aldosteronul, hormon proteic, crește secreția de ioni de sodiu la nivelul tubului contort distal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți dintre răspunsurile de mai jos pe cele care conțin două afirmații false referitoare la nefron:",
+        "answers":  [
+                        {
+                            "text":  "nefronii produc urina prin procesele de secreție glomerulară, reabsorbție și filtrare tubulară. Filtrarea este funcția specifică a tubului distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin glomerulii nefronilor renali se filtrează aproximativ 7,5 litri de plasmă sanguină pe oră. Ionii de sodiu se reabsorb activ la nivelul tubului proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrarea este procesul prin care eritrocitele ajung în urină în mod normal. Secreția tubulară are loc exclusiv la nivelul tubului contort proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tubul colector primește urina de la un singur nefron. Arteriola eferentă dă naștere capilarelor glomerulului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nefronii sunt în număr de aproximativ un milion pentru fiecare rinichi. Setul de tubi din structura nefronului conține tubul proximal, ansa lui Henle (ramura ascendentă, ansa propriu-zisă, ramura descendentă), tubul distal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile în care prima afirmație este adevărată, iar a doua falsă:",
+        "answers":  [
+                        {
+                            "text":  "celulele epiteliale ale tubilor contorți distali prezintă milioane de microvilozități care reduc suprafața de absorbție. Reabsorbția la nivelul tubilor contorți proximali reintroduce în sânge o mică fracțiune din glucoză și aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în apropierea glomerulului se află aparatul juxtaglomerular. Acesta este o glandă endocrină cu rol în secreția angiotensinei și a aldosteronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endoteliul din peretele capilarelor glomerulare este un epiteliu simplu pavimentos. Permeabilitatea capilarelor glomerulare este mai mică decât cea a capilarelor din alte organe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acumularea de ioni de Na⁺ și Cl⁻ în medulara rinichiului determină intrarea apei din interstițiu în ramura descendentă a ansei Henle. În tubii distali se secretă produși de catabolism (amoniac, creatinină, acid uric)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul antidiuretic (ADH) crește reabsorbția apei la nivelul tubilor contorți distali prin modificări de permeabilitate. La nivelul tubilor contorți proximali se reabsorb cationii monovalenți de Na și Cl",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Despre celulele senzoriale gustative este adevărată afirmația:",
+        "answers":  [
+                        {
+                            "text":  "citoplasma prezintă prelungiri temporare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasmalema conține numai molecule lipidice receptoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la polul apical prezintă canale ionice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizate în papilele filiforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu sunt în contact cu celulele de susținere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuroni de formă stelată întâlnim în:",
+        "answers":  [
+                        {
+                            "text":  "mucoasa olfactivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul spiral Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coarnele anterioare ale măduvei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt elemente somatice ale gâtului următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul sternocleidomastoidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axisul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul trapez",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atlasul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea afirmație despre hormonii androgeni este incorectă:",
+        "answers":  [
+                        {
+                            "text":  "sunt de natură lipidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt secretați de corticosuprarenală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt secretați de celulele interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbat sunt sintetizați numai de testicul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH-ul controlează secreția lor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cazul ingestiei unei cantități crescute de apă se poate produce:",
+        "answers":  [
+                        {
+                            "text":  "creșterea osmolarității plasmei \u0026gt; 300 mOsm/l",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreție de TSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea reabsorbției facultative a apei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea secreției de ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipersecreție de ocitocină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Motilitatea involuntară autonomă nu este controlată de fasciculul:",
+        "answers":  [
+                        {
+                            "text":  "olivospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tectospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nigrospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rubrospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corticospinal lateral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Acizii grași pătrund în următoarele celule, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "celulei nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulei Brunner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nefrocitului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulei hepatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulei musculare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura bronhiolei lobulare întâlnim:",
+        "answers":  [
+                        {
+                            "text":  "țesut conjunctiv fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut cilindric pluristratificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut cilindric unistratificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut cubic unistratificat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut conjunctiv elastic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rolurile cortizolului liber este corectă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "stimulează depunerea trigliceridelor în țesutul adipos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează glicogenoliza în mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează sintezele proteice în mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează mobilizarea acizilor grași din depozite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează condrogeneza diafizo-epifizară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii compuși sunt biocatalizatori de proveniență exogenă, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "cobalamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calciferolul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adenilatkinaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calciul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru a ajunge în atriul stâng, o moleculă de O\u003csub\u003e2\u003c/sub\u003e din sângele arterei hepatice trebuie să străbată următoarele teritorii, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "membrana alveolocapilară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venula pulmonară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriola pulmonară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena centrolobulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre enterokinază este adevărată afirmația:",
+        "answers":  [
+                        {
+                            "text":  "transformă pepsinogenul în pepsină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transformă chimotripsinogenul în chimotripsină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inactivează pepsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inactivează inhibitorul tripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transformă tripsinogenul în tripsină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Din circuitul enterohepatic fac parte următoarele structuri, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele sinusoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canaliculele biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena centrolobulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalul coledoc",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația incorectă cu privire la peristaltismul esofagian secundar:",
+        "answers":  [
+                        {
+                            "text":  "este coordonat de sistemul nervos enteric esofagian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este declanșat de deglutiție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este dependent de prezența bolului alimentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "continuă până la ajungerea bolului alimentar în stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce unde de relaxare care preced contracția",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipersecreția următorului hormon produce vasoconstricție:",
+        "answers":  [
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "TSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasotocina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "MSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasopresina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția gastrică este inhibată de:",
+        "answers":  [
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistokinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La persoanele cu vârsta de peste 30 de ani, diafizele sunt înconjurate de:",
+        "answers":  [
+                        {
+                            "text":  "cartilaj articular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut adipos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "periost",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "strat subțire de cartilaj hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilaj de creștere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pătrunderea în duoden a glicerolului stimulează secreția de:",
+        "answers":  [
+                        {
+                            "text":  "pepsină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labferment",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "somatostatină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistokinină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gelatinază",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre substanța fundamentală sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este o substanță intercelulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține proteine în țesutul conjunctiv dur",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține proteine în țesutul conjunctiv cartilaginos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în țesutul osos are o mare afinitate față de sărurile minerale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Metabolismul sărurilor minerale poate fi influențat de:",
+        "answers":  [
+                        {
+                            "text":  "vasotocină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre capilarele peritubulare sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "cea mai mare parte se găsește în cortexul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "preiau substanțele reabsorbite din filtratul glomerular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin 20% din debitul cardiac de repaus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primesc sânge din arteriolele aferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre secusa musculară sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "se produce prin aplicarea unui stimul unic, cu valoare prag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "durata ei variază în funcție de tipul de mușchi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este numai izometrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are durata direct proporțională cu intensitatea stimulului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre tendonul de inserție al mușchiului cvadriceps femural sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "lovirea lui cu un ciocan de cauciuc declanșează un reflex miotatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un țesut conjunctiv moale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în grosimea lui se află rotula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este de culoare alb-sidefie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre arcul reflex vegetativ sunt adevărate următoarele afirmații, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "efectorul este numai o glandă endocrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calea eferentă este formată din neuroni ai SNC și SNP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrul vegetativ poate fi simpatic și parasimpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrul reflexului salivar este subcortical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hemoglobină sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este principalul transportor al O\u003csub\u003e2\u003c/sub\u003e în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă CO\u003csub\u003e2\u003c/sub\u003e în proporție de 90%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin degradare formează acizii biliari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conținută de eritrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv poate îndeplini următoarele roluri:",
+        "answers":  [
+                        {
+                            "text":  "termoizolator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de protecție a organelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antitoxic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reacția de apărare a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre celulele gliale sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "se divid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente atât în SNP, cât și în SNC",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt celule nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol în troficitatea neuronală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre corticotropină sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este precursorul hormonului melanocitostimulant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția de adrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este transportată de sistemul vascular port-hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon glandulotrop",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Frigul excesiv poate determina:",
+        "answers":  [
+                        {
+                            "text":  "adinamie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bradicardie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele celule pot avea mai mulți nuclei:",
+        "answers":  [
+                        {
+                            "text":  "celulele epiteliului columnar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare striate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hepatocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hematiile adulte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt secretate sub formă de proenzime următoarele:",
+        "answers":  [
+                        {
+                            "text":  "fosfolipaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enterokinaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibitorul tripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peptidazele intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre secreția tubulară a H\u003csup\u003e+\u003c/sup\u003e sunt adevărate următoarele afirmații, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "participă la reglarea echilibrului acido-bazic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate avea loc și în tubul contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are sediul principal în tubul contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ionii de calciu sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "intervin în coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intră în alcătuirea otolitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin în digestia gastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intră în alcătuirea hidroxiapatitei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ciclul Krebs poate avea loc în:",
+        "answers":  [
+                        {
+                            "text":  "neuroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nefrocitele din tubul contort proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare striate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele acțiuni nu aparține nervului vag:",
+        "answers":  [
+                        {
+                            "text":  "relaxarea sfincterului vezical intern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "relaxarea sfincterului Oddi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea secreției intestinului subțire",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reducerea frecvenței cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cavitatea abdominală sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "se continuă direct cu cavitatea toracică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este limitată inferior de diafragma perineală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mediastinul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este limitată superior de diafragmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Terminații nervoase libere se găsesc în:",
+        "answers":  [
+                        {
+                            "text":  "derm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula articulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rolurile rinichiului sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "secretă protoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă eritropoietină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activează calciferolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre ganglionii limfatici sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "se găsesc pe traseul vaselor limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la răspunsul imun secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe limfoide centrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă vase eferente mai numeroase decât cele aferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tahicardia poate să apară în cazul hipersecreției:",
+        "answers":  [
+                        {
+                            "text":  "hormonilor care determină limfopenie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronilor secretori care stimulează activitatea sistemului reticulat activator ascendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonilor care determină diferențierea pericarionului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonilor secretați de insulele Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin sistemul port-hipotalamo-hipofizar sunt transportați:",
+        "answers":  [
+                        {
+                            "text":  "GRH-ul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "FSH-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ACTH-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele substanțe pot influența secreția salivară:",
+        "answers":  [
+                        {
+                            "text":  "aldosteronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasotocina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizolul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În metabolismul neuronal au rol:",
+        "answers":  [
+                        {
+                            "text":  "nucleul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpii Nissl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "incluziunile citoplasmatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neurofibrilele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele substanțe pot influența metabolismul energetic:",
+        "answers":  [
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piridoxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tocoferolul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nicotinamida",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre activitatea nervoasă superioară sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "cuprinde procesele psihice afectiv-emoționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este afectată în deficitul de cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este afectată în deficitul de acid ascorbic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este afectată în deficitul de tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enzimele din secrețiile digestive pot fi activate direct de următoarele substanțe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "HCl-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele structuri conțin celule cu microvili:",
+        "answers":  [
+                        {
+                            "text":  "epiteliul bronhiolelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul tubului contort proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tunica internă a venei hepatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul mucoasei bucale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos periferic are în structura sa:",
+        "answers":  [
+                        {
+                            "text":  "nervi cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervi spinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinapsele cu celule musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglioni spinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procese fotochimice pot avea loc la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "stratului celulelor orizontale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratului celulelor fotoreceptoare cu con",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratului celulelor fotoreceptoare cu bastonaș",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratului pigmentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sinapsa electrică sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "conducerea este bidirecțională",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "terminația presinaptică prezintă receptori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă fantă sinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este dendrodendritică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre absorbția fierului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este inhibată de HCl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inhibată de acidul ascorbic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în jejun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc în ileon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La apărarea organismului împotriva bacteriilor participă:",
+        "answers":  [
+                        {
+                            "text":  "gelatinaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lizozimul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gamma-globulinele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O valoare a calciului plasmatic de 12 mg/dl poate produce:",
+        "answers":  [
+                        {
+                            "text":  "stimularea secreției de PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activarea osteoclastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea secreției de CT",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea de calculi urinari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre efectele tiroxinei sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "crește debitul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce vasodilatație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește debitul respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce hipercolesterolemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Creșterea cantității de țesut adipos poate fi cauzată de:",
+        "answers":  [
+                        {
+                            "text":  "sindromul Cushing",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sedentarism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aportul excesiv de glucide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiperfuncția tiroidiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre presiunea din capsula Bowmann sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este mai mică decât presiunea proteinelor plasmatice capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o valoare de 32 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se opune filtrării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o valoare de 60 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În plasmă se găsesc:",
+        "answers":  [
+                        {
+                            "text":  "fibrinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uree",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasopresină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritropoietină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Accelerarea ritmului cardiac apare în:",
+        "answers":  [
+                        {
+                            "text":  "hiperfuncție tiroidiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "emoții",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "efort fizic intens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căldură excesivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele substanțe nu stimulează motilitatea tubului digestiv:",
+        "answers":  [
+                        {
+                            "text":  "sărurile biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura glandei tiroide intră:",
+        "answers":  [
+                        {
+                            "text":  "celule secretoare de hormoni hipercalcemianți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coloid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule a căror secreție este influențată hormonal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

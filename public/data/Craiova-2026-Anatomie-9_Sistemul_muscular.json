@@ -1,0 +1,627 @@
+﻿[
+    {
+        "question":  "Originea unui mușchi striat scheletic este, de regulă:",
+        "answers":  [
+                        {
+                            "text":  "pe osul fix, mai aproape de linia mediană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doar pe aponevroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "întotdeauna pe cartilaj",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe osul mobil, mai departe de linia mediană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "întotdeauna pe piele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Inserția mușchiului triceps brahial se face pe:",
+        "answers":  [
+                        {
+                            "text":  "tuberozitatea radiusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creasta tuberculului mare femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "olecranul ulnei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiza coracoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tuberculul supraglenoidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul care inervează deltoidul este:",
+        "answers":  [
+                        {
+                            "text":  "nervul obturator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul axilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul toracodorsal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul radial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul musculocutanat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul care produce flexia plantară a piciorului și se află sub gastrocnemian este:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul brahioradial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul tibial anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul croitor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul peronier scurt",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul solear",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Linia albă este formată în principal din:",
+        "answers":  [
+                        {
+                            "text":  "cartilaj hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut adipos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut muscular striat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre tendoane și aponevroze sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "aponevrozele sunt tendoane plate, subțiri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tendoanele au întotdeauna formă de disc",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tendoanele sunt extensii ale țesutului conjunctiv care învelește fibrele musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aponevrozele se întâlnesc frecvent la mușchii care acoperă trunchiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aponevrozele se atașează doar de oase, niciodată de fascie sau alți mușchi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la mușchii brațului sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "bicepsul brahial produce flexia antebrațului la nivelul articulației cotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bicepsul brahial produce supinația antebrațului la nivelul articulației cotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tricepsul brahial produce extensia antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coracobrahialul este localizat posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "brahialul realizează extensia brațului la nivelul cotului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii umărului sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "trapezul se inseră atât pe claviculă cât și pe scapulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deltoidul nu acoperă umărul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dorsalul mare funcționează ca antagonist al pectoralului mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul dințat anterior trage spre exterior scapula și membrul superior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pectoralul mic ridică umărul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la originea, inserția și inervația trapezului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "se inseră pe claviculă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră pe scapulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul accesor și câțiva nervi cervicali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are origine pe osul occipital și apofizele mai multor vertebre",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul toracic lung",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referiror la mușchiul dințat anterior sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "are originea pe sprafața externă a primelor nouă coaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră pe olecran",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se inseră pe suprafața costală a scapulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trage scapula spre interior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inervat de nervul toracic lung",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul triceps brahial sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "se inseră pe olecranul ulnei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "realizează extensia antebrațului la nivelul cotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul radial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are trei capete de origine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de nervul ulnar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii feței implicați în mișcările expresiilor faciale (mimicii) sunt:",
+        "answers":  [
+                        {
+                            "text":  "dorsalul mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orbicular al gurii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "buccinator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "supinator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "platisma",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre flexia/extensia încheieturii mâinii sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "o parte din mușchii flexori au origine pe epicondilul medial al humerusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensia implică extensorul radial lung, extensorul radial scurt și extensorul ulnar al carpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flexia încheieturii este realizată exclusiv de flexorul radial al carpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexia implică flexorul radial al carpului și flexorul ulnar al carpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o parte din mușchii extensori au origine pe epicondilul lateral al humerusului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii interosoși dorsali ai mâinii:",
+        "answers":  [
+                        {
+                            "text":  "contribuie la mișcările degetelor împreună cu tendoanele mușchilor lungi ai antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră pe olecran",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt menționați ca mușchi ai palmei implicați în mișcări fine ale degetelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt principalii extensori ai încheieturii mâinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permit abducția degetelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la mușchiul psoas mare sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "inserția este pe trohanterul mare al femurului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este descris ca legând membrul inferior de scheletul axial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inserția este pe trohanterul mic al femurului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce flexia coapsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "originea este pe corpurile vertebrelor lombare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul croitor (sartorius) următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "produce extensia coapsei și rotește gamba medial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mușchi lung, îngust, pe fața anterioară a coapsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce extensia gambei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întinde între articulația șoldului și genunchiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite încrucișarea picioarelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre grupul muscular cvadriceps femural sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "este inervat de nervul tibial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include drept femural, vast lateral, vast medial, vast intermediar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dreptul femural își are originea la nivelul ilionului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră la nivelul patelei și tuberozității tibiei prin tendonul patelar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toți sunt mușchi extensori ai gambei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii ischiogambieri sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "bicepsul femural are două capete (lung și scurt)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "semimembranosul extinde coapsa și flectează gamba",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bicepsul femural se inseră pe capul fibulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "semitendinosul flectează gamba și o rotește înspre medial și extinde coapsa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ischiogambierii sunt extensori principali ai gambei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Grupul muscular al adductorilor include:",
+        "answers":  [
+                        {
+                            "text":  "adductor lung",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adductor mediu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adductor scurt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gastrocnemian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adductor mare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchii cei mai importanți care flectează capul sunt:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul scurt al gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul splenius al capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul lung al gâtului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul drept anterior al capului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul lung al capului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul tibial anterior sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "produce flexia dorsală a piciorului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră pe tarsiene și metatarsiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce extensia piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce supinația piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce inversia piciorului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul gastrocnemian sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "are originea pe condilii medial și lateral al femurului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se inseră pe calcaneu prin tendonul ahilian (calcanean)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flectează gamba",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce flexia plantară a piciorului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mușchi al compartimentului anterior al gambei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii peronieri sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "peronierul lung produce eversia piciorului și flexie plantară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peronierul scurt se inseră pe al cincilea metatarsian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peronierul scurt se inseră pe trohanterul mic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peronierul lung se inseră pe osul cuneiform medial și pe primul metatarsian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peronierul scurt produce eversia piciorului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii abdominali sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "oblicul extern este superficial și se inseră printr-o aponevroză pe linia albă și pubis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transversul abdominal contribuie la expirația forțată împingând diafragma în sus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oblicul intern are fibre cu direcție aproape perpendiculară față de cele ale oblicului extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dreptul abdominal ajută la flexia coloanei vertebrale și comprimă cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "linia albă conține mușchi, nervi și vase mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii respirației și pelvisului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "expirația este în general pasivă, prin relaxarea mușchilor inspiratori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ridicătorul anal și coccigianul contribuie la formarea planșeului pelvin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inspirația implică în principal diafragma și mușchii intercostali interni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "expirația poate implica mușchii oblici, transversul abdominal și dreptul abdominal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchii intercostali externi sunt principalii mușchi ai expirației",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Identificați afirmația falsă despre sistemul endocrin:",
+        "answers":  [
+                        {
+                            "text":  "glandele endocrine secretă hormoni pe care îi elimină în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele endocrine sunt dispuse difuz în diferite țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii non-steroidieni acționează ca mesageri primari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testosteronul este un hormon steroidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele endocrine produc două tipuri de hormoni: steroidieni și steroizi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hipofiză este adevărat faptul că:",
+        "answers":  [
+                        {
+                            "text":  "se află deasupra glandei pituitare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată în partea inferioară a encefalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în fața chiasmei optice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are mărimea unui bob de orez",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află pe lama ciuruită a osului etmoid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre infundibulum se poate preciza că: \u003cbr\u003e 1. asigură legătura dintre hipotalamus și neurohipofiză\u003cbr\u003e 2. este zona prin care trec celulele secretoare hipotalamice\u003cbr\u003e 3. neurohormonii sunt transportați de-a lungul său în neurohipofiză\u003cbr\u003e 4. datorită acestei tije sunt stocați temporar hormonii adenohipofizari",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipersecreția hormonului HGH determină: \u003cbr\u003e 1. acromegalie înainte de pubertate\u003cbr\u003e 2. schimbarea fizionomiei prin îngroșarea oaselor la adult\u003cbr\u003e 3. nanism hipofizar\u003cbr\u003e 4. la adult, modificări la nivelul feței, mâinilor și labelor picioarelor",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din afirmațiile următoare referitoare la prolactină este falsă:",
+        "answers":  [
+                        {
+                            "text":  "stimulează producerea laptelui după naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din clasa mesagerilor secundari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon proteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon adenohipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organul țintă este glanda mamară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este răspunsul corect referitor la hormonul TSH: \u003cbr\u003e 1. este secretat de adenohipofiză\u003cbr\u003e 2. inhibă captarea iodului de către tiroidă\u003cbr\u003e 3. este un hormon trop\u003cbr\u003e 4. este un hormon steroidian",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele afirmații sunt corecte cu privire la aldosteron: \u003cbr\u003e 1. este secretat de corticosuprarenală\u003cbr\u003e 2. contribuie la reglarea echilibrului mineral și energetic\u003cbr\u003e 3. reglează concentrația de sodiu și potasiu\u003cbr\u003e 4. este sintetizat din colesterol, deci e un hormon non-steroidian",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sindromul Cushing nu se manifestă prin:",
+        "answers":  [
+                        {
+                            "text":  "hipersecreția de glucocorticoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotensiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipertensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "slăbiciune musculară generalizată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umflarea feței",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Boala Addison reprezintă:",
+        "answers":  [
+                        {
+                            "text":  "hiposecreția de glucocorticoizi și mineralocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o afecțiune caracterizată prin hipertensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreția de ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreția de hormoni steroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreția de cortizol",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucocorticoizii au următoarele efecte: \u003cbr\u003e 1. asupra metabolismului carbohidraților, proteinelor și lipidelor\u003cbr\u003e 2. stimulează vasoconstricția\u003cbr\u003e 3. rol antiinflamator\u003cbr\u003e 4. pregătesc organismul pentru efort fizic intens",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hiposecreția de glucocorticoizi se întâlnește în:",
+        "answers":  [
+                        {
+                            "text":  "sindrom Cushing",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Basedow",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Addison",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diabet insipid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diabet zaharat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Catecolaminele sunt hormoni: \u003cbr\u003e 1. proteici, cu lanțuri de aminoacizi conectați prin legături peptidice\u003cbr\u003e 2. steroizi sintetizați din colesterol\u003cbr\u003e 3. ce acționează împreună cu sistemul nervos parasimpatic\u003cbr\u003e 4. ce acționează împreună cu sistemul nervos simpatic",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din punct de vedere funcțional, despre tiroidă se poate afirma corect faptul că: \u003cbr\u003e 1. este situată în țesuturile moi ale gâtului \u003cbr\u003e 2. hormonii săi, T3 și T4, accelerează rata metabolismului celular \u003cbr\u003e 3. este alcătuită din doi lobi laterali interconectați de o bandă de țesut \u003cbr\u003e 4. secretă hormoni cu rol în menținerea presiunii sanguine",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul FSH:",
+        "answers":  [
+                        {
+                            "text":  "stimulează formarea corpului galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretat în hipotalamusul anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția de testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează spermatogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează ovulația",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asocierea corectă dintre glanda endocrină și localizarea sa este:",
+        "answers":  [
+                        {
+                            "text":  "tiroida - partea inferioară a encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epifiza - mezencefal, pe peretele superior al ventriculului II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza - anterior și inferior de laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "paratiroida - suprafața posterioară a glandei tiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pancreas - cavitatea abdominală anterior de stomac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre afecțiunile tiroidei este corect faptul că: \u003cbr\u003e 1. dacă iodul este indisponibil, tiroida crește în dimensiuni\u003cbr\u003e 2. hiposecreția de tiroxină la copii duce la cretinism\u003cbr\u003e 3. mixedemul apare în hiposecreția de tiroxină\u003cbr\u003e 4. excesul de T3 și T4 caracterizează gușa exoftalmică",
+        "answers":  [
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În ceea ce privește melatonina se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "glanda care o secretă formează sistemul metatalamo-epifizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate influența ciclul zi-noapte (ritmul nictemeral)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are conexiuni cu epitalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de o glandă situată în punte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de hipofiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Parathormonul\u003cbr\u003e 1. crește nivelul de calciu din sânge\u003cbr\u003e 2. influențează reabsorbția calciului în tubii renali\u003cbr\u003e 3. stimulează activitatea osteoclastelor\u003cbr\u003e 4. inhibă activarea renală a vitaminei D",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre timus este fals:",
+        "answers":  [
+                        {
+                            "text":  "este localizat înaintea sternului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă timozine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este considerat un organ al sistemului limfatic și glandă endocrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este bine dezvoltat la făt și nou-născut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizat în mediastinul superior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele caracteristici ale insulinei sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "inhibă intrarea moleculelor de glucoză intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon proteic cu două lanțuri proteice, fiecare lanț cu 51 de aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produs de celulele alfa din insulele Langerhans după ingestia de alimente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scade nivelul sanguin al glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează glicogenoliza la nivel hepatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre diabetul zaharat sunt corecte:\u003cbr\u003e 1. în diabetul zaharat tip 1, organismul este lipsit de insulină\u003cbr\u003e 2. în diabetul zaharat tip 2, celulele organismului au un număr redus de receptori pentru insulină\u003cbr\u003e 3. pacienții cu această afecțiune prezintă o senzație excesivă de sete\u003cbr\u003e 4. în celule nu pătrunde suficientă glucoză pentru un metabolism normal",
+        "answers":  [
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormonii pancreasului endocrin se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "nivelul scăzut de glucoză din sânge stimulează secreția de glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina are efect hiperglicemiant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul scăzut de glucoză din sânge stimulează secreția de insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagonul inhibă glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina inhibă formarea glicogenului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glandele endocrine și hormonii lor putem afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "noradrenalina și adrenalina sunt hormoni peptidici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul foliculostimulant este de tip glicolipidic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele glande endocrine prezintă mecanisme de acțiune autocrine și paracrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii non-steroidieni includ proteine, peptide și amide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toți hormonii non-steroidieni sunt mesageri secundari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următorii hormoni sunt secretați de rinichi: \u003cbr\u003e 1. acetilcolina \u003cbr\u003e 2. eritropoietina \u003cbr\u003e 3. insulina \u003cbr\u003e 4. prostaglandine",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Calcitonina: \u003cbr\u003e 1. stimulează resorbția osoasă\u003cbr\u003e 2. are acțiune antagonistă parathormonului\u003cbr\u003e 3. crește nivelul calciului în sânge\u003cbr\u003e 4. crește depunerea calciului în oase",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la mecanismul de acțiune al hormonilor sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "mecanismul de acțiune autocrin se referă la hormonii secretați de celule endocrine care acționează asupra celulelor din imediata apropiere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii proteici se dizolvă în fosfolipide și traversează ușor membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii peptidici funcționează ca mesageri primari care se leagă de receptorii de pe membrana celulei țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii peptidici derivă din aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după activarea adenilat ciclazei, aceasta transformă moleculele de ADP în molecule de cAMP (adenozin monofosfat ciclic)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glanda hipofiză sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "neurohipofiza funcționează ca o glandă endocrină propriu-zisă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii produși de hipotalamus sunt eliberați direct în sânge la nivelul neurohipofizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza este formată din 3 lobi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza este situată în partea superioară a encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza este legată de partea inferioară a hipotalamusului printr-o tijă numită infundibul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre hormonii non-steroidieni sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "tiroxina este un hormon aminic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii non-steroidieni se leagă de receptorii de pe membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina este un hormon proteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii non-steroidieni traversează ușor membrana celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii non-steroidieni sunt proteine, peptide, amine și glicoproteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre hormonii steroizi sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "hormonii steroizi sunt formați din lipide obținute din colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii steroizi se leagă de receptorii de pe membrana celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii steroizi se dizolvă în fosfolipide și traversează ușor membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii steroizi au o structură inelară complexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteronul este un hormon steroidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre rolul hormonilor sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "nu influențează dezvoltarea caracterelor sexuale masculine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc sau scad nivelul de glucoză din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează creșterea și dezvoltarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină retenția de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină retenția de apă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre adenohipofiză sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este controlată de hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu este legată de sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează doar hormoni inhibitori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține vase de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii adenohipofizari nu au efect asupra altor glande endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la glanda tiroidă sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "vârful fiecărui lob tiroidian se află în laterala treimii inferioare a cartilajului tiroidian al laringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobii glandei tiroide sunt uniți printr-o bandă de țesut numită istm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda tiroidă este situată anterior și inferior față de laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "baza fiecărui lob tiroidian se află în laterala porțiunii superioare a traheei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda tiroidă este formată din 2 lobi: inferior și superior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre efectele hormonilor tiroidieni sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "stimulează activitatea enzimelor asociate metabolismului glucozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc consumul de oxigen celular și producția de căldură",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reduc numărul de receptori din vasele de sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc rata metabolismului bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "accelerează rata metabolismului celular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glandele paratiroide sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "parathormonul crește concentrația de calciu din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele paratiroide secretă parathormonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele paratiroide sunt situate pe fața posterioară a glandei tiroide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parathormonul scade resorbția de calciu din oase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parathormonul stimulează activarea renală a vitaminei D",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glandele suprarenale sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "zona corticală a glandelor suprarenale produce catecolamine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona medulară a glandelor suprarenale are origine nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele suprarenale sunt situate la polul superior al rinichilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele suprarenale sunt glande pereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona corticală a glandelor suprarenale contribuie la reglarea echilibrului mineral și energetic și a funcțiilor reproducătoare ale organismului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre hormonii adenohipofizari sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "ACTH stimulează depunerea de glicogen în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH stimulează secreția de estrogeni și progesteron de către corpul galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "TSH controlează sinteza și eliberarea de hormoni tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH stimulează introducerea în celule a aminoacizilor și proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH stimulează producția de testosteron la nivelul testiculului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cauza unei densități osoase scăzute poate fi consecința unei:",
+        "answers":  [
+                        {
+                            "text":  "hipersecreții de catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreții de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreții de PRL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreții de insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tumori hipersecretante de PTH",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este falsă:",
+        "answers":  [
+                        {
+                            "text":  "în cavitatea abdominală, posterior de stomac și de peritoneu, se află pancreasul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii secretați de zona medulară manifestă acțiune complementară cu cea a sistemului nervos simpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostaglandinele manifestă diferite efecte asupra țesuturilor, cum ar fi contracția țesutului muscular neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția de STH este inhibată de nivelul crescut al hormonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la polul inferior al rinichilor se află glandele suprarenale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre eritropoietină este fals faptul că:",
+        "answers":  [
+                        {
+                            "text":  "hipoxia este un factor declanșator pentru secreția de eritropoietină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de celulele rinichiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează sinteza de hematii din măduva osoasă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină contracția țesutului muscular neted",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "FSH-ul stimulează creșterea și maturarea lunară a câte unui folicul, precum și producția de estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea concentrației de potasiu din sânge se face de către aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul își inițiază secreția de GnRH la vârsta pubertății, care la rândul său va stimula eliberarea din hipotalamus a FSH și LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteronul și estrogenii stimulează sinteza proteinelor și cresc depozitele de proteine din țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii steroizi se dizolvă în fosfolipide și traversează ușor membrana celulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "hormonii antidiuretic și oxitocina sunt alcătuiți din lanțuri mai scurte de aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii steroidieni se combină cu proteine în citoplasma celulelor țintă, rezultând un complex care stimulează activitatea unor gene ce codifică tipuri specifice de molecule de ARN mesager",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alcătuirea sistemului endocrin intră și celule endocrine dispuse difuz în anumite țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii steroidieni sunt formați din lipide obținute din colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul celulelor țintă, hormonii se leagă doar de receptorii aflați în interiorul celulei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol au celulele interstițiale în testicule:",
+        "answers":  [
+                        {
+                            "text":  "formează rețeaua testiculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drenează canalele eferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc hormoni sexuali masculini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "susțin celulele germinale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Boala Addison se caracterizează prin următoarele manifestări, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "stare generalizată de slăbiciune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipertensiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deshidratare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ten închis la culoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezechilibrul concentrației de sodiu și potasiu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care hormon produs de celulele enteroendocrine din mucoasa stomacului controlează secreția de pepsinogen, acid clorhidric și mucus:",
+        "answers":  [
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colecistokinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "limfa reciclează fierul și îl trimite la ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în perioada de dezvoltare fetală, timusul este un organ relativ mare, iar la finalul pubertății este transformat într-un organ foarte mic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "imediat după naștere, sistemul imun poate exercita funcțiile pentru care limfocitele B și T au rol central în organizarea sistemului imun",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul este dispus subdiafragmatic, în partea superioară stângă a cavității abdominale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "structura timusului este asemănătoare cu cea a splinei și a nodulilor limfatici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsul în care toate afirmațiile sunt false: \u003cbr\u003e 1. GnRH este sintetizat de glanda hipofiză \u003cbr\u003e 2. prolactina este sintetizată de hipotalamus \u003cbr\u003e 3. estrogenii sunt sub controlul hipotalamusului anterior \u003cbr\u003e 4. FSH este sintetizat de hipofiza posterioară",
+        "answers":  [
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile adevărate despre hormonii proteici, peptidici și aminici sunt următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "intensifică activitatea adenilat ciclazei care transformă moleculele de ATP în molecule de cAMP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "AMPciclic funcționează ca mesager secundar prin activarea anumitor enzime și creșterea sintezei proteice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt hormoni peptidici: FSH și LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționează ca mesageri primari, care se leagă de receptorii aflați pe membrana celulelor țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii aminici derivă din aminoacizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este răspunsul care conține toate afirmațiile corecte despre glanda hipofiză: \u003cbr\u003e\n1. este localizată într-o depresiune a osului sfenoid denumită sella turcica\u003cbr\u003e\n2. se mai numește și glanda pituitară\u003cbr\u003e\n3. la nivelul neurohipofizei se depozitează hormonii produși de hipotalamus\u003cbr\u003e\n4. se află imediat înaintea chiasmei optice",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glucocorticoizi sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "reglarea secreției lor se face prin ACTH sintetizat de adenohipofiză, prin mecanism de feedback pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin alături de adrenalină în modularea răspunsului organismului la stres",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol antiinflamator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acțiunile glucocorticoizilor se manifestă asupra: metabolismului carbohidraților, proteinelor, lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează vasoconstricția",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glande endocrine și hormoni sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "epifiza prezintă legături cu talamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda pineală este o glandă mică aflată în mezencefal, pe peretele superior al ventriculului I",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "melatonina influențează ritmul nictemeral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarele sunt alcătuite din celulele foliculare care secretă estrogeni și progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testiculele secretă testosteron și alți androgeni care influențează dezvoltarea caracterelor sexuale secundare masculine",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

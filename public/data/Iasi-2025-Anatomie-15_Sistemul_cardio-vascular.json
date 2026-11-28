@@ -1,0 +1,1627 @@
+﻿[
+    {
+        "question":  "Următoarele afirmații cu privire la poziționarea inimii sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este așezată puțin spre stânga",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află anterior de coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este flancată de plămâni, care nu se suprapun peste ea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o poziție oblică în torace",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind pericardul parietal:",
+        "answers":  [
+                        {
+                            "text":  "inflamația sa se numește pericardită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește și epicard",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o foiță internă care învelește inima",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vine în contact direct cu endocardul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă stratul extern al țesutului cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind miocardul:",
+        "answers":  [
+                        {
+                            "text":  "conține celule scurte, late, ramificate și interconectate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă scheletul fibros al mușchiului inimii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține celule miocardice dispuse în fascicule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele miocardice sunt interconectate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele miocardice conțin discuri intercalare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "în atriul drept se varsă vena cavă superioară, vena cavă inferioară și sinusul carotidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atriile sunt cavități principale cu rol de pompă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "auriculele cresc capacitatea atriilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "auriculele nu participă niciodată la umplerea ventriculilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "auriculele nu se umplu niciodată cu sânge, fiind prelungiri ale atriilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "sângele bogat în oxigen se întoarce prin arterele pulmonare la inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculul stâng pompează sângele în plămâni prin arterele pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul circulației sistemice, sângele pleacă din ventriculul drept spre organism și se întoarce în atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul circulației pulmonare, sângele pleacă din ventriculul drept spre plămâni și se întoarce în atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "circulația pulmonară este mai scurtă decât cea sistemică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la valvele atrio-ventriculare, care este afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "valvele atrio-ventriculare asigură bidirecționalitatea fluxului sanguin și previn refluxul în ventricule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valva tricuspidă este situată în partea dreaptă a inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele sunt ancorate de mușchii papilari prin cordaje tendinoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolapsul valvei mitrale apare când mitrala se mișcă din ventriculul stâng spre atriul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cordajele tendinoase sunt cordoane de colagen, de culoare albicioasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la valvele semilunare, afirmația corectă este:",
+        "answers":  [
+                        {
+                            "text":  "valva pulmonară este situată între vena pulmonară și ventriculul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva pulmonară previne refluxul sângelui în ventriculul drept când acesta se contractă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva aortică previne refluxul sângelui din aortă spre ventriculul stâng în cursul sistolei ventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva pulmonară este situată între artera pulmonară și ventriculul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva aortică previne refluxul sângelui în ventriculul stâng în timpul diastolei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă cu privire la anatomia și fiziologia cordului:",
+        "answers":  [
+                        {
+                            "text":  "contracțiile celulelor musculare cardiace sunt inițiate de impulsuri provenite de la sistemul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele miocardice au un metabolism intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intercalare conțin desmozomi pentru rezistență mecanică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inima poate iniția impulsuri proprii prin țesut specializat excito-conductor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intercalare conțin joncțiuni gap pentru transmiterea rapidă a impulsului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care afirmație despre nodulul sino-atrial (SA) este corectă:",
+        "answers":  [
+                        {
+                            "text":  "este localizat în septul interventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat în peretele superior al atriului stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se depolarizează de 70-80 de ori pe minut doar cu stimul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă autoritmicitate, generând impulsuri spontane",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat în septul interatrial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre electrocardiogramă (ECG) este falsă:",
+        "answers":  [
+                        {
+                            "text":  "unda P reprezintă repolarizarea atrială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "complexul QRS este compus dintr-o undă descendentă, urmată de una ascendentă largă și apoi o altă undă descendentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prima undă pozitivă este unda P",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unda T reprezintă repolarizarea ventriculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "complexul QRS reflectă depolarizarea ventriculară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "când presiunea atrială depășește presiunea ventriculară, valvele atrio-ventriculare se deschid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "când presiunea ventriculară depășește presiunea arterială, valvele sigmoide se închid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cursul sistolei, atât atriile, cât și ventriculele se umplu cu sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o frecvență cardiacă peste 75 bătăi/minut se numește aritmie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zgomotele cardiace normale se numesc sufluri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele vase de sânge nu conțin endoteliu:",
+        "answers":  [
+                        {
+                            "text":  "arteriolele, capilarele și venulele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriolele și capilarele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele și venulele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate variantele de răspuns prezintă vase de sânge care conțin endoteliu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă: \u003cbr\u003e\n1. artera; 2. arteriola; 3. capilarul; 4. venula; 5. vena\u003cbr\u003e\na. reprezintă un rezervor de sânge; b. controlează circulația sângelui în capilare; c. realizează schimburi de nutrienți; d. transportă sângele la presiuni înalte; e. leagă capilarele de vene.",
+        "answers":  [
+                        {
+                            "text":  "5d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2b",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4c",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind arterele:",
+        "answers":  [
+                        {
+                            "text":  "vasoconstricția este indusă de impulsuri provenite de la sistemul nervos parasimpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin mușchi neted care participă la reglarea fluxului sanguin din amonte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin un strat bogat de endoteliu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica lor externă conține fibre elastice și de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu conțin țesut elastic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind arteriolele:",
+        "answers":  [
+                        {
+                            "text":  "peretele lor conține endoteliu și, în mare măsură, mușchi neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajustează fluxul sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă valve, constituite din mușchi neted, pentru direcționarea fluxului sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretele lor conține un singur strat de celule endoteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă sfincter precapilar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind sfincterul precapilar:",
+        "answers":  [
+                        {
+                            "text":  "reglează fluxul sanguin în arteriole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mușchi striat dispus circular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la colectarea sângelui de către venule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează intrarea sângelui în capilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează fluxul sanguin în venule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind venele:",
+        "answers":  [
+                        {
+                            "text":  "aproximativ 40% din volumul sanguin se găsește la acest nivel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "curgerea sângelui este cu presiune mică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o tunică medie groasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "curgerea sângelui este turbulentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o tunică externă subțire",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați factorul care nu contribuie semnificativ la determinarea presiunii arteriale:",
+        "answers":  [
+                        {
+                            "text":  "rezistența la fluxul sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vâscozitatea sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lungimea vaselor de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "debitul cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă referitor la zgomotele Korotkoff și presiunea arterială:",
+        "answers":  [
+                        {
+                            "text":  "presiunea arterială normală este 120/80 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zgomotele Korotkoff se datorează curgerii turbulente după dezumflarea manșetei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când zgomotele Korotkoff nu se mai aud, se înregistrează presiunea diastolică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "îngustarea lumenului arterial determină creșterea presiunii arteriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cursul diastolei, deși sângele continuă să exercite presiune asupra pereților vasculari, zgomotele Korotkoff se aud",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind pulsul:",
+        "answers":  [
+                        {
+                            "text":  "pulsul rapid se numește hipotensiune arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mai slab în apropierea inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are aceeași valoare cu frecvența cardiacă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea pulsului determină implicit și scăderea presiunii arteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se măsoară la artera radială, dar nu și la artera carotidă și poplitee",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind centrul vasomotor:",
+        "answers":  [
+                        {
+                            "text":  "participă la reglarea fluxului sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează diametrul arterelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit din neuroni parasimpatici situați în bulbul rahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contribuie la menținerea unei presiuni constante în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trimite eferențe către mușchii netezi din pereții arteriolelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cauzele care pot genera șocul sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "hemoragie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deshidratare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vărsăturile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transpirații excesive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea arterială crescută",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Simptomele șocului sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "transpirații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiune arterială crescută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tegumente palide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tegumente umede și reci",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pierderea cunoștinței",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din trunchiul celiac fac parte:",
+        "answers":  [
+                        {
+                            "text":  "artera hepatică comună, arterele renale, artera splenică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera mezenterică inferioară, artera mezenterică superioară, artera hepatică comună",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera splenică, artera gastrică, artera mezenterică superioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera gastrică dreaptă, artera splenică, artera hepatică comună",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera hepatică comună, artera gastrică stângă, artera splenică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind sistemul port hepatic:",
+        "answers":  [
+                        {
+                            "text":  "transportă sângele la splină și ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera hepatică este principalul transportor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă sângele de la tractul gastro-intestinal și splină la ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă sângele la tractul gastro-intestinal și splină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă sânge bogat în oxigen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații reprezintă funcțiile aparatului cardio-vascular, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "prin hormonii care îi secretă asigură reglarea funcțiilor organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "îndepărtează produșii de metabolism din țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă hormonii către celulele țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "furnizează nutrienți căte țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "furnizează oxigen către țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "inima furnizează sânge tuturor celulelor organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atriile sunt cavități cu rol de pompă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inima cântărește peste jumătate de kilogram",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inima este situată în mediastin între a treia și a cincea coastă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculele sunt cavități de umplere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind poziția inimii:",
+        "answers":  [
+                        {
+                            "text":  "este în poziție orizontală în cavitatea toracică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este așezată puțin spre stânga",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată în torace, în mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este flancată de plămâni, care se suprapun peste ea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află anterior de coloana vertebrală și posterior de stern",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "epicardul este considerat stratul intern al țesutului cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inflamația epicardului se numește pericardită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epicardul sau pericardul parietal învelește inima pe fața internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epicardul este învelit de un strat de grăsime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între pericardul visceral și cel parietal se găsește un fluid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind endocardul:",
+        "answers":  [
+                        {
+                            "text":  "este alcătuit dintr-un strat subțire de țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "delimitează cavitățile inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă valvele cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endocardita reprezintă inflamația valvelor cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este al treilea strat intern al inimii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind miocardul:",
+        "answers":  [
+                        {
+                            "text":  "la locul de emergență a vaselor mari se găsesc inele de țesut fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este compus din celule musculare cardiace dispuse în fascicule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele miocardice sunt interconectate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în jurul valvelor se găsesc inele de țesut fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este compus numai din fibre fine de țesut conjunctiv dispuse în rețea",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "atriile și ventriculele sunt separate de septul interventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare atriu are o prelungire numită auriculă care se umple cu sânge când atriul este plin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rolul auriculei este de a scădea capacitatea atrială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele care se întoarce de la țesuturi intră în atrii prin artere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atriile sunt cavitățile de golire de sânge a inimii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "sinusul carotidian colectează sângele de la miocard",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atriul stâng primește sânge prin intermediul venelor pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în atriul drept se golesc trei vene: vena cavă superioară, vena cavă inferioară și sinusul coronarian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena cavă inferioară colectează sângele din partea inferioară a corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena cavă superioară colectează sângele de la cap și gât",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind ventriculele:",
+        "answers":  [
+                        {
+                            "text":  "ventriculul stâng pompează sângele la plămâni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de umplere a inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de pompă a inimii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculul drept pompează sângele la organele din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt situate superior față de atrii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "ventriculul drept pompează sângele prin arterele pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "circulația pulmonară începe din partea stângă a inimii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în circulația sistemică sângele pleacădin ventriculul stâng spre organism și se întoarce în atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în circulația pulmonară sângele pleacă din ventriculul drept la plămâni și se întoarce în atriul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele colectat de la organe intră in atriul drept",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "la nivel pulmonar bioxidul de carbon trece în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele colectat de la organe este bogat în oxigen și sărac în bioxid de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele bogat în oxigen se întoarce prin arterele pulmonare în partea stângă a inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel pulmonar oxigenul trece în alveolele pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "circulația pulmonară începe în partea dreaptă a inimii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind circulația sistemică:",
+        "answers":  [
+                        {
+                            "text":  "ventriculul stâng pompează în aortă sângele bogat în oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele intră în atriul stâng apoi trece printr-o valvă în ventriculul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din aortă sângele este distribuit către venele circulației sistemice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aorta este cea mai mare venă din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe în partea dreaptă a inimii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind valvele cardiace:",
+        "answers":  [
+                        {
+                            "text":  "asigură circulația unidirecțională a sângelui prin inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva tricuspidă este situată în partea dreaptă a inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele atrioventriculare permit sângelui să curgă din atrii în ventricule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva mitrală se mai numește și valvă bicuspidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele coronare și sinusul coronarian prezintă două cuspisuri",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind valvele atrio-ventriculare:",
+        "answers":  [
+                        {
+                            "text":  "cordajele tendinoase împiedică mișcarea cuspisurilor valvulare spre atrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în prolapsul de valvă mitrală valvele se mișcă retrograd",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previn refluxul sângelui în atrii când ventriculele se contractă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt ancorate de mușchii papilari ai peretelui atrial prin cordoane de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valva mitrală este o valvă bicuspidă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind valvele semilunare:",
+        "answers":  [
+                        {
+                            "text":  "se află la emergența arterelor aortă, pulmonară și coronară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva aortică prezintă trei cuspide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva aortică previne refluxul sângelui din ventriculul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva pulmonară previne refluxul sângelui în ventriculul drept când acesta se contractă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valva pulmonară delimitează intrarea în trunchiul pulmonar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind valva mitrală:",
+        "answers":  [
+                        {
+                            "text":  "previne refluxul sângelui din ventriculul stâng în atriul stâng în cursul contracției ventriculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată între atriul și ventriculul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previne refluxul sângelui din ventriculul stâng în atriul stâng în cursul relaxării ventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previne refluxul sângelui din ventriculul drept în atriul drept în cursul contracției ventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizată între ventriculul drept și artera pulmonară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind circulația coronară:",
+        "answers":  [
+                        {
+                            "text":  "sinusul coronarian este în apropierea venelor pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinusul coronarian trimite sângele în atriul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele coronare furnizează sânge oxigenat mușchiului cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "când celulele miocardice mor apare tromboza coronariană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele sărac în oxigen este drenat de către arterele coronare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "celulele miocardice sunt alungite și cilindrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele miocardice prezintă discuri intercalare cu puține joncțiuni gap",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intercalare ale celulelor miocardice nu conțin desmozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiunile gap permit permit o legătură mai strânsă a fibrelor miocardice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare striate funcționează ca niște unități mai integrate decât celulele miocardice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "celulele sistemului excitoconductor sunt capabile de depolarizare și repolarizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul sinoatrial este un stimulator cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul sinoatrial se depolarizează de 70-80 ori / minut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul sinoatrial este capabil de autoritmicitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția celulelor miocardice este inițiată de impulsuri venite de la sistemul nervos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind localizarea nodulului sinoatrial:",
+        "answers":  [
+                        {
+                            "text":  "peretele superior al atriului drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "septul interventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în masa miocardului atrial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în masa miocardului ventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "septul interatrial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul excito-conductor al inimii este format din următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "nodulul sino-atrial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiuni comunicante și desmozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rețeaua Purkinje",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul atrio-ventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculul Hiss",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind unda P:",
+        "answers":  [
+                        {
+                            "text":  "indică distribuirea impulsului de la nodulul sino-atrial la nodulul atrio-venticular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "indică depolarizarea atriilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "indică distribuirea impulsului de la nodulul sino-atrial prin atrii către nodulul atrio-ventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o undă descendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o undă ascendentă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "impulsurile de la nodulul atrio-ventricular determină depolarizarea atrială înaintea celei ventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile de la nodulul atrio-ventricular stimulează nodulul sino-atrial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile de la nodulul sino-atrial determină depolarizarea ventriculară înaintea celei atriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unda T reprezintă depolarizarea ventriculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile sunt generate în nodulul sinoatrial și trec lateral spre alte zone ale inimii prin fibrele Purkinje",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dereglarea ritmului cardiac se numește:",
+        "answers":  [
+                        {
+                            "text":  "atac de cord",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "infarct miocardic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tromboză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aritmie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pericardită",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "în timpul sistolei ventriculare atriile sunt în diastolă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul sistolei ventriculare sângele este expulzat în artera pulmonară sau aortă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "volumul-bătaie la un adult este de 70 ml sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cantitatea de sânge pompată de un ventricul pe minut se numește volum-bătaie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul cardiac este alcătuit din sistolă și diastolă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "tunica externă a vaselor este alcătuită din fibre de colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica internă a vaselor este alcătuită dintr-un strat de celule endoteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele de colagen din structura tunicii externe a vaselor are rol de fixare a acestora de țesuturile învecinate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica medie a vaselor este alcătuită din celule musculare netede și fibre elastice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate vasele sanguine au în componența peretelui trei tunici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind structura peretelui venulelor:",
+        "answers":  [
+                        {
+                            "text":  "au un perete gros, rezistent, format din țesut conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perete subțire cu straturi similare celui arterial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perete subțire, cu puțin țesut muscular neted și elastic în comparație cu arteriolele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit ditr-un singur strat de epiteliu pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perete mai subțire decât arteriolele, cu endoteliu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind funcția arteriolelor:",
+        "answers":  [
+                        {
+                            "text":  "leagă arterele de capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă valve",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă sângele cu presiune mică de la venule la inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează schimburile de nutrienți, gaze și reziduuri între sânge și țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă sângele cu presiune ridicată",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind arterele:",
+        "answers":  [
+                        {
+                            "text":  "tunica lor medie este alcătuită dintr-un strat gros de mușchi neted și din țesut elastic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasoconstricția lor se datorează impulsurilor venite de la sistemul nervos parasimpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au capacitatea de a se destinde",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au în structura peretelui lor mușchi neted cu rol în reglarea fluxului sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au capacitatea de a se adapta la sângele ce pulsează în interiorul lor când inima se contractă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "sfincterul precapilar are în structura sa fibre musculare longitudinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "schimbul de nutrienți și gaze de la nivel capilar se face transmezotelial conform legii Starling",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele se întâlnesc numai în preajma celulelor cu activitate metabolică intensă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfincterul precapilar reglează intrarea sângelui în patul capilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pereții capilarelor au mai multe straturi de celule endoteliale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind venele:",
+        "answers":  [
+                        {
+                            "text":  "când se dilată se numesc vene varicoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă pliuri ale stratului intern numite valve",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele previn refluxul sângelui la nivelul membrelor inferioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adăpostesc 60% din volumul sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o tunică externă mai subțire decât arterele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "pentru măsurarea presiunii arteriale se folosește stetoscopul plasat la artera carotidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea sistolică normală este 80 mm Hg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manșeta sfingmomanometrului se plasează la nivelul brațului și se umflă deasupra valorii de 160 mm Hg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "curgerea turbulentă a sângelui prin arteră generează niște zgomote numite zgomote Korotkoff similare cu bătăile inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea arterială reprezintă presiunea exercitată de pereții vasculari asupra sângelui din interiorul vasului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă privind pulsul:",
+        "answers":  [
+                        {
+                            "text":  "este mai slab pe măsură ce sângele se îndepărtează de inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are aceeași frecvență cu frecvența cardiacă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tahicardia reprezintă o frecvență cardiacă peste 70-75 bătăi / minut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o undă de presiune în artere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulsul se măsoară numai la artera radială",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind centrul vasomotor:",
+        "answers":  [
+                        {
+                            "text":  "este localizat la nivelul punții",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un grup de neuroni parasimpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea impulsurilor de la acest centru determină vasodilatație și creștera presiunii arteriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trimite impulsuri către mușchi netezi din pereții arteriolelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimite impulsuri și asupra inimii influențându-i activitatea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă privind baroreceptorii:",
+        "answers":  [
+                        {
+                            "text":  "sunt grupuri neuronale situate la nivelul aortei și arterelor carotide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimit impulsuri asupra mușchiului neted din pereții arterelor reglând direct fluxul sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trimit impulsuri la cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se mai numesc și corpusculi carotidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacționează la concentrații anormale de O\u003csub\u003e2\u003c/sub\u003e, CO\u003csub\u003e2\u003c/sub\u003e, H\u003csup\u003e+\u003c/sup\u003e din sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următorii hormoni determină vasodilatație:",
+        "answers":  [
+                        {
+                            "text":  "epinefrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "norepinefrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns nu este corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "arterele coronare irigă mușchiul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din trunchiul celiac rezultă artera gastrică stângă, artera splenică și artera hepatică comună",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din artera poplitee ia naștere artera tibială anterioară și posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din aorta toracică ia naștere artera hepatică comună",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din artera iliacă comună ia naștere artera iliacă externă și internă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "circulația hepato-portală este bidirecțională",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele din sistemul port hepatic este bogat în nutrienți și oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin circulația hepato-portală sunt transportați nutrienți de la ficat la celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din poligonul lui Willis pornesc artere care irigă baza cerebelului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul port hepatic transportă sângele de la tractul gastrointestinal la ficat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "unda P reprezintă depolarizarea atriilor și ventriculelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele Purkinje se ramifică din fasciculul His",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "afecțiunea în care inima se contractă rapid și neregulat se numește aritmie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile de contracție ale miocardului sunt generate inițial la nivelul nodulului atrio-ventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perioada de relaxare dintre contracțiile ventriculare se numește diastolă generală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele sunt implicate în reglarea fluxului sanguin, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "chemoreceptorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tipul de curgere a sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "baroreceptorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrina și norepinefrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

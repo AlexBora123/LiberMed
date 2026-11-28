@@ -11,6 +11,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Despre site · Libermed</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <script>
     // ATENȚIE: rulează înainte de prima desenare, deci nu poate importa storage.js.
     // Cheia 'theme' și formatul JSON trebuie să rămână identice cu cele din src/storage.js.
@@ -24,39 +25,6 @@
 </head>
 
 <body class="min-h-screen bg-white pb-24 text-slate-900 dark:bg-slate-950 dark:text-white lg:pb-0">
-
-  <!-- ============ ICONIȚE (definite o singură dată; stilul vine din clasa .ico) ============ -->
-  <svg width="0" height="0" class="absolute" aria-hidden="true">
-    <symbol id="i-home" viewBox="0 0 24 24">
-      <path d="M3 10.5 12 3l9 7.5" />
-      <path d="M5 9.5V21h14V9.5" />
-      <path d="M10 21v-6h4v6" />
-    </symbol>
-    <symbol id="i-shuffle" viewBox="0 0 24 24">
-      <path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22" />
-      <path d="m18 2 4 4-4 4" />
-      <path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2" />
-      <path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8" />
-      <path d="m18 14 4 4-4 4" />
-    </symbol>
-    <symbol id="i-book" viewBox="0 0 24 24">
-      <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-      <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-    </symbol>
-    <symbol id="i-file" viewBox="0 0 24 24">
-      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-      <path d="M14 2v6h6" />
-      <path d="M8 13h8M8 17h8" />
-    </symbol>
-    <symbol id="i-timer" viewBox="0 0 24 24">
-      <circle cx="12" cy="13" r="8" />
-      <path d="M12 9v4l2.5 2.5M9 2h6" />
-    </symbol>
-    <symbol id="i-info" viewBox="0 0 24 24">
-      <circle cx="12" cy="12" r="10" />
-      <path d="M12 16v-4M12 8h.01" />
-    </symbol>
-  </svg>
 
   <!-- ============ HEADER ============ -->
   <header class="site-header border-b border-slate-200 dark:border-slate-800">
@@ -164,7 +132,7 @@
       <nav aria-label="Navigare platformă" class="lg:sticky lg:top-8">
 
         <a href="/" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
-          <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="#i-home" /></svg>
+          <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="/icons.svg#i-home" /></svg>
           Acasă
         </a>
 
@@ -172,25 +140,25 @@
         <ul class="mt-2 space-y-1">
           <li>
             <a href="#" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
-              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="#i-shuffle" /></svg>
+              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="/icons.svg#i-shuffle" /></svg>
               Grile aleatorii
             </a>
           </li>
           <li>
-            <a href="#" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
-              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="#i-book" /></svg>
+            <a href="/carti-facultati/" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
+              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="/icons.svg#i-book" /></svg>
               Cărți de grile ale facultăților
             </a>
           </li>
           <li>
             <a href="#" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
-              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="#i-file" /></svg>
+              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="/icons.svg#i-file" /></svg>
               Subiecte și simulări din anii anteriori
             </a>
           </li>
           <li>
             <a href="#" class="group flex items-center gap-3 rounded-xl px-4 py-3 font-medium text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800">
-              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="#i-timer" /></svg>
+              <svg class="ico h-5 w-5 shrink-0 text-slate-400 group-hover:text-osi" aria-hidden="true"><use href="/icons.svg#i-timer" /></svg>
               Simulare de testare
             </a>
           </li>
@@ -200,7 +168,7 @@
         <ul class="mt-2 space-y-1">
           <li>
             <a href="/despre/" aria-current="page" class="flex items-center gap-3 rounded-xl bg-slate-100 px-4 py-3 font-semibold dark:bg-slate-800">
-              <svg class="ico h-5 w-5 shrink-0 text-osi" aria-hidden="true"><use href="#i-info" /></svg>
+              <svg class="ico h-5 w-5 shrink-0 text-osi" aria-hidden="true"><use href="/icons.svg#i-info" /></svg>
               Despre site
             </a>
           </li>
@@ -221,7 +189,7 @@
       <li>
         <a href="/" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
           <span class="flex h-8 w-14 items-center justify-center rounded-full">
-            <svg class="ico h-6 w-6" aria-hidden="true"><use href="#i-home" /></svg>
+            <svg class="ico h-6 w-6" aria-hidden="true"><use href="/icons.svg#i-home" /></svg>
           </span>
           Acasă
         </a>
@@ -230,16 +198,16 @@
       <li>
         <a href="#" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
           <span class="flex h-8 w-14 items-center justify-center rounded-full">
-            <svg class="ico h-6 w-6" aria-hidden="true"><use href="#i-shuffle" /></svg>
+            <svg class="ico h-6 w-6" aria-hidden="true"><use href="/icons.svg#i-shuffle" /></svg>
           </span>
           Aleatorii
         </a>
       </li>
 
       <li>
-        <a href="#" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
+        <a href="/carti-facultati/" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
           <span class="flex h-8 w-14 items-center justify-center rounded-full">
-            <svg class="ico h-6 w-6" aria-hidden="true"><use href="#i-book" /></svg>
+            <svg class="ico h-6 w-6" aria-hidden="true"><use href="/icons.svg#i-book" /></svg>
           </span>
           Cărți
         </a>
@@ -248,7 +216,7 @@
       <li>
         <a href="#" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
           <span class="flex h-8 w-14 items-center justify-center rounded-full">
-            <svg class="ico h-6 w-6" aria-hidden="true"><use href="#i-file" /></svg>
+            <svg class="ico h-6 w-6" aria-hidden="true"><use href="/icons.svg#i-file" /></svg>
           </span>
           Subiecte
         </a>
@@ -257,7 +225,7 @@
       <li>
         <a href="#" class="flex flex-col items-center gap-1 px-1 pb-2 pt-2 text-[11px] font-medium text-slate-500 active:text-osi dark:text-slate-400">
           <span class="flex h-8 w-14 items-center justify-center rounded-full">
-            <svg class="ico h-6 w-6" aria-hidden="true"><use href="#i-timer" /></svg>
+            <svg class="ico h-6 w-6" aria-hidden="true"><use href="/icons.svg#i-timer" /></svg>
           </span>
           Simulare
         </a>

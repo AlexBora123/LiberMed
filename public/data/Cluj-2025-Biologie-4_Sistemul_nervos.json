@@ -1,0 +1,2502 @@
+﻿[
+    {
+        "question":  "Selectați afirmațiile corecte privind sistemul nervos central:",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul controlează sistemul nervos vegetativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin relația cu sistemul endocrin, controlează metabolismul celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este conectat cu receptorii și efectorii prin intermediul nervilor cranieni și spinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționează pe baza sinapselor ce utilizează strict neurotransmițători excitatori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține structurile senzitive și motorii ale arcului reflex",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați variantele corecte:",
+        "answers":  [
+                        {
+                            "text":  "decusația piramidală se produce la nivelul bulbului rahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobul frontal este responsabil de judecata perceptuală și gândirea logică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul limbic este responsabil de generarea sentimentelor și emoțiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii bazali ajută la controlul tonusului muscular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebelul participă la delimitarea ventriculului III",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre sistemul nervos central sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul este implicat în controlul echilibrului și al motilității involuntare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral este asociat cu sentimente precum teama, furia, plăcerea și supărarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul procesează senzații brute",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortexul cerebral este implicat în emoțiile legate de supraviețuire",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina este utilizată în sinapsele nucleilor implicați în starea de veghe și somn",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre diencefal și structurile lui se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "prin talamus integrează impulsurile senzoriale, cu excepția celor acustice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul este conectat cu alte părți ale sistemului nervos central prin pedunculii cerebeloși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă originea aparentă a nervului optic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă talamusul și hipotalamusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotalamusul secretă hormoni depozitați în adenohipofiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile incorecte:",
+        "answers":  [
+                        {
+                            "text":  "nucleii bazali ajută la controlarea tonusului muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "decusația piramidală este situată pe traseul fibrelor senzitive ce străbat bulbul rahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebelul primește semnale senzoriale de la ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "puntea controlează mișcările reflexe ale capului și ale globilor oculari ca răspuns la stimuli vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "puntea conține în principal fibre nervoase care transmit mesaje dinspre bulbul rahidian înspre emisferele cerebrale și înapoi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate legate de funcțiile formațiunii reticulate:",
+        "answers":  [
+                        {
+                            "text":  "conține nuclei implicați în starea de veghe și somn",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o rețea de fibre nervoase ce se întinde de la bulb la mezencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează echilibrul și receptorii din mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este răspunzătoare pentru activarea cortexului cerebral la primirea impulsurilor senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține arii de asociație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Precizați care dintre afirmațiile următoare legate de sistemul nervos periferic sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "fibrele nervoase motorii sunt eferente și iau naștere în structurile senzoriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproape toți nervii periferici sunt nervi micști",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele nervoase autonome inervează mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele nervoase aferente conduc impulsurile nervoase dinspre sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele nervoase aferente conduc impulsurile nervoase înspre sistemul nervos central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind aria lui Broca:",
+        "answers":  [
+                        {
+                            "text":  "este răspunzătoare de activitatea motorie legată de vorbire și de planificarea vorbirii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată în lobul parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o regiune a lobului occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este responsabilă pentru simțul mirosului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o regiune a lobului frontal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații privind funcțiile talamusului sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "se află în strânsă corelație cu sistemul limbic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un centru integrativ al impulsurilor motorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un centru integrativ al impulsurilor senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesează senzații brute",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "direcționează către cortexul cerebral semnale care mențin starea de veghe",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind mezencefalul:",
+        "answers":  [
+                        {
+                            "text":  "controlează mișcările reflexe ale capului și trunchiului ca răspuns la stimuli auditivi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează mișcările reflexe ale capului și ale globilor oculari ca răspuns la stimuli vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol în generarea sentimentelor și emoțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "direcționează toate semnalele senzoriale spre talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are funcție de releu pentru semnalele motorii între cortexul cerebral, punte și măduva spinării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la funcțiile nucleilor bazali sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "ajută la controlarea tonusului muscular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primesc semnale senzoriale de la ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la coordonarea mișcărilor voluntare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin centrii plăcerii și pedepsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au funcție de releu între măduva spinării și talamus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind aria motorie principală:",
+        "answers":  [
+                        {
+                            "text":  "include și aria destinată auzului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trimite comenzi prin tracturile corticospinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține neuroni piramidali de talie mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată în lobul parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează ariile motorii ale organismului situate în partea opusă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii nervi cranieni au originea aparentă la nivelul bulbului rahidian:",
+        "answers":  [
+                        {
+                            "text":  "trohlear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoglos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glosofaringian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind localizarea ventriculului III:",
+        "answers":  [
+                        {
+                            "text":  "în apropierea corpului calos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul emisferelor cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anterior de trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în diencefal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în trunchiul cerebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Apeductul cerebral este localizat:",
+        "answers":  [
+                        {
+                            "text":  "între ventriculii I și II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între ventriculul III și ventriculul IV",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "între ventriculii laterali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între trunchiul cerebral și măduvă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anterior de trunchiul cerebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "lobul temporal intervine în memoria vizuală și auditivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în interiorul punții se găsesc nuclei ce servesc drept centri de control ai tusei și vomei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculul IV este localizat între trunchiul cerebral și cerebel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzațiile vizuale sunt interpretate în lobii temporali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul ajută la menținerea posturii și la secvențialitatea mersului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii nervi cu origine aparentă la nivelul bulbului rahidian au și componentă parasimpatică?",
+        "answers":  [
+                        {
+                            "text":  "vag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oculomotor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoglos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glosofaringian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la nervii cranieni:",
+        "answers":  [
+                        {
+                            "text":  "toate cele douăsprezece perechi au originea la nivelul trunchiului cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii VII și IX preiau informații gustative de la nivelul limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii III, IV și VI intervin, prin fibrele lor senzoriale, în motilitatea globilor oculari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii facial și glosofaringian stimulează secreția glandelor salivare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii oculomotor, facial, glosofaringian și vag au componentă parasimpatică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii nervi cranieni au exclusiv componentă motorie:",
+        "answers":  [
+                        {
+                            "text":  "glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oculomotor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "accesor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trigemen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abducens",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la nervii spinali:",
+        "answers":  [
+                        {
+                            "text":  "sunt întotdeauna micști",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă două rădăcini - dorsală și ventrală - aflate în relație directă cu coarnele posterioare și anterioare ale măduvei spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparțin, similar nervilor cranieni, sistemului nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la inervația unor mușchi scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii spinali toracici formează plexuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la eferența vegetativă:",
+        "answers":  [
+                        {
+                            "text":  "prezintă doi neuroni vegetativi motori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronul postganglionar poate fi localizat la nivelul ganglionilor terminali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinapsa dintre fibra postganglionară parasimpatică și efector este adrenergică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinapsa interneuronală dintre neuronul pre- și postganglionar utilizează ca neurotransmițător acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul neuronului preganglionar este localizat întotdeauna la nivelul sistemului nervos periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Componenta parasimpatică a nervului vag are următoarele efecte asupra viscerelor aflate în torace:",
+        "answers":  [
+                        {
+                            "text":  "relaxează bronhiile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează activitatea rinichiului și a stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce bronhoconstricție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează puternic salivația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "încetinește ritmul cardiac",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați relațiile corecte dintre componenta vegetativă și originea sa la nivelul SNC:",
+        "answers":  [
+                        {
+                            "text":  "simpatic - trunchi cerebral și măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasimpatic cranian - trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parasimpatic - măduva spinării cervicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasimpatic sacral - măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "simpatic - nivelul cervico-toraco- lombar al măduvei spinării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos simpatic are următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "dilată pupila",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "relaxează vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează erecția organelor sexuale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă activitatea stomacului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "accelerează ritmul cardiac și diminuă contracțiile miocardului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul antebrațului sunt prezenți următorii nervi periferici:",
+        "answers":  [
+                        {
+                            "text":  "radial - din plexul brahial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "femural - din plexul brahial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sciatic - din plexul sacrat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ulnar - din plexul brahial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "median - din plexul cevical",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "nervi cervicali - 7 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi coccigieni - 5 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi lombari - 5 perechi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervi sacrali - 1 pereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi toracici - 12 perechi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri referitoare la rădăcina dorsală a nervilor spinali sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "are originea aparentă la nivelul coarnelor anterioare ale măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă un ganglion care conține corpii celulari ai neuronilor senzoriali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuită din prelungirile unor neuroni motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din axonii neuronilor senzoriali din cornul anterior al măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține neuronii senzoriali ai căror axoni se îndreaptă spre măduva spinării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Meningele:",
+        "answers":  [
+                        {
+                            "text":  "învelesc atât măduva spinării cât și encefalul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt alcătuite din trei membrane succesive: dura mater, pia mater și arahnoida",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă, la nivelul arahnoidei, o serie de structuri care reabsorb lichidul situat în spațiul subarahnoidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ un spațiu situat între arahnoidă și pia mater care conține lichid sinovial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează un înveliș atât la nivelul măduvei spinării cât și la nivelul nervilor spinali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Concavitățile măduvei spinării sunt orientate astfel:",
+        "answers":  [
+                        {
+                            "text":  "lombară - concavitate anterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lombară - concavitate posterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toracică - concavitate anterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cervical - concavitate posterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sacrală - concavitate anterioară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la măduva spinării:",
+        "answers":  [
+                        {
+                            "text":  "canalul ependimar străbate substanța cenușie și conține lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța albă este alcătuită din fibre nervoase mielinice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța cenușie conține corpi neuronali și interneuroni mielinici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornul anterior este mai voluminos decât cornul posterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cordoanele posterioare sunt separate prin fisura mediană posterioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la ventriculii cerebrali sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "ventriculul IV este situat posterior de cerebel și anterior de trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apeductul cerebral se interpune între ventriculul IV și ventriculul diencefalic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculii laterali sunt înconjurați de substanța albă a emisferelor cerebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apertura mediană asigură comunicarea dintre ventriculul III și ventriculii laterali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cerebelul:",
+        "answers":  [
+                        {
+                            "text":  "coordonează activitatea mușchilor scheletici și intervine în menținerea posturii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "joacă rol în menținerea echilibrului corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din două emisfere cerebrale separate de un sept al durei mater",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conectat cu alte regiuni ale SNC prin intermediul pedunculilor cerebelari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul canalului osos vertebral se întâlnesc:",
+        "answers":  [
+                        {
+                            "text":  "meningele spinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toți nervii periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid cefalorahidian în spațiul subarahnoidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rădăcinile nervilor spinali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte privind unele funcții ale emisferelor cerebrale:",
+        "answers":  [
+                        {
+                            "text":  "auditivă - lobul temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzorială - lobul parietal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vizuală - lobul insular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "motorie - lobul frontal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gustativă - lobul temporal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Diencefalul:",
+        "answers":  [
+                        {
+                            "text":  "intervine în procesarea senzațiilor brute prin intermediul talamusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă, la nivelul talamusului, nuclei de substanță cenușie cu rol de centru integrativ senzorial pentru toate sensibilitățile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include talamusul, care are rol în controlul glandei hipofize",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine, prin intermediul hipotalamusului, în reglarea activității glandei pituitare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervine în reglarea sistemului nervos vegetativ prin intermediul hipotalamusului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos central se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este compus din encefal și trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conectat cu periferia prin nervii cranieni și spinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este protejat de craniu și coloana vertebrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă în apropierea encefalului cea mai mare parte a organelor de simț",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit doar din segmentul axonal al neuronilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre sistemul nervos periferic:",
+        "answers":  [
+                        {
+                            "text":  "informează sistemul nervos central despre stimulii primiți doar din mediul intern al organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "majoritatea nervilor care intră în alcătuirea sa sunt motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmite răspunsurile sistemului nervos central către efectori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprinde prelungiri neuronale ce se extind de la sistemul nervos central sub formă de nervi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit, în principal, din axonii și dendritele neuronilor senzoriali și motori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre organizarea sistemului nervos uman sunt adevărate următoarele informații:",
+        "answers":  [
+                        {
+                            "text":  "este alcătuit din sistem nervos periferic și sistem nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din nervii cranieni ce aparțin măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă fibre vegetative ce relaționează cu mușchiul neted și cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprinde nervii spinali, cu origine în encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde encefalul, măduva spinării și nervii periferici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre măduva spinării se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "începe la nivelul foramen magnum a osului occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se termină la nivelul discului intervertebral dintre a treia și a patra vertebră lombară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se extinde prin canalul osos format de vertebre",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la adult, prezintă o lungime de aproximativ 45 cm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată din substanță cenușie dispusă periferic și substanță albă situată central",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre meninge:",
+        "answers":  [
+                        {
+                            "text":  "piamater este un strat gros, bogat vascularizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arahnoida reabsoarbe lichidul cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piamater este un strat avascular ce acoperă structura nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duramater este stratul exterior care conține multe vase de sânge și nervi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din dura mater, arahnoidă și piamater",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rădăcinile nervilor spinali sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "rădăcinile ventrale conțin axonii neuronilor motori ce pleacă dinspre măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul rădăcinilor dorsale se găsesc corpii celulari și axonii neuronilor senzoriali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rădăcinile dorsale și cele ventrale iau naștere din coarnele posterioare, respectiv anterioare, ale măduvei spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lezarea rădăcinilor dorsale duce la paralizie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lezarea rădăcinilor anterioare determină anestezia teritoriului afectat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Encefalul:",
+        "answers":  [
+                        {
+                            "text":  "conține ventriculii cerebrali prin care circulă lichidul cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consumă 80% din cantitatea totală de oxigen utilizată în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "recepționează impulsuri nervoase de la măduva spinării și de la cele 12 perechi de nervi cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă centrul de organizare și procesare al sistemului nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este împărțit în emisfere cerebrale, cerebel, diencefal și trunchi cerebral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre emisferele cerebrale:",
+        "answers":  [
+                        {
+                            "text":  "conține centri nervoși senzoriali și motori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria motorie principală este formată din neuroni piramidali de talie mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria motorie principală este localizată la nivelul lobului frontal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzațiile vizuale sunt interpretate în lobii parietali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aria lui Broca din lobul parietal este răspunzătoare de activitatea motorie legată de vorbire",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cerebelul:",
+        "answers":  [
+                        {
+                            "text":  "ajută la menținerea posturii și la secvențialitatea mersului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coordonează activitățile motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "comunică cu alte părți ale sistemului nervos central prin intermediul pedunculilor cerebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat înaintea trunchiului cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină care mușchi trebuie utilizați, precum și secvența și intensitatea contracțiilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Trunchiul cerebral prezintă:",
+        "answers":  [
+                        {
+                            "text":  "formațiunea reticulată care este prezentă doar la nivelul mezencefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în interiorul bulbului, nuclei ce servesc drept centri de control ai activității involuntare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bulbul rahidian care separă puntea de mezencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul mezencefalului, structuri cu funcție de centri reflecși",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul bulbului, fibre descendente care se încrucișează formând decusația piramidală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii cranieni prezintă următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "conțin corpii neuronilor motori grupați sub formă de ganglioni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt grupați în 12 perechi ce trec pe dedesubtul emisferelor cerebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin corpii neuronilor senzoriali situați în substanța cenușie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați doar din axoni ai neuronilor motori sau senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toți prezintă origine la nivelul trunchiului cerebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre nervii cranieni:",
+        "answers":  [
+                        {
+                            "text":  "glosofaringianul prezintă originea aparentă la nivelul bulbului rahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipoglosul se distribuie la mușchii limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul optic este mielinizat de oligodendrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul vestibulo-cohlear prezintă funcție motorie și senzorială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul trohlear, ce controlează mișcări oculare, prezintă origine pontină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos vegetativ se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "tipul doi de neuron motor se găsește la nivelul ganglionilor vegetativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axonii neuronilor postganglionari se extind până la nivelul organelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "operează cu control conștient, coordonând funcțiile homeostatice ale viscerelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde două tipuri de neuroni senzoriali și ganglionii corespunzători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii preganglionari sunt localizați la nivelul sistemului nervos central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre sistemul nervos simpatic:",
+        "answers":  [
+                        {
+                            "text":  "fibrele preganglionare secretă acetilcolină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mediază aspectul normal al organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are origine la nivelul cervico-toraco-lombar al măduvei spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este controlat în totalitate de encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectul este extins în tot organismul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre structurile encefalice:",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul este o structură diencefalică cu rol în reacțiile fiziologice ale emoțiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva spinării începe la nivelul foramen magnum",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculii creierului sunt cavități pline cu LCR și se continuă la nivel medular cu canalul ependimar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipocampul decide care amintiri sunt stocate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul calos este vizibil pe fața laterală a emisferelor cerebrale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre sistemul nervos parasimpatic:",
+        "answers":  [
+                        {
+                            "text":  "prezintă numeroase fibre postganglionare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin stimulare duce la efecte localizate în țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii pot fi localizați pe traseul nervilor cranieni III, VII, IX, XI",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii postganglionari secretă noradrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține în mod activ aspectul normal al organismului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte referitoare la inervația organelor din interiorul toracelui:",
+        "answers":  [
+                        {
+                            "text":  "stomac - fibre ce transmit impulsuri pe calea nervului vag pentru stimularea activității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragm - fibre ale nervului frenic care stimulează contracția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inima - fibre simpatice postganglionare ce produc amplificarea contracțiilor cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inima - fibre postganglionare ce eliberează acetilcolină cu efecte bradicardice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhii - fibre postganglionare ce secretă acetilcolină cu efecte bronhodilatatorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Talamusul:",
+        "answers":  [
+                        {
+                            "text":  "are rol în menținerea stării de veghe împreună cu formațiunea reticulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primește semnale de la toți analizatorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește semnale de la scoarța cerebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat inferior de corpul calos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimite semnale hipotalamusului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre trunchiul cerebral sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "conține centrii ce coordonează reflexele de tuse și strănut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bulbul rahidian conține doar tracturi ascendende",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formațiunea reticulată se găsește doar la nivelul bulbului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul punții, prezintă originea aparentă a unui nerv mixt cu rol în masticație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivel bulbar se află originea aparentă a unui nerv mixt ce controlează activitatea inimii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin stimularea fibrelor parasimpatice se obține:",
+        "answers":  [
+                        {
+                            "text":  "stimularea activității suprarenalelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "accelerarea frecvenței cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "micșorarea diametrului pupilei la lumină puternică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracția musculaturii organului cavitar situat posterior de simfiza pubiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracția musculaturii striate a bronhiilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind nervii cranieni sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "perechea a VII-a conține fibre parasimpatice ce inervează mușchii mimicii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul III are atât o componentă somatomotorie, cât și una visceromotorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele senzoriale ale nervului VII culeg informații de la mugurii gustativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "perechea IX trimite impulsuri somatomotorii la faringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele senzoriale ale nervului V culeg informații de la pielea feței",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În absența unui stimul, potențialul membranar:",
+        "answers":  [
+                        {
+                            "text":  "este un dezechilibru între sarcinile electrice de o parte și de alta a membranei celulare, iar în interiorul membranei sarcinile negative sunt date și de ionii de fosfat organic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este dat și de un dezechilibru al ionului de Na care este în concentrație mai mare în interiorul celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este menținut doar prin acțiunea canalelor cu poartă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în neuron, are valoarea de -70 mV",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este constant, iar proteinele citoplasmatice conferă încărcarea negativă internă a membranei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mezencefalul include:",
+        "answers":  [
+                        {
+                            "text":  "originea aparentă a unui nerv motor ce controlează mișcările oculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrii reflecși pentru mișcările ochilor ca răspuns la stimuli vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculul III în interior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "originea aparentă a unui nerv cu componentă parasimpatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "decusația piramidală care reprezintă intersectarea unor fibre descendente ce provin de la emisferele cerebrale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați efectele determinate de stimularea componentelor parasimpatice:",
+        "answers":  [
+                        {
+                            "text":  "nervii proveniți din regiunea toracală încetinesc ritmul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii proveniți din regiunea lombară relaxează vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii proveniți din regiunea sacrată contractă vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul VII produce salivație puternică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul X produce bronhodilatație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sinapsa neuroefectoare vegetativă se realizează de către fibre:",
+        "answers":  [
+                        {
+                            "text":  "cu origine în măduva cervico-toraco-lombară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ale nervilor III, VII, X",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cu origine în ganglionii terminali parasimpatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "care pot elibera acetilcolină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cu origine în lanțul ganglionar simpatic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Măduva spinării:",
+        "answers":  [
+                        {
+                            "text":  "este un cordon de țesut nervos cu o lungime de aproximativ 54 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vine în raport superior cu originea aparentă a nervului abducens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține și fibre descendente cu origine în emisferele cerebrale de partea opusă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul cornului anterior pot face sinapsă și interneuroni ce participă la reflexul de retragere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la exterior vine în contact direct cu o membrană cu aspect de rețea, cu structuri care reabsorb lichidul cefalorahidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre măduva spinării se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "regiunea toracică prezintă o curbură cu concavitatea orientată anterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă funcție de conducere și de centru reflex",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul coarnelor anterioare, prezintă neuroni ai căror axoni fac sinapsă cu celule învelite de endomisium",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lezarea rădăcinilor ventrale determină anestezie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se termină în apropierea discului intervertebral ce separă prima și a doua vertebră sacrală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la măduva spinării sunt false?",
+        "answers":  [
+                        {
+                            "text":  "regiunea lombară prezintă o curbură cu convexitatea orientată posterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piamater conține țesut conjunctiv fibros bogat vascularizat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axonii neuronilor cu origine în coarnele anterioare realizează sinapse unde acționează un neurotransmițător descompus de colinesterază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta parasimpatică medulară determină bronhoconstricție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă originea fibrelor preganglionare simpatice adrenergice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Măduva spinării:",
+        "answers":  [
+                        {
+                            "text":  "prin intermediul foițelor meningeale vine în raport anterior cu corpul vertebrelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este acoperită de dura mater ce poate prezenta sinusuri durale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă componenta parasimpatică ce determină relaxarea vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este traversată de canalul central la nivelul substanței cenușii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă fibre preganglionare care fac sinapse adrenergice sau colinergice cu fibrele postganglionare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire Ia sistemul nervos sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "hipofiza este situată anterior de trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobul temporal este implicat în memoria vizuală si auditivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii bazali ajută la coordonarea mișcărilor voluntare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul limbic și talamusul participă la reacția fiziologică față de experiențele emoționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinapsa dintre fibrele preganglionare și cele postganglionare somatice este colinergică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la sistemul nervos sunt false?",
+        "answers":  [
+                        {
+                            "text":  "cerebelul ajută la menținerea posturii și la secvențialitatea mersului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculii laterali comunică cu ventriculul III prin apeductul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul cranian X produce bradicardie prin intermediul acetilcolinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea motorie a piciorului este coordonată de o regiune a lobului frontal situată inferior de cea care coordonează activitatea motorie a buzelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formațiunea reticulară conține și nuclei implicați în starea de veghe și somn",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul sistemului nervos:",
+        "answers":  [
+                        {
+                            "text":  "nervul facial are originea aparentă la nivelul bulbului rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleul supraoptic secretă hormoni stocați temporar în neurohipofiză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele postganglionare cu originea în ganglionul celiac inhibă activitatea motorie a stomacului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foramen interventricular face legătura dintre ventriculul III și IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul cutanat femural lateral se formează din plexul lombar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul intervine în homeostazia termică a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele postganglionare simpatice, prin intermediul noradrenalinei, cresc forța de contracție a unui mușchi format din fibre musculare alungite, cilindrice și ramificate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul ulnar se formează din plexul cervical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apertura mediană realizează comunicarea sistemului ventricular cu spațiul subarahnoidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unii centri bulbari controlează tusea",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul sistemului nervos:",
+        "answers":  [
+                        {
+                            "text":  "lobul insular este localizat superficial între lobii frontal, parietal și temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleul paraventricular secretă hormoni cu structură peptidică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deglutiția este controlată de nuclei pontini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apertura mediană se găsește posterior față de trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "masticația este coordonată de o regiune a lobului frontal situată inferior de cea care coordonează activitatea motorie a mâinii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "bronhodilatația se realizează în urma acțiunii acetilcolinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul limbic poate influența comportamentul unei persoane",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul median se formează din plexul brahial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe traseul nervului cranian V se găsește un ganglion vegetativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "placa motorie este o sinapsă colinergică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "un sept al durei mater separă complet cele două emisfere cerebeloase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul procesează senzații brute",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plexul toracal poate da naștere la unii nervi periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezencefalul controlează mișcările reflexe ale capului la stimulii auditivi prin sinapse adrenergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aria lui Broca este situată anterior de șanțul central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mezencefalul:",
+        "answers":  [
+                        {
+                            "text":  "direcționează direct către cortexul cerebral semnale senzoriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat superior de apeductul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține centri ce reglează frecvența respiratorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă originea aparentă a tuturor nervilor cranieni responsabili de mișcările oculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează mișcările reflexe ale globilor oculari ca răspuns la stimuli vizuali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lichidul cefalorahidian este prezent în:",
+        "answers":  [
+                        {
+                            "text":  "canalul ependimar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foramen interventricular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apertura mediană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spațiul dintre dura mater și arahnoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apeductul cerebral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul abducens:",
+        "answers":  [
+                        {
+                            "text":  "prezintă origine aparentă lateral de originea aparentă a nervului facial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un nerv mixt",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat în mișcări ale globilor oculari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are originea aparentă la nivelul bulbului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vine în raport inferior cu bulbul rahidian",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul facial:",
+        "answers":  [
+                        {
+                            "text":  "prezintă origine aparentă medial de originea aparentă a nervului VIII",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un nerv mixt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția glandei salivare situată în apropierea suprafeței externe a mandibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele postganglionare din structura sa asigură inervația mușchilor mimicii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția de amilază salivară ce descompune amidonul până la formarea unor compuși absorbabili",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Emisferele cerebrale:",
+        "answers":  [
+                        {
+                            "text":  "la suprafață prezintă cinci lobi superficiali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează funcții mentale complexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consumă aproximativ 25% din cantitatea totală de oxigen utilizată de organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o suprafață brăzdată de șanțuri superficiale ce delimitează girusuri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt unite printr-o structură numită corpul calos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipotalamusul:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul nucleilor supraoptic și paraventricular eliberează hormoni în sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la reacțiile fiziologice față de experiențele emoționale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este vascularizat de ramuri ale poligonului lui Willis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat superior față de talamus și hipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește semnale senzoriale pe care le utilizează în menținerea homeostaziei organismului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii nervi cranieni nu au origine aparentă la nivelul bulbului rahidian:",
+        "answers":  [
+                        {
+                            "text":  "abducens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoglos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul limbic:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul hipocampului stabilește care amintiri sunt stocate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol în generarea sentimentelor și emoțiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "direcționează către cortexul cerebral semnale de menținere a stării de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține centrii plăcerii și pedepsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează tonusul muscular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cele trei straturi meningeale înfășoară encefalul, măduva spinării și nervii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul cefalorahidian se găsește și în canalul ependimar și ventriculii cerebrali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arahnoida este un strat foarte subțire, bogat vascularizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiul subarahnoidian se găsește între arahnoidă și pia mater și conține lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pia mater este formată din țesut conjunctiv fibros, bogat inervat și vascularizat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre măduva spinării se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "transmite comenzi spre mușchii scheletici prin rădăcinile nervoase ventrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe părțile ei laterale se evidențiază 31 de perechi de rădăcini nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un cordon de țesut nervos cu lungimea de aproximativ 35 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai apropiate de partea ei posterioară se găsesc rădăcinile dorsale, a căror lezare are ca rezultat paralizia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din coarnele anterioare ale substanței cenușii iau naștere rădăcinile ventrale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Emisferele cerebrale:",
+        "answers":  [
+                        {
+                            "text":  "sunt unite prin corpul calos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină inteligența și personalitatea unui individ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "interpretează, în lobii temporali, senzațiile vizuale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "consumă 25% din cantitatea totală de oxigen și glucoză utilizate în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă, în lobul frontal, aria lui Broca",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți variantele corecte:",
+        "answers":  [
+                        {
+                            "text":  "senzațiile vizuale sunt interpretate în lobii occipitali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculul IV se găsește în interiorul emisferelor cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculii laterali se găsesc în diencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile provenite de la neuronii piramidali stimulează efectori din partea opusă a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria lui Broca are rol în vorbire",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cerebelul primește semnale senzoriale de la ochi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "talamusul direcționează semnalele olfactive spre cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în bulbul rahidian există centri ce reglează activitatea cardiacă și respiratorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezencefalul controlează mișcările reflexe ale capului și globilor oculari ca răspuns la stimuli vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii bazali conțin centrii plăcerii și ai pedepsei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trunchiul cerebral:",
+        "answers":  [
+                        {
+                            "text":  "coordonează echilibrul și receptorii din mușchi, tendoane și articulații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în generarea sentimentelor și emoțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în controlul frecvenței cardiace, reglarea respirației, deglutiției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține decusația piramidală, formată prin intersectarea fibrelor corticospinale la nivel bulbar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este implicat în reglarea stării de veghe și somn prin formațiunea reticulară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii nervi cranieni au origine aparentă la nivelul bulbului rahidian:",
+        "answers":  [
+                        {
+                            "text":  "hipoglosul care inervează limba",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trigemenul care este responsabil de masticație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vagul care inervează inima",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trohlearul care controlează mișcări oculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "accesorul ce inervează mușchii gâtului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți efectele stimulării simpatice:",
+        "answers":  [
+                        {
+                            "text":  "vasodilatație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea digestiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea activă a aspectului normal al funcțiilor organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dilatarea pupilelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea ritmului cardiac",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos central sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "este învelit de dura mater, arahnoidă și pia mater",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul măduvei spinării prezintă substanță cenușie dispusă în interior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprinde rădăcinile dorsale ale măduvei spinării, ce transmit comenzi spre mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include și nervii cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din encefal și măduva spinării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Encefalul:",
+        "answers":  [
+                        {
+                            "text":  "este centrul conștienței, senzațiilor, memoriei și coordonării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține cavități pline cu LCR",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține doar emisferele cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este extrem de sensibil la scăderea nivelului de glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consumă 32% din cantitatea totală de oxigen utilizată în organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre funcțiile specifice ale encefalului sunt corecte următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "talamusul direcționează semnalele senzoriale legate de miros, văz, auz spre cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezencefalul controlează mișcările reflexe ale capului și trunchiului la stimulii auditivi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebelul coordonează echilibrul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul limbic are rol în generarea sentimentelor și emoțiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezencefalul controlează mișcările reflexe ale capului și ochilor la stimuli auditivi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind nervii cranieni:",
+        "answers":  [
+                        {
+                            "text":  "VIII are origine aparentă între bulb și punte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "X se mai numește glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "XI inervează limba",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "XII se mai numește și hipoglos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "IV este nervul trohlear cu rol în mișcarea globilor oculari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii spinali:",
+        "answers":  [
+                        {
+                            "text":  "sunt nervi micști",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au origine în encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt implicați în mișcările oculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin atât fibre senzoriale cât și motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează plexuri",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos vegetativ simpatic:",
+        "answers":  [
+                        {
+                            "text":  "conține un număr mare de fibre postganglionare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are origine în măduva spinării cervico-toraco-lombară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menține în mod activ aspectul normal al funcțiilor organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are ca neurotransmițător exclusiv adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mediază aspectul anormal al funcțiilor corpului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Efectele stimulării vegetative sunt:",
+        "answers":  [
+                        {
+                            "text":  "simpatic - relaxarea vezicii urinare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parasimpatic - bronhoconstricție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parasimpatic - dilatarea pupilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasimpatic - stimularea slabă a salivației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simpatic - bradicardie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul vag:",
+        "answers":  [
+                        {
+                            "text":  "inervează somatic colonul descendent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un nerv mixt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă activitatea motorie a vezicii biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce bronhodilatație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină contracția pupilei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la ganglioni, următoarele sunt afirmații corecte:",
+        "answers":  [
+                        {
+                            "text":  "rădăcina posterioară a măduvei spinării prezintă ganglioni senzoriali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul optic este învelit de meninge și este o extensie a encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinapsa dintre un neuron și o celulă cu capacitate de contracție poartă numele de sinapsă neuromusculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul neuronului motor se poate găsi în măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de la ganglioni vegetativi pornesc axoni spre efectori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele sunt afirmații adevărate:",
+        "answers":  [
+                        {
+                            "text":  "epinervul este un țesut conjunctiv fibros și înconjoară nervul și solidarizează fasciculele între ele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare neuron este înconjurat de o teacă numită perinerv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexul rotulian este un reflex de retragere, care produce extensia gambei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea de integrare este etapa în care informația este transmisă efectorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principalii efectori din organism sunt mușchii și glandele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt incorecte:",
+        "answers":  [
+                        {
+                            "text":  "componenta receptoare a unui arc reflex poate fi doar o dendrită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axonul unui neuron eferent transmite impulsul nervos de la encefal sau măduva spinării către efector",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexul poate fi automat și inconștient și ajută organismul în timpul unor activități, precum înghițitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la baza impulsului nervos stă un eveniment electrochimic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cadrul arcului reflex, doar neuronul senzorial poate fi sensibil la modificări interne sau externe",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la fiziologia impulsului nervos sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "electronegativitatea din interiorul celulei este realizată și de către moleculele proteice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpii Nissl sunt organite specifice neuronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în stare de repaus, neuronul este depolarizat, ceea ce înseamnă că suprafața internă și cea externă a neurilemei au sarcini electrice opuse",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un ușor exces de ioni negativi în citoplasmă este produs și de ionii de fosfat anorganic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezechilibrul ionic este influențat de funcția pompei de sodiu-potasiu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "microgliile sunt celule gliale mari, dispersate în encefal și în măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Schwann se înfășoară în jurul prelungirilor neuronilor aflați în măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanța albă poate fi sintetizată de către astrocite și oligodendrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrocitele contribuie la formarea unei structuri care are rolul și de a încetini accesul substanțelor nedorite în țesutul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii pseudounipolari au două tipuri de prelungiri (axon și dendrită) la nivelul corpului celular",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

@@ -1,0 +1,3152 @@
+﻿[
+    {
+        "question":  "Despre organizarea generală a sistemului respirator, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "căile aeriene sunt formate de tuburi care se ramifică numai în interiorul plămânilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea lui de conducere este reprezentată de căile aeriene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este constituit din două părți, una de conducere și alta respiratorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arborele bronșic (partea de conducere) constă dintr-un sistem de tuburi ramificate (căile aeriene)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunea lui respiratorie este reprezentată de arborele bronșic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la sistemul respirator:",
+        "answers":  [
+                        {
+                            "text":  "transportă, în mod similar cu sistemul cardiovascular, gaze respiratorii și nutrienți între celule și țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit din numeroase organe, având funcția de a transporta aerul în și din plămâni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este responsabil de furnizarea oxigenului și a nutrienților (glucoză, aminoacizi, vitamine etc.) către țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează funcția respiratorie (respirația), asigurând schimbul de oxigen și dioxid de carbon între celulele corpului și mediul extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în componența sa o porțiune de conducere (un sistem de tuburi ramificate care formează căile aeriene)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre căile aeriene este fals că:",
+        "answers":  [
+                        {
+                            "text":  "cele mai mici ramuri ale porțiunii respiratorii (bronhiolele terminale) aparțin căilor aeriene extrapulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele mai mici ramuri ale porțiunii respiratorii se termină în alveole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitățile nazale și faringele aparțin căilor aeriene extrapulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căile aeriene includ, în ordine descendentă, bronhiile, bronhiolele, traheea și laringele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele mai mici ramuri ale căilor aeriene sunt bronhiile",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți informațiile greșite despre componentele sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "plămânii sunt organe pereche, situați în cavitatea toracică, de-o parte și de alta a mediastinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în ordine descendentă, căile aeriene sunt reprezentate de cavitățile nazale, faringe, laringe, trahee, bronhii și bronhiole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căile aeriene includ traheea, bronhiile, bronhiolele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânii sunt înconjurați de membrana pericardică, cu două foițe, una viscerală și una parietală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în ordine descendentă, căile aeriene sunt reprezentate de bronhiole, bronhii, trahee, laringe, faringe, cavitățile nazale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre schimbul de gaze la nivel pulmonar este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "are loc la nivelul căilor aeriene, între bronhii și bronhiole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în alveolele formate din foița viscerală a pleurei și acoperite de o rețea capilară extinsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în alveolele formate din membrane subțiri, acoperite de rețeaua capilară extinsă a circulației pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc la nivelul alveolelor (săculeți de dimensiuni microscopice)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc în alveole, care asigură o mare suprafață de schimb",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre schimbul de gaze la nivelul sistemului respirator sunt greșite următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "sângele care părăsește plămânii prin arterele pulmonare este bogat în oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc la nivelul alveolelor pulmonare, unde oxigenul trece din aerul alveolar în sânge, iar CO₂ trece din sânge în aerul alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele adus la plămâni de arterele pulmonare are o concentrație scăzută de dioxid de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele sărac în dioxid de carbon și bogat în oxigen pătrunde în plămâni prin arterele pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele care părăsește plămânii prin venele pulmonare are o concentrație scăzută în dioxid de carbon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte referitoare la schimbul de gaze la nivelul plămânilor:",
+        "answers":  [
+                        {
+                            "text":  "sânge în venele pulmonare – O₂ crescut – CO₂ scăzut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alveole – săculeți – suprafață redusă pentru schimbul de gaze respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alveole – săculeți cu pereți subțiri – suprafață mare de schimb",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sânge în arterele pulmonare – CO₂ crescut – O₂ scăzut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "schimbul de gaze – difuziune (transport pasiv) – oxigenul din aerul alveolar este schimbat cu dioxidul de carbon din sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "schimbul de gaze între sânge și aerul alveolar se realizează fără consum energetic, forța lui motrice fiind difuziunea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul respirației este un mecanism fiziologic important care include ventilația și schimbul de gaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul de eliminare a dioxidului de carbon din sânge se numește „respirație”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin respirație se înțeleg schimburile de gaze respiratorii (oxigen și dioxid de carbon) între celulele corpului și mediul extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deși nasul reprezintă calea normală de intrare a aerului în sistemul respirator, aerul poate pătrunde în căile aeriene și prin cavitatea orală, care comunică cu faringele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la nas sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "prezintă o porțiune exterioară compusă din cartilaj și tegument",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nasul este adaptat pentru filtrarea, răcirea și uscarea aerului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă două porțiuni externe, denumite cavități nazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este primul segment al porțiunii de conducere a sistemului respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă calea normală de intrare a aerului în sistemul respirator",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate referitoare la nas și cavitățile nazale:",
+        "answers":  [
+                        {
+                            "text":  "coanele nazale realizează comunicarea cavităților nazale cu nazofaringele, porțiunea superioară a faringelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul peretelui inferior al cavităților nazale se află mucoasa olfactivă cu receptorii pentru simțul mirosului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din cavitatea nazală, aerul este condus direct în laringe, fără a mai trece prin faringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nasul este responsabil de încălzirea, umidificarea și filtrarea aerului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "narinele externe (nările) reprezintă deschiderea cavităților nazale către mediul extern",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile greșite despre nas și cavitățile nazale:",
+        "answers":  [
+                        {
+                            "text":  "cavitățile nazale sunt căptușite de o mucoasă, aflată în continuitate cu cea a sinusurilor frontal, maxilar, etmoidal și sfenoidal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nasul este adaptat pentru încălzirea, umidificarea, dar nu și pentru filtrarea aerului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunea exterioară a nasului este compusă din cartilaj și tegument (piele)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nasul nu reprezintă întotdeauna calea normală de pătrundere a aerului în sistemul respirator, aceasta fiind de fapt cavitatea orală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunile interioare ale nasului, în număr de două, sunt reprezentate de cornetele nazale, unite prin septul nazal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la cavitățile nazale:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă spațiile din interiorul nasului și conduc aerul inspirat în faringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă spațiile din interiorul nasului și conduc aerul expirat în faringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt căptușite de mucoasă care are rol în filtrarea și umidificarea aerului inspirat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt asociate și cu simțul olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se continuă cu mucoasa sinusurilor durei mater",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate cu privire la cavitățile nazale:",
+        "answers":  [
+                        {
+                            "text":  "sunt căptușite de o mucoasă aflată în continuitate cu cea a sinusurilor, spații pline cu aer, care se extind spre unele oase ale craniului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid către mediul extern prin nări (narine externe)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt în număr de două și se continuă direct cu laringofaringele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt două, dreaptă și stângă, separate de un sept nazal median",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă porțiunile externe ale nasului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cavitățile nazale se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "sunt asociate și cu simțul tactil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă porțiunea internă a nasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "comunică cu mediul extern prin nări",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt subdivizate în spații aeriene prin intermediul cornetelor nazale superioare, mijlocii și inferioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt căptușite de o mucoasă, a cărei inflamație poartă denumirea de rinită",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați dintre cele de mai jos afirmațiile false referitoare la cavitățile nazale:",
+        "answers":  [
+                        {
+                            "text":  "sunt separate de un sept nazal median",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă porțiunile interne ale nasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt căptușite cu o mucoasă, care la nivelul peretelui inferior al cavităților nazale formează regiunea olfactivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid spre faringe prin intermediul narinelor externe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt în număr de două și sunt căptușite de o mucoasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe o secțiune sagitală la nivelul capului, secțiune care evidențiază structurile nasului uman, se observă după îndepărtarea septului nazal:",
+        "answers":  [
+                        {
+                            "text":  "vestibulul, în zona ventrală a cavității nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusul frontal din interiorul osului cu același nume",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cornetul nazal superior, care delimitează meatul mijlociu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinusul sfenoidal (spațiu aerian căptușit de mucoasă), situat în interiorul osului sfenoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cornetul nazal inferior, care delimitează meatul inferior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți informațiile greșite despre poziția anatomică a unor organe ale sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "amigdalele palatine sunt situate pe partea laterală a orofaringelui, posterior de cavitatea orală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "laringele reprezintă o extindere spre superior a traheei, la nivelul corespunzător vertebrelor cervicale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânii sunt situați în mediastin, fiind separați de pleură",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coanele nazale sunt situate în partea anterioară a cavităților nazale și realizează comunicarea lor cu mediul extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdala faringiană este situată pe peretele posterior al orofaringelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la mucoasa nazală:",
+        "answers":  [
+                        {
+                            "text":  "căptușește porțiunile interne ale nasului, denumite cavități nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă mucus și enzime care umidifică aerul uscat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține neuronii multipolari, care sunt receptorii simțului olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă celule ciliate, care transportă mucusul contaminat cu microorganisme spre coane, de unde este eliminat în faringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează, la nivelul peretelui superior al cavităților nazale, regiunea olfactivă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la mucoasa nazală:",
+        "answers":  [
+                        {
+                            "text":  "formează la nivelul peretelui superior al cavităților nazale regiunea olfactivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă celule ciliate care transportă mucusul contaminat spre nări pentru a fi eliminat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă vase limfatice care încălzesc aerul expirat, bogat în oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă mucus care captează particulele fine de praf și microorganismele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește cavitățile nazale, care reprezintă porțiunile interne ale nasului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la sinusurile existente în anumite oase ale craniului:",
+        "answers":  [
+                        {
+                            "text":  "reduc greutatea craniului și servesc drept camere de rezonanță",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt spații în care aerul este răcit și viteza sa este încetinită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt căptușite de o mucoasă aflată în continuitate cu mucoasa cavității orale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt spații pline cu aer situate în oasele frontal, maxilar, sfenoid și etmoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid în cavitățile nazale și contribuie la încălzirea aerului inspirat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte referitoare la sinusuri și la cornetele nazale:",
+        "answers":  [
+                        {
+                            "text":  "sinusuri și cornete nazale – rol în încălzirea aerului inspirat – rol în reducerea vitezei aerului inspirat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusuri – cavități care conțin aer – spații care se extind spre anumite oase ale craniului (etmoid și osul maxilar)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusuri – extensii osoase în occipital și etmoid – rol în delimitarea meaturilor nazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornete nazale – extensii osoase – rol în scăderea vitezei aerului – rol în facilitarea formării senzațiilor olfactive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cornete nazale – extensii conjunctiv-fibroase – rol în inhibarea apariției senzațiilor olfactive",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "porțiunea din mucoasa care căptușește cavitățile nazale, responsabilă de simțul mirosului, formează regiunea respiratorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea olfactivă este situată la nivelul peretelui superior al cavităților nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele mucoasei din regiunea olfactivă detectează diverse tipuri de molecule și trimit impulsuri către encefal prin perechea I de nervi cranieni (nervii olfactivi)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nasul nu este adaptat pentru încălzirea aerului, doar pentru răcirea lui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea nazală este asociată simțului olfactiv",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nasul este adaptat pentru următoarele funcții:",
+        "answers":  [
+                        {
+                            "text":  "răcirea aerului – se datorează prezenței vaselor de sânge de la nivelul septului nazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umidificarea aerului – prin mucusul secretat de mucoasa esofagiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrarea aerului – prin captarea microorganismelor de către mucusul secretat de mucoasa cavității nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încălzirea aerului – are loc la nivelul sinusurilor și cornetelor nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrarea aerului – prin captarea particulelor fine de praf de către mucusul secretat de mucoasa nazală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la faringe:",
+        "answers":  [
+                        {
+                            "text":  "conține corzile vocale și conduce aerul inspirat înspre laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu conține corzile vocale și conduce aerul expirat înspre laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține trei zone dispuse cranio-caudal în următoarea ordine: nazofaringe, orofaringe și laringofaringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ comun sistemelor digestiv și respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "comunică cu urechea medie prin intermediul unei structuri numite trompa lui Eustachio",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate cu privire la faringe:",
+        "answers":  [
+                        {
+                            "text":  "în nazofaringe, în porțiunea anterioară a cavității bucale, se întâlnesc căile digestivă și respiratorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din 3 segmente (porțiuni) care, dinspre superior spre inferior, sunt: nazofaringele, orofaringele, laringofaringele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se extinde de la nivelul cavităților nazale până la nivelul traheei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea lui situată posterior de cavitățile nazale și deasupra vălului palatin se numește nazofaringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un segment comun al sistemelor digestiv și respirator",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Faringele prezintă trei segmente (porțiuni):",
+        "answers":  [
+                        {
+                            "text":  "nazofaringele, situat posterior de cavitățile nazale, cu care comunică prin coane",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nazofaringele situat anterior de vălul palatin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orofaringele, la nivelul căruia se află deschiderea trompei lui Eustachio",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orofaringele, care comunică spre anterior cu cavitatea orală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringofaringele, situat posterior față de laringe și față de osul hioid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la nazofaringe sunt false:",
+        "answers":  [
+                        {
+                            "text":  "microorganismele care pătrund din nazofaringe în trompa lui Eustachio produc întotdeauna infecții ale urechii interne și ale țesuturilor nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este porțiunea faringelui situată sub orofaringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă pe peretele posterior o masă de țesut limfoid, numită amigdala faringiană, a cărei tumefiere poartă denumirea de vegetații adenoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat posterior de cavitățile nazale și reprezintă porțiunea superioară a faringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă la nivelul peretelui anterior deschiderea trompelor lui Eustachio",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "arborele bronșic – astm – wheezing (respirație îngreunată și șuierătoare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompa lui Eustachio – urechea medie – peretele posterior al nazofaringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa nazală – rinite alergice – factori etiologici (cauze): polen, pene, acarieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele faringiene – protecția sistemului respirator – amigdalita",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdala faringiană – vegetații adenoide – împiedică trecerea aerului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt răspunsurile corecte despre trompa lui Eustachio dintre cele de mai jos?",
+        "answers":  [
+                        {
+                            "text":  "are rolul de a egaliza presiunea aerului de o parte și de alta a timpanului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o structură pereche, care pornește de la urechea medie și se deschide în peretele lateral al nazofaringelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rolul de a egaliza presiunea aerului între urechea medie și nazofaringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ea poate transmite din nazofaringe spre urechea internă și spre craniu microorganisme care provoacă întotdeauna infecții grave",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o structură pereche, care face legătura între urechea externă și nazofaringe",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre masele de țesut limfatic de la nivelul faringelui este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "amigdala faringiană se află pe peretele anterior al faringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele palatine se află pe părțile laterale ale faringelui, posterior de cavitatea orală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "când amigdala faringiană este tumefiată, ea poartă denumirea de „vegetații adenoide”",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele au rol de protejare a sistemului respirator față de agenții infecțioși preluați din aer",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele palatine au formă rectangulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre laringe:",
+        "answers":  [
+                        {
+                            "text":  "aparține căilor aeriene și prezintă o serie de structuri cartilaginoase, cum sunt cartilajul tiroid, cartilajul cricoid, epiglota",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este implicat în producerea sunetelor, datorită prezenței corzilor vocale (cute membranoase groase cu rol în producerea sunetelor)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi descris ca având structurile cartilaginoase aranjate în mod similar unei cutii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este segmentul comun al sistemelor digestiv și respirator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o cale de trecere a alimentelor spre esofag, având și funcție respiratorie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din structura laringelui fac parte următoarele cartilaje:",
+        "answers":  [
+                        {
+                            "text":  "epiglota sau cartilajul epiglotic – un cartilaj elastic în formă de frunză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cartilajul tiroid, mai proeminent la bărbați („mărul lui Adam”)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glota – un cartilaj în formă de paralelipiped situat spre faringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul cricoid, asemănător unui inel cu pecete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inele cartilaginoase deschise în porțiunea posterioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la laringe și la cartilajele sale sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "laringele adăpostește corzile vocale, două structuri osoase, care vibrează și produc sunete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel mai mare cartilaj al laringelui, vizibil în partea anterioară a gâtului, este denumit cartilajul tiroid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiglota se extinde de la nivelul cavităților nazale până la nivelul traheei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "laringele intervine în producerea sunetelor, prin vibrații ale corzilor vocale când aerul este expirat din plămâni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cartilajul care leagă laringele și traheea este cartilajul cricoid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre laringe și trahee sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "laringele prezintă inele cartilaginoase în forma literei „O”, iar traheea prezintă cartilaje rectangulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "laringele se continuă cu traheea, un tub semirigid, cu lungime de 10–12 cm, situat la nivelul liniei mediane a gâtului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mucoasa care căptușește traheea se află celule ciliate care filtrează aerul înainte ca acesta să intre în bronhii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparțin căilor aeriene, laringele fiind situat inferior de trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparțin porțiunii de conducere a sistemului respirator, alături de faringe, bronhii, bronhiole",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe o secțiune sagitală a laringelui se pot observa:",
+        "answers":  [
+                        {
+                            "text":  "cartilajul tiroid secționat, vizibil în porțiunea dorsală a laringelui (cel mai mare dintre cartilajele laringelui)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul tiroid secționat, vizibil în porțiunea ventrală a laringelui (cel mai mare dintre cartilajele acestuia)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corzile vocale, câte una adevărată și una falsă de fiecare parte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiglota, în formă de frunză, care se închide ca un capac peste laringe în timpul deglutiției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corzile vocale, falduri membranoase (cute de țesut membranos), care vibrează când aerul este expirat din plămâni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cartilaj cricoid – cartilaj al laringelui – formă de inel cu pecete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringe – falduri membranoase cu rol în fonație – corzi vocale mai lungi la bărbați – voce cu tonalitate mai joasă la bărbați decât la femei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringe – cartilajul tiroid – partea anterioară a gâtului – mai pronunțat la bărbați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringe – corzi vocale cartilaginoase – voci cu tonalitate mai joasă la femei decât la bărbați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompele lui Eustachio – structuri pereche (dreaptă și stângă) – conțin cartilaj elastic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la trahee:",
+        "answers":  [
+                        {
+                            "text":  "se ramifică în două bronhii principale (dreaptă și stângă)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe o secțiune sagitală, la nivelul capului și gâtului, se observă traheea situată anterior de esofag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub semirigid cu lungimea de aproximativ 10–12 milimetri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o cale de trecere pentru aer și adăpostește corzile vocale, care vibrează producând sunete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată în continuarea faringelui, între acesta și esofag",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la trahee:",
+        "answers":  [
+                        {
+                            "text":  "este situată exclusiv la nivelul gâtului și are o lungime de aproximativ 20 centimetri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă inele cartilaginoase incomplete posterior, între capetele cărora se găsește țesut conjunctiv și țesut muscular striat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se ramifică în bronhiile principale, dreaptă și stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este menținută deschisă prin intermediul unor inele cartilaginoase de forma literei „C”, situate unul deasupra celuilalt și deschise spre posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă o cale de circulație a aerului și este tapetată de o mucoasă cu celule ciliate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la trahee:",
+        "answers":  [
+                        {
+                            "text":  "este tapetată cu celule epiteliale ciliate, cu rolul de a filtra aerul inspirat înainte ca acesta să pătrundă în bronhii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în structura ei intră inele cartilaginoase de forma literei „C”, țesut conjunctiv și țesut muscular neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul capătului ei proximal se ramifică în două bronhii primare, câte una pentru fiecare plămân, bronhia dreaptă fiind mai îngustă decât cea stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o lungime de aproximativ 10–12 centimetri și este situată la nivelul liniei mediane a gâtului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub semirigid cu rol în transportul aerului, dispus între nazofaringe și bronhiile principale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre trahee și bronhii este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "traheea prezintă inele cartilaginoase deschise în porțiunea posterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiile principale (primare) rezultate din ramificarea traheei au structură diferită față de aceasta",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traheea se ramifică în două bronhii primare (principale), dreaptă și stângă, cu aceeași structură ca a traheei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traheea continuă faringele, asigurând o cale de intrare a aerului spre plămân",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona dintre cartilajele adiacente ale traheei și ale bronhiilor principale conține țesut conjunctiv și țesut muscular neted",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la bronhiile principale (primare):",
+        "answers":  [
+                        {
+                            "text":  "bronhia principală dreaptă este mai largă și are o poziție mai verticală comparativ cu cea stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intră în alcătuirea arborelui bronșic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt în număr de două (dreaptă și stângă) și rezultă din ramificarea traheei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt în număr de trei la plămânul drept și două la plămânul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhia principală stângă este mai largă și este situată mai orizontal comparativ cu bronhia dreaptă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre bronhii nu este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "cele principale (primare) rezultă din ramificarea porțiunii inferioare a laringelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele două bronhii principale nu au aceleași dimensiuni (bronhia principală dreaptă este mai largă decât cea stângă)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în final, din diviziunea bronhiilor rezultă bronhiolele, al căror diametru este de aproximativ 1 centimetru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ele devin din ce în ce mai mici, pe măsură ce se divid în plămâni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cea principală stângă are o poziție mai verticală comparativ cu cea dreaptă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre bronhii și ramificațiile acestora este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "bronhiolele sunt lipsite de cartilaj, având peretele alcătuit din mușchi netezi susținuți de țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiolele prezintă în peretele lor un cartilaj subțire, mușchi netezi și țesut conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhiolele continuă să se ramifice, formând în final bronhiolele terminale, care se continuă cu bronhiolele respiratorii, care se deschid în alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiolele continuă să se ramifice, formând în final bronhiile terminale (cele mai mici conducte aeriene)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diametrul bronhiilor scade pe măsură ce ele se divid în plămâni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri aparțin arborelui bronșic?",
+        "answers":  [
+                        {
+                            "text":  "nazofaringele și traheea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinusurile sfenoidale și laringele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhia dreaptă și bronhiolele respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiolele respiratorii și bronhiolele terminale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiile primare și bronhiolele terminale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate referitoare la porțiunea de conducere a sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "bronhiolele terminale se continuă cu bronhiolele respiratorii, care se deschid în alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiile principale – dreaptă și stângă – rezultă din ramificarea traheei și sunt inegale ca dimensiuni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele mai mici conducte aeriene sunt bronhiolele terminale, care se deschid în alveole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inflamația arborelui bronșic poartă denumirea de bronșită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arborele bronșic este un sistem de căi de transport ramificate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "fiecare cavitate pleurală conține o cantitate mică de lichid lubrifiant, numit lichid seros, care păstrează foița parietală și pe cea viscerală într-un contact strâns, permițând alunecarea uneia în raport cu cealaltă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare plămân este situat într-o cavitate pleurală (delimitată între foița parietală și cea viscerală a pleurei)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii sunt organe pereche, situate subdiafragmatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânul stâng are trei lobi: superior, median, inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânii sunt în număr de doi și împreună conțin cinci lobi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la plămâni:",
+        "answers":  [
+                        {
+                            "text":  "au formă conică și sunt înveliți de seroasa pleurală, cu două foițe (viscerală și parietală)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alcătuiți din milioane de săculeți numiți areole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt organe pereche care ocupă cea mai mare parte a cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați din lobi, doi pentru plămânul drept și trei pentru plămânul stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situați în mediastin, împreună cu inima, timusul și o parte a esofagului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la plămâni:",
+        "answers":  [
+                        {
+                            "text":  "sunt situați în cavitatea toracică, separați unul de celălalt printr-o zonă mediană care conține inima, vase mari de sânge (artera aortă, vena cavă superioară) și alte organe (esofagul - porțiunea toracică a sa)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt organe pereche, la nivelul cărora are loc schimbul de gaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii sunt împărțiți în lobi (doi lobi în dreapta și trei lobi în stânga)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la adult, plămânul are aproximativ 300 milioane de alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare plămân este înconjurat de o membrană seroasă, dublu stratificată, numită peritoneu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "fiecare plămân are suprafața acoperită de pleura viscerală, care pătrunde în fisurile dintre lobi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foițele pleurale se continuă una cu cealaltă într-o zonă în care bronhiile primare, arterele pulmonare și nervii pătrund în plămân",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mediastin se află țesut conjunctiv care fixează organele și vasele prezente în această subdiviziune a cavității toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii au o formă conică, datorită căreia prezintă o textură elastică și spongioasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mediastin se găsesc inima, timusul, esofagul în întregime, vena cavă inferioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile greșite referitoare la plămâni și la căile aeriene:",
+        "answers":  [
+                        {
+                            "text":  "traheea – continuă laringele – inele cartilaginoase în formă de „C” – ramificare în bronhiile principale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhia dreaptă – inele cartilaginoase în formă de litera „C” – poziție mai verticală decât bronhia stângă – diametru mai mic decât bronhia stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii – organe pereche – situați superior de diafragmă – ocupă cea mai mare parte a cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arbore bronșic – sistem de căi de transport liniare – bronhiole terminale, care se deschid în alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânul drept – formă conică – organ cu textură elastică, buretoasă – împărțit în trei lobi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți informațiile corecte despre caracteristicile anatomice ale plămânilor:",
+        "answers":  [
+                        {
+                            "text":  "cuprind porțiuni din căile aeriene (bronhiile primare), alveolele, vasele de sânge și alte țesuturi ale tractului respirator superior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă la adult aproximativ 300 x 10\u003csup\u003e6\u003c/sup\u003e săculeți, denumiți alveole pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organizați în lobi și aceștia în lobuli, fiecare lobul fiind deservit de o bronhiolă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobii sunt trei în plămânul stâng (superior, median și inferior) și doi în plămânul drept (superior și inferior)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alveolele care intră în alcătuirea plămânilor sunt grupate în unități funcționale de bază și sunt înconjurate de o rețea capilară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre alveolele pulmonare se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "aici, O₂ din aer este schimbat cu CO₂ din sânge printr-un proces pasiv de difuziune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membranele respiratorii ale alveolelor alcătuiesc o barieră extrem de subțire prin care trec gazele respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la alveolă sosește sânge bogat în O₂ printr-o ramură a arterei pulmonare cu originea în ventriculul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul lor, se produce schimbul de gaze (O₂ este eliminat și CO₂ este preluat)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt săculeți cu aer, de dimensiuni microscopice, în număr de aproximativ 300 de milioane per plămân",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la pleură sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "pleura viscerală, care reprezintă stratul intern al pleurei, pătrunde în fisurile dintre lobi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "între pleura viscerală și cea parietală se află cavitatea pleurală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pleura este o membrană dublu stratificată care înconjoară fiecare plămân",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pleura parietală acoperă suprafața exterioară a cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din două foițe, pleura viscerală și pleura parietală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la pleură:",
+        "answers":  [
+                        {
+                            "text":  "pleura parietală, stratul extern al membranei seroase pleurale, tapetează suprafața interioară a cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pleura viscerală acoperă suprafața fiecărui plămân, dar nu pătrunde în fisurile dintre lobi, care sunt separați prin prelungiri ale pleurei parietale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o membrană dublu stratificată cu două foițe, vasculară și parietală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele două foițe secretă un lichid seros datorită căruia alunecă ușor una peste cealaltă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între pleura parietală și cea viscerală se găsește cavitatea pleurală, care conține țesut conjunctiv lax cu vasele și nervii intercostali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "pleura viscerală – foița internă a pleurei care acoperă suprafața internă a cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trahee – tub cartilaginos semirigid care transportă aer de la nivelul laringelui către arborele bronșic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiglotă – cartilaj elastic care acoperă glota în timpul deglutiției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringe – organ cartilaginos situat între trahee și faringe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alveola pulmonară – sac aerian microscopic, la nivelul pleurei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre anatomia sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "ramificațiile traheei, ale bronhiilor și ale bronhiolelor formează în mediastin arborele bronșic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinusurile (cavități căptușite de mucoasă) sunt prezente în osul frontal, sfenoid, occipital și maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "laringele este situat în partea superioară a traheei, la nivel cervical",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cavitățile nazale, laringele și traheea aparțin căilor aeriene și sunt căptușite de mucoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringele prezintă corzi vocale adevărate și corzi vocale false (pliuri ventriculare)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile greșite dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "nazofaringele reprezintă porțiunea faringelui situată anterior de cavitățile nazale și inferior de vălul palatin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii ocupă, alături de timus și o parte din esofag, cea mai mare parte a mediastinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusurile sunt spații pline cu aer (situate la nivelul oaselor frontal, mandibular, etmoid și sfenoid) care se deschid la nivelul cavității orale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhia dreaptă este mai largă și are o poziție mai orizontală comparativ cu bronhia stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cartilajul cricoid are aspectul asemănător unui inel cu pecete și leagă laringele și traheea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la mecanismul ventilației pulmonare:",
+        "answers":  [
+                        {
+                            "text":  "scăderea volumului cavității toracice determină creșterea presiunii aerului din căile aeriene și din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "expirația permite ieșirea aerului din plămâni prin scăderea volumului cavității toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea presiunii aerului din căile aeriene și din alveole determină creșterea volumului cavității toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inspirația permite intrarea aerului în plămâni prin creșterea presiunii în cavitatea toracică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea volumului cavității toracice determină scăderea presiunii aerului din căile aeriene și din alveole",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ventilația pulmonară:",
+        "answers":  [
+                        {
+                            "text":  "se bazează pe principiul conform căruia aerul se deplasează dintr-o regiune cu presiune înaltă (densitate crescută) către o regiune cu presiune joasă (densitate scăzută)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă schimbul de gaze între alveole și sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din procesul respirației, alături de schimbul de gaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă procesul prin care aerul intră și iese din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se bazează pe principiul conform căruia aerul se deplasează dintr-o regiune cu presiune joasă către o regiune cu presiune înaltă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la mobilizarea aerului la nivelul plămânilor:",
+        "answers":  [
+                        {
+                            "text":  "aerul părăsește plămânii, dacă aerul din alveole are o presiune mai înaltă (mai mare) decât cea atmosferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aerul iese din plămâni, dacă aerul din alveole are o presiune mai joasă decât cea atmosferică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aerul pătrunde în plămâni, dacă aerul din alveole are o presiune mai joasă (mai mică) decât cea atmosferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acest proces se bazează pe diferența de presiune dintre aerul din alveole și cel atmosferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aerul intră în plămâni, dacă aerul din alveole are o presiune mai înaltă decât cea atmosferică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre modificările de presiune din plămâni este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "sunt generate de contracția simultană a mușchilor respiratori, reprezentați de diafragmă și de mușchii intercostali externi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depind de elasticitatea plămânilor, care în inspirație urmează expansiunea toracică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt generate de contracția mușchilor netezi din spațiile intercostale în timpul inspirului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu depind de inervația somatică a mușchilor respiratori (mușchi striați)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apar ca răspuns la stimulii transmiși prin nervii care deservesc mușchii respiratori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Modificările de presiune din plămâni depind de:",
+        "answers":  [
+                        {
+                            "text":  "prezența unui spațiu toracic deschis în care se află plămânii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relația anatomică a foițelor pleurale cu plămânii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alinierea pleurei viscerale, care acoperă plămânii, imediat lângă pleura parietală, care căptușește cavitatea toracică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elasticitatea plămânilor, care în expirație urmează revenirea toracelui la forma sa inițială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activitatea cardiacă (ciclul sistolă-sistolă) controlată de nervul vag",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul inspirației se produc:",
+        "answers":  [
+                        {
+                            "text":  "creșterea volumului de sânge din plămâni (adus de venele pulmonare)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea volumului de sânge din plămâni (preluat de arterele pulmonare)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracții ale mușchilor intercostali externi, care deplasează coastele în direcție superioară și laterală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracții ale diafragmei, mușchi boltit care prin coborâre contribuie la creșterea volumului cavității toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea semnificativă a volumului toracelui și scăderea presiunii aerului din căile aeriene și din alveole",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul inspirației se contractă:",
+        "answers":  [
+                        {
+                            "text":  "diafragma, care execută o mișcare de coborâre prin contracția ei, fiind inervată de nervul frenic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchii intercostali externi, care ridică coastele și le orientează înspre exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchii intercostali externi, care coboară coastele și le rotesc spre interior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma, care execută o mișcare de ridicare prin contracția ei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai multe grupe de mușchi respiratori, situați în spațiile dintre coaste (spațiile intercostale)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre expirație se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este procesul care are loc după realizarea schimbului de gaze între alveole și sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparține ventilației pulmonare și urmează inspirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce prin relaxarea mușchilor respiratori și creșterea volumului toracelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă în ieșirea aerului din alveolele pulmonare în atmosferă, prin căile aeriene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce prin relaxarea mușchilor respiratori și scăderea volumului toracelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul inspirației:",
+        "answers":  [
+                        {
+                            "text":  "se produce creșterea presiunii aerului din alveole și a volumului toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aerul atmosferic va pătrunde liber în alveolele pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "expansiunea plămânilor crește volumul de aer din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coastele se deplasează spre superior și înspre exterior, mărind volumul toracelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coastele se deplasează spre inferior și înspre interior, micșorând volumul toracelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul inspirației, modificările de presiune din plămâni nu depind de:",
+        "answers":  [
+                        {
+                            "text":  "elasticitatea țesutului pulmonar, care urmează modificările de volum ale cutiei toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relația anatomică a pleurei cu plămânii (înveliți de pleura parietală) și alinierea pleurei viscerale la distanță considerabilă de pleura parietală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezența unui spațiu toracic închis în care sunt situați plămânii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența unui spațiu toracic deschis, în care sunt situați plămânii și inima",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "relaxarea diafragmei și coborârea acesteia, cu micșorarea cutiei toracice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchii respiratori se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "atât diafragma, cât și mușchii intercostali externi intervin prin contracția lor în expirație, reducând dimensiunile cutiei toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma intervine în inspirația normală, dar nu și în cea forțată, în care intervin doar mușchii netezi din peretele bronhiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma se contractă în inspirație, aplatizându-și bolta și contribuind la creșterea volumului toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragma intervine atât în inspirația normală, cât și în cea forțată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchii intercostali externi sunt reprezentați de mai multe grupe de mușchi striați scheletici, cu inervație voluntară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ca urmare a contracției mușchilor respiratori în timpul inspirației:",
+        "answers":  [
+                        {
+                            "text":  "volumul toracelui scade, iar presiunea din căile aeriene și din alveole crește",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea volumului toracelui determină scăderea presiunii aerului din căile aeriene și din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii, fiind elastici, urmează expansiunea toracică (se destind pentru a umple cavitatea toracică)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește foarte mult volumul toracelui prin creșterea diametrelor toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii, fiind elastici, se comprimă pentru a umple cavitatea toracică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În urma relaxării mușchilor respiratori în timpul expirației:",
+        "answers":  [
+                        {
+                            "text":  "scăderea volumului plămânilor determină creșterea presiunii aerului din alveole și ieșirea lui în atmosferă prin căile aeriene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul toracelui crește, ceea ce duce la expansiunea plămânilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea volumului toracelui determină scăderea presiunii aerului din căile aeriene și din alveole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea volumului toracelui comprimă plămânii, scăzând și volumul acestora",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul toracelui scade, acesta revenind la forma sa inițială",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate referitoare la expirație:",
+        "answers":  [
+                        {
+                            "text":  "este un proces pasiv care poate fi controlat de organism în aceeași măsură ca și inspirația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ieșirea aerului din alveolele pulmonare determină golirea parțială a plămânilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urmează inspirației și este determinată de scăderea presiunii intrapulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un proces pasiv, care constă în scăderea volumului cutiei toracice (prin relaxarea mușchilor respiratori), urmată de scăderea volumului plămânilor și creșterea presiunii aerului din interiorul acestora",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un proces activ, care nu poate fi controlat de organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "mușchi respiratori – diafragma, mușchi intercostali externi – mușchi scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inspirație – ridicarea coastelor – coborârea diafragmei – creștere în volum a toracelui – expansiune toracică și pulmonară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "expirație – ieșirea aerului din alveole în atmosferă – proces pasiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inspirație – ridicarea coastelor și a diafragmei, reducerea volumului toracic – comprimarea plămânilor – intrarea aerului în căile aeriene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "expirație – ieșirea aerului din căile aeriene în atmosferă – proces activ",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile greșite dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "pleura viscerală – strat intern al pleurei – acoperă suprafața interioară a cavității toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mediastin – zonă mediană a toracelui – conține esofagul în întregime – nu conține inima",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foițele pleurale – în număr de două (viscerală și parietală) – delimitează cavitatea pleurală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămân – textură elastică – împărțire în lobi – separarea lobilor prin fisuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pleură – membrană seroasă – dublu stratificată – cavitate pleurală în exteriorul foiței viscerale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți dintre enunțurile de mai jos pe cele care conțin prima afirmație adevărată și a doua falsă:",
+        "answers":  [
+                        {
+                            "text":  "expansiunea plămânilor (care urmează expansiunii toracice) crește volumul din căile aeriene și alveole. Creșterea volumului toracic și pulmonar determină și creșterea presiunii aerului din alveole și căile aeriene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după ce plămânii s-au umplut cu aer, are loc schimbul de gaze între alveole și sânge. Odată cu relaxarea mușchilor respiratori (diafragmă și mușchii intercostali externi), crește volumul toracelui, care revine la forma sa inițială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timpul inspirației forțate se relaxează mușchiul diafragmă. În inspirație, expansiunea toracică urmează distensia plămânilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma intervine atât în respirația forțată, cât și în cea normală. Expansiunea plămânilor scade volumul din căile aeriene și alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "expirația golește total plămânii de aer. Expirația este un proces activ, controlat de către organism la fel de mult ca și inspirația",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "volum de aer de aproximativ 500 ml care intră și iese din plămâni în repaus este volumul curent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală pulmonară reprezintă volumul maxim de aer care poate fi schimbat la nivel pulmonar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după o expirație forțată, este eliminat din plămân volumul rezidual de aproximativ 1000 ml de aer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul expirației, diafragma se relaxează și se ridică, micșorând volumul cutiei toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală pulmonară reprezintă volumul minim de aer care poate fi schimbat la nivel pulmonar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "inspirația forțată și expirația forțată se realizează pasiv, fără efort muscular suplimentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umplerea repetată a plămânilor la capacitatea maximă poate fi menținută o perioadă îndelungată, fără efort muscular suplimentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectuarea unei inspirații și a unei expirații forțate necesită un efort muscular intens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul rezidual rămâne în plămân chiar și după o expirație forțată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală presupune efectuarea unei inspirații și a unei expirații forțate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre volumele pulmonare este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "volumul curent are o valoare aproximativă de 5000 ml de aer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "volumul rezidual reprezintă volumul de aproximativ 500 ml de aer care intră și iese din plămâni în repaus și în timpul respirației normale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "volumul rezidual reprezintă volumul de aproximativ 1000 ml de aer, care rămâne în plămâni după o expirație forțată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală pulmonară reprezintă volumul maxim de aer care poate fi schimbat la nivel pulmonar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală pulmonară presupune efectuarea unei inspirații și a unei expirații forțate, care determină un efort muscular intens",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la mecanismul ventilației pulmonare sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ventilația se bazează pe principiul conform căruia aerul se deplasează dintr-o regiune cu presiune înaltă (densitate crescută) către o regiune cu presiune joasă (densitate scăzută)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe măsură ce se contractă și se relaxează mușchii respiratori, se produc schimbări de volum ale cavității toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "când mușchii respiratori se relaxează, cavitatea toracică revine la dimensiunea din repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea vitală pulmonară nu necesită un efort muscular mai intens decât o respirație normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când plămânii se expansionează, volumul lor scade, permițând inhalarea aerului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre volumele pulmonare este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "cantitatea de aer ce rămâne în plămâni după expirație normală este de aproximativ 1000 ml de aer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cantitatea de aer ce intră și iese din plămâni în repaus și în timpul unei respirații normale se numește volum curent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul de aer rămas în plămâni după o expirație forțată se numește capacitate totală pulmonară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel mai mare volum de aer care poate fi schimbat la nivel pulmonar reprezintă capacitatea vitală pulmonară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul curent are o valoare de aproximativ 500 ml de aer",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre controlul respirației se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "zona pneumotaxică este situată în punte, mezencefal și diencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat centrul de control respirator din trunchiul cerebral, ca zonă principală de control",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "respirația este controlată prin contracții ale mușchilor respiratori, aceștia fiind controlați la rândul lor de către impulsurile primite de la centrii nervoși din trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "respirația este controlată prin contracții ale mușchilor respiratori, mușchi netezi deserviți de componenta autonomă a sistemului nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrii respiratori din trunchiul cerebral monitorizează indirect nivelul de CO₂ din fluxul sanguin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre centrul de control respirator se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "o zonă din centrul de control, denumită zona pneumotaxică, participă la reglarea frecvenței și amplitudinii respirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat în trunchiul cerebral, la nivelul bulbului rahidian și al punții, și cuprinde două grupuri neuronale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este parte componentă a encefalului și reprezintă zona principală de control al mușchilor respiratori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține două grupuri neuronale care controlează ritmul respirației, dar nu și amplitudinea mișcărilor din timpul respirației forțate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat în măduva spinării cervicală și cuprinde două grupuri neuronale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Monitorizarea concentrației dioxidului de carbon (CO₂) și a ionilor de hidrogen (H⁺) din sânge și lichidul cefalorahidian se realizează astfel:",
+        "answers":  [
+                        {
+                            "text":  "creșterea concentrației ionilor de hidrogen în lichidul cefalorahidian, consecutivă creșterii concentrației CO₂ în același lichid, activează centrul de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea concentrației ionilor de hidrogen în sânge și, consecutiv, în lichidul cefalorahidian, inhibă activitatea centrului de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrii respiratori din trunchiul cerebral monitorizează direct nivelul de dioxid de carbon din fluxul sanguin și din aerul alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrii respiratori din trunchiul cerebral monitorizează indirect nivelul de dioxid de carbon din fluxul sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul ridicat de ioni de hidrogen din sânge inhibă centrul de control respirator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nivelul ridicat al ionilor de hidrogen din lichidul cefalorahidian:",
+        "answers":  [
+                        {
+                            "text":  "duce la creșterea frecvenței și amplitudinii respirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă centrul de control respirator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se datorează creșterii concentrației de dioxid de carbon în sângele arterial, respectiv în lichidul cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duce la scăderea frecvenței și amplitudinii respirației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează centrul de control respirator",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scăderea concentrației ionilor de hidrogen în lichidul cefalorahidian:",
+        "answers":  [
+                        {
+                            "text":  "inhibă funcționarea centrului de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duce la creșterea frecvenței și amplitudinii respirației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează centrul de control respirator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se datorează creșterii concentrației de dioxid de carbon în lichidul cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duce la scăderea frecvenței și amplitudinii respirației",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre chemoreceptorii de la nivelul arterelor carotide și cei ai arcului aortic, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "sunt stimulați atunci când nivelul de oxigen sanguin este scăzut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monitorizează conținutul de oxigen dizolvat în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt stimulați atunci când nivelul de CO₂ este scăzut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monitorizează concentrația de peroxid de hidrogen dizolvat în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "odată stimulați, ei trimit impulsuri la centrul de control respirator pentru a crește frecvența și amplitudinea respirației",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Respirația este controlată prin intermediul:",
+        "answers":  [
+                        {
+                            "text":  "unor reflexe cu punct de plecare în chemoreceptorii de la nivelul sinusului carotidian și cei ai arcului aortic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrului de control respirator din măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cantității de sânge ce intră în plămâni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrației ionilor de hidrogen (acidității) din lichidul cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zonei pneumotaxice a centrului de control respirator din trunchiul cerebral, care reglează frecvența și amplitudinea respirației",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În cadrul controlului respirației este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "în ventriculii cerebrali se află senzori pentru dioxidul de carbon din lichidul cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în corpusculul carotidian se află mecanoreceptori pentru monitorizarea conținutului de CO₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona pneumotaxică, responsabilă de reglarea frecvenței și amplitudinii respirației, se află la nivelul centrului de control respirator din trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în corpusculii aortici se află senzori care monitorizează conținutul de oxigen dizolvat în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul corpusculului carotidian se află senzori pentru oxigenul dizolvat în sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Variațiile sanguine ale concentrației gazelor respiratorii sunt percepute astfel:",
+        "answers":  [
+                        {
+                            "text":  "creșterea acidității lichidului cefalorahidian – de către centrul de control din bulbul rahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea oxigenului dizolvat în sânge – de către baroreceptorii corpusculului carotidian și ai arcului aortic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea oxigenului dizolvat în sânge – de către chemoreceptorii din corpusculul carotidian și ai arcului aortic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea oxigenului dizolvat în sânge – de către chemoreceptorii din bulbul rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea pH-ului (ca expresie a creșterii concentrației H⁺) din lichidul cefalorahidian – de către centrul de control respirator din trunchiul cerebral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Activitatea centrului respirator și cea a chemoreceptorilor:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă mecanisme involuntare de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi anulată parțial cu ajutorul impulsurilor nervoase din cortexul cerebelar (cerebelos)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi anulată parțial cu ajutorul impulsurilor nervoase din cortexul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi anulată parțial cu ajutorul unor impulsuri care sunt transmise din cortexul cerebral centrului de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă mecanisme voluntare de control respirator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre controlul voluntar al respirației este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "este coordonat de către cortexul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu mai poate fi menținut atunci când nivelurile de CO₂ și de H⁺ cresc în lichidele corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite oprirea respirației în timpul înotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe măsură ce nivelul CO₂ din lichidele corpului crește, centrul respirator menține oprirea voluntară a respirației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este coordonat de sistemul nervos autonom vegetativ",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hiperventilația:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă respirația profundă și rapidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă respirația superficială și lentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este caracterizată prin frecvență redusă și amplitudinea scăzută a mișcărilor respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este caracterizată prin frecvența crescută și amplitudinea mărită a mișcărilor respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă respirația normală de repaus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre controlul respirației se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "mecanismele involuntare pot fi anulate parțial cu ajutorul unor impulsuri nervoase din cortexul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlul voluntar permite oprirea respirației în timpul înotului sau în alte situații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mecanismele involuntare de control respirator sunt reprezentate de activitatea centrului de control și cea a chemoreceptorilor (de la nivelul arcului aortic)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mecanismele involuntare de control respirator sunt reprezentate de activitatea centrului de control și cea a baroreceptorilor (situați în arterele carotide)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organismul poate anula total aceste mecanisme involuntare cu ajutorul unor impulsuri din encefal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre controlul voluntar al respirației sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "se realizează prin impulsuri nervoase din cortexul cerebral, care sunt transmise centrului de control respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin acest tip de control, organismul poate anula parțial mecanismele involuntare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oprirea voluntară a respirației în anumite situații este învinsă de impulsuri sosite din centrul respirator de control din trunchiul cerebral, pe măsură ce nivelul ionilor de hidrogen crește în lichidele corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oprirea voluntară a respirației în anumite situații este menținută de impulsuri sosite din centrul respirator de control din trunchiul cerebral, pe măsură ce nivelul dioxidului de carbon crește în lichidele corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează prin impulsuri nervoase din cortexul cerebelos (cerebelar), care sunt transmise centrului de control respirator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre transportul și schimbul de gaze respiratorii este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "transportul gazelor respiratorii la și de la plămâni se realizează prin mecanisme identice pentru O₂ față de CO₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alveole, oxigenul din aer este schimbat cu dioxidul de carbon din sânge (forța motrice a acestui schimb fiind difuziunea gazelor)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul gazelor respiratorii la și de la plămâni se realizează prin circulația sistemică și portală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesul pasiv reprezentat de difuziune este responsabil de mișcarea moleculelor de oxigen și a celor de dioxid de carbon prin membranele alveolare și capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în alveole, dioxidul de carbon din aer este schimbat cu oxigenul din sânge (forța motrice a acestui schimb fiind difuziunea)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În vederea realizării schimbului de gaze respiratorii, acestea se transportă astfel:",
+        "answers":  [
+                        {
+                            "text":  "cea mai mare parte a oxigenului se transportă dizolvat în plasmă sau în citoplasma hematiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon este transportat în totalitate sub formă de carbaminohemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxigenul este transportat într-o proporție de aproximativ 2% dizolvat în plasmă sau în citoplasma hematiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul și dioxidul de carbon se leagă în locuri diferite de molecula de hemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o proporție redusă a CO₂ (aproximativ 7% din total) este transportată dizolvat în plasmă și în citoplasma hematiilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false despre transportul sanguin al gazelor respiratorii:",
+        "answers":  [
+                        {
+                            "text":  "prin legarea CO₂ de moleculele de hemoglobină se formează bicarbonatul de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "O₂ este transportat sub formă de oxihemoglobină (aproximativ 98%) și sub formă dizolvată în plasmă sau în citoplasma globulelor roșii (aproximativ 2%)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "complexul format din oxigen și hemoglobină poartă denumirea de oxihemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "complexul format din oxigen și hemoglobină poartă denumirea de hemoglobină redusă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din CO₂ care pătrunde în sânge, aproximativ 93% ajunge în interiorul globulelor roșii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre transportul sanguin și schimbul de gaze (O₂ și CO₂) la nivel alveolar este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "oxigenul din sacul alveolar difuzează prin membrana respiratorie în plasmă și apoi pătrunde în interiorul eritrocitului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul sanguin al dioxidului de carbon constă în trei mecanisme: sub formă de CO₂ dizolvat, sub formă de bicarbonat de sodiu și sub formă de carbaminohemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare moleculă de hemoglobină este capabilă să lege cu ușurință o singură moleculă de oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forța motrice a schimbului de gaze la nivelul alveolelor este reprezentată de un proces pasiv denumit osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxigenul din aer este schimbat cu dioxidul de carbon din sânge, sub acțiunea forței motrice reprezentată de procesul de difuziune",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre transportul dioxidului de carbon în sânge este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "din CO₂ pătruns intraeritrocitar, un procent de 70–75% se transformă sub acțiunea anhidrazei carbonice în H₂CO₃, care se descompune, generând ioni bicarbonat (HCO₃⁻) și protoni (H⁺)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din CO₂ pătruns intraeritrocitar, un procent de 25–30% se leagă de Hb, formând carbaminohemoglobina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un procent de aproximativ 7% din acest gaz se transportă dizolvat în plasmă și în citoplasma globulelor roșii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un procent de aproximativ 2% din acest gaz este dizolvat în plasmă sau în citoplasma globulelor roșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din procentul de aproximativ 7% din CO₂ pătruns în globulele roșii, 25–30% se leagă de hemoglobină, formând carbaminohemoglobină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dioxidul de carbon:",
+        "answers":  [
+                        {
+                            "text":  "este transportat în sânge atât în plasmă, cât și în eritrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu se dizolvă în plasmă, nefiind solubil în aceasta",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se leagă de hemoglobină, ci doar se dizolvă în citoplasma hematiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se leagă de hemoglobină într-un loc diferit de cel în care se leagă oxigenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se leagă de hemoglobină la nivelul lanțurilor globinice, formând carbaminohemoglobina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre difuziunea gazelor respiratorii este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "pentru oxigen, difuziunea se realizează în direcția sac alveolar – membrană respiratorie – plasmă – interiorul hematiei, deoarece aerul din alveole este sărac în oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă mișcarea moleculelor de gaz dintr-o zonă cu concentrație mare spre o zonă cu concentrație scăzută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trecerea moleculelor de dioxid de carbon se face dinspre hematii (sărace în CO₂) spre aerul din alveole (bogat în CO₂)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru oxigen, difuziunea se realizează în direcția sac alveolar – membrană respiratorie – plasmă – interiorul hematiei, deoarece hematiile prezintă deficit de oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele de dioxid de carbon rezultate din reconvertirea ionilor de bicarbonat trec prin difuziune din hematii în sacul alveolar, pentru că aerul din alveole este sărac în dioxid de carbon",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul plămânilor:",
+        "answers":  [
+                        {
+                            "text":  "oxigenul trece din sânge în alveole, pentru a fi eliminat în expirație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon trece din sânge în alveole, pentru a fi eliminat prin expirație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul trece din alveole în sânge, pentru a fi transportat la celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atât oxigenul, cât și dioxidul de carbon se pot deplasa bilateral între sânge și alveole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon trece din alveole în sânge, pentru a fi transportat spre țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul țesuturilor organismului:",
+        "answers":  [
+                        {
+                            "text":  "dioxidul de carbon este utilizat în metabolismul celular în procesul de formare a ATP-ului (adenozin-trifosfatului)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajunge sânge bogat în oxigen, pompat de ventriculul stâng în artera aortă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul este eliberat din globulele roșii prin mecanisme opuse celor din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dioxidul de carbon este preluat de globulele roșii după eliberarea oxigenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul este utilizat în metabolismul celular în timpul procesului de eliberare de energie și formare a ATP-ului (adenozin-trifosfatului)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mecanismele care asigură transportul sanguin al CO₂ este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "reacția de formare a acidului carbonic în eritrocit este catalizată de enzima numită anhidraza carbonică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o cantitate importantă de CO₂ pătruns intraeritrocitar este transportată sub formă de ioni bicarbonat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "odată format, H₂CO₃ disociază în ioni: H⁺ și HCO₃⁻",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacția de formare a acidului carbonic în eritrocit este catalizată de enzima numită adenilatciclază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionul de H⁺ este înlăturat prin fenomenul transferului de clor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mecanismele care asigură transportul sanguin al CO₂ este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "când un număr mare de molecule de CO₂ intră în sânge, datorită mecanismului de schimb dintre HCO₃⁻ și Cl⁻, apare fenomenul denumit „transfer de clor”",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "HCO₃⁻ se deplasează din hematii la schimb cu clorul, iar în plasmă se va combina cu Na⁺ și va forma NaHCO₃",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o parte din ionii bicarbonat difuzează în plasmă și se combină cu ionii de sodiu pentru a forma NaHCO₃ intraeritrocitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de fiecare dată când un ion bicarbonat (HCO₃⁻) difuzează în plasmă, un ion de clor (Cl⁻) pătrunde în eritrocit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ionii bicarbonat (HCO₃⁻) se formează prin disocierea H₂CO₃ în eritrocit",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dioxidul de carbon este transportat în sânge sub formă de:",
+        "answers":  [
+                        {
+                            "text":  "gaz dizolvat atât în plasmă, cât și în citoplasma hematiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bicarbonat de sodiu în plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carbaminohemoglobină în hematie, în care dioxidul de carbon este legat de hem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carbaminohemoglobină în eritrocit, în care CO₂ se leagă de moleculele de hemoglobină care au eliberat în prealabil oxigenul, care va difuza spre țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carbaminohemoglobină în plasmă, în care CO₂ se leagă de moleculele de hemoglobină anterior eliberării oxigenului în țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fenomenul denumit „transfer de clor”:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă un influx crescut de ioni de clor în eritrocite, la schimb cu ionii bicarbonat care difuzează în plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apare atunci când un număr mare de molecule de oxigen intră în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un eflux crescut de ioni de clor din eritrocite și un influx de ioni bicarbonat în eritrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un influx crescut de ioni de clor în țesuturi, la schimb cu ionii de Na⁺",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare atunci când un număr mare de molecule de dioxid de carbon intră în sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "De fiecare dată când un ion bicarbonat difuzează prin membrana eritrocitelor în plasmă:",
+        "answers":  [
+                        {
+                            "text":  "din eritrocite iese un ion de sodiu (Na⁺) și intră un ion de potasiu (K⁺)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în eritrocite pătrunde o moleculă de oxigen, O₂ (prin difuziune)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din hematii iese un ion de clor (Cl\u003csup\u003e2-\u003c/sup\u003e) prin mecanism de schimb",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează o moleculă de bicarbonat de sodiu în plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în eritrocite pătrunde un ion de clor (Cl⁻) prin mecanism de schimb",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Difuziunea gazelor la nivelul alveolelor are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "nu necesită consum de energie rezultată prin descompunerea ATP-ului (adenozin-trifosfatului)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un proces pasiv, care constituie forța motrice a schimbului de gaze respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupune schimbul dintre oxigenul din alveole și dioxidul de carbon din sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă mișcarea moleculelor de gaz dintr-o zonă cu concentrație scăzută spre o zonă cu concentrație mare, adică împotriva gradientului de concentrație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă mișcarea moleculelor de gaz dintr-o zonă cu concentrație mare spre o zonă cu concentrație scăzută, diferență numită gradient de concentrație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre difuziunea O₂ din aerul alveolar în sânge este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "moleculele de oxigen se leagă ușor de grupările hem ale hemoglobinei înainte de pătrunderea lor în eritrocit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "globulele roșii se deplasează prin capilarele microscopice de pe suprafața sacului alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul difuzează dinspre hematii spre aerul alveolar, deoarece în hematii există o cantitate mai mare de O₂ decât în aerul alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "moleculele de oxigen se leagă ușor de hemul din hemoglobină după pătrunderea lor în hematie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul din sacul alveolar difuzează prin membrana respiratorie în plasmă și apoi în hematie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre eliberarea CO₂ din sânge în aerul alveolar pentru a fi expirat este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "ionii bicarbonat trec prin difuziune din hematii în sacul alveolar, unde vor fi reconvertiți în carbaminohemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon difuzează din sânge înspre alveole, deoarece aerul alveolar este mai sărac în CO₂ decât hematiile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "necesită convertirea ionilor bicarbonat din eritrocite în molecule de dioxid de carbon, care vor difuza în spațiul aerian alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuziunea CO₂ este un proces pasiv, în care moleculele gazului se deplasează dintr-o zonă cu concentrație mare (hematiile) într-una cu concentrație mică (aerul alveolar)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele de CO₂ trec din plasmă, prin transport activ, în sacul alveolar, deoarece aerul alveolar este mai sărac în CO₂ decât sângele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul țesuturilor periferice ale organismului:",
+        "answers":  [
+                        {
+                            "text":  "ajunge sânge bogat în oxigen, pompat de ventriculul stâng în artera aortă, ale cărei ramificații îl vor conduce către celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul este eliberat din hematii prin mecanisme opuse celor de la nivel alveolar și difuzează spre celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dioxidul de carbon este eliberat din hematii prin mecanisme identice celor de la nivel alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după eliberarea oxigenului din eritrocite, sângele preia o nouă încărcătură de dioxid de carbon rezultat din catabolismul celulelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după eliberarea CO₂ din sânge și difuziunea lui la celule, sângele din capilarele periferice preia o nouă încărcătură de oxigen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul alveolelor pulmonare se desfășoară următoarele procese:",
+        "answers":  [
+                        {
+                            "text":  "eliberarea CO₂ rezultat din desfacerea (disocierea) carbaminohemoglobinei din hematii și difuziunea CO₂ în spațiul aerian alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "preluarea oxigenului de către hematii, care sunt slab oxigenate în raport cu aerul din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "preluarea dioxidului de carbon din aerul alveolar, bogat în CO₂, de către hematii, sărace în CO₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziunea dioxidului de carbon (rezultat din convertirea ionilor bicarbonat din globulele roșii) în aerul sărac în CO₂ din alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea oxigenului de către hematii, care sunt bogat oxigenate în raport cu aerul din alveole",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul țesuturilor/celulelor organismului schimbul de gaze respiratorii implică:",
+        "answers":  [
+                        {
+                            "text":  "utilizarea oxigenului în metabolismul celular pentru eliberare de energie și formare de ATP (adenozin-trifosfat)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea oxigenului de către hematii, prin desfacerea (disocierea) oxihemoglobinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "preluarea oxigenului de către hematii, în vederea respirației celulare care are loc în mitocondriile acestora",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "preluarea dioxidului de carbon de către sânge, în care va fi transportat sub formă dizolvată, sub formă de bicarbonat de sodiu și sub formă de carbaminohemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea dioxidului de carbon de către hematii, pentru a fi utilizat în respirația celulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre unitatea funcțională de bază a plămânului se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "în jurul alveolelor unității funcționale există o rețea capilară, la nivelul căreia are loc schimbul de gaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată dintr-un grup de alveole la care sosește o ramură a arterei pulmonare și de la care pleacă o ramură afluentă a venei pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele din jurul alveolelor se unesc pentru a forma venulele pulmonare și acestea, venele pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venele pulmonare vor transporta sângele înapoi la inimă, în partea dreaptă a acesteia (atriul drept)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată dintr-un grup de lobuli la care sosește o ramură a arterei pulmonare și de la care pleacă o ramură afluentă a venei pulmonare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vasele de sânge de la nivelul plămânilor sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "din capilarele provenite din artera pulmonară dreaptă (pentru plămânul drept) și stângă (pentru plămânul stâng) ia naștere rețeaua capilară care înconjoară alveolele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după ce are loc schimbul de gaze între sânge și aerul alveolar, capilarele se unesc pentru a forma venele pulmonare, care părăsesc plămânii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele pulmonare sunt singurele artere care transportă sânge sărac în oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele pulmonare care pătrund în cei doi plămâni provin din trunchiul pulmonar, cu originea în ventriculul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânii primesc prin arterele pulmonare sânge bogat în oxigen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vasele de tip venos de la nivelul plămânilor se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "venele pulmonare sunt singurele vene care transportă sânge bogat în oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venele pulmonare pornesc din atriul stâng și transportă sângele la plămâni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venele pulmonare părăsesc plămânii și duc sângele bogat în oxigen în atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele din jurul alveolelor se reunesc pentru a forma venulele pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venele pulmonare transportă sânge bogat în oxigen și sărac în dioxid de carbon spre atriul stâng",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre transportul gazelor și mecanismele de schimb gazos în corpul uman este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul celulelor, sângele cedează oxigenul provenit din aerul inspirat și preia dioxidul de carbon rezultat din metabolismul celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "CO₂ este transportat sub formă de ioni bicarbonat, sub formă de carbaminohemoglobină și sub formă dizolvată în plasmă și în citoplasma eritrocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul celulelor, gazele difuzează prin membranele alveolară (respiratorie) și capilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel alveolar, sângele eliberează CO₂ și preia O₂",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul este transportat sub formă de oxihemoglobină sau dizolvat (în citoplasmă eritrocitelor și în plasmă)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile false referitoare la schimburile de gaze respiratorii de la nivelul plămânilor:",
+        "answers":  [
+                        {
+                            "text":  "oxigenul trece prin difuziune din sângele capilar în alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dioxidul de carbon trece prin transport activ din sângele capilar în alveole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dioxidul de carbon trece prin difuziune din alveole în sângele capilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dioxidul de carbon trece prin difuziune din sângele capilar în alveole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxigenul trece prin difuziune din alveole în sângele capilar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile în care cel puțin două afirmații din trei descriu corect aspecte anatomice și/sau histologice ale unor organe ale sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "din pereții laterali ai laringelui se formează două seturi de cute membranoase groase, denumite corzi vocale. Pe peretele posterior al nazofaringelui se află amigdala faringiană (o masă de țesut limfoid). Sinusul frontal este o cavitate pneumatică aflată în structura osului frontal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cel mai mare cartilaj al laringelui, denumit și „mărul lui Adam”, este cartilajul tiroid. Mai multe oase ale craniului conțin cavități numite sinusuri, care comunică cu cavitățile nazale. Epiglota este unul dintre cartilajele laringelui (cartilajul epiglotic) și are formă de frunză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele pulmonare aduc la plămâni sânge bogat în oxigen. Bronhiile se ramifică în cele aproximativ 300 de milioane de alveole pulmonare. Fiecare lob pulmonar este împărțit în lobuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana dublu stratificată care înconjoară fiecare plămân se numește pleură. Traheea este susținută de o serie de structuri cartilaginoase în forma literei „O”. Cartilajul tiroid al laringelui are formă de inel cu pecete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul cavității nazale există trei extensii osoase denumite cornete nazale (superior, mijlociu și inferior). Spațiile (denumite sinusuri) care se deschid în cavitățile nazale se extind spre oasele frontal, sfenoid, etmoid și maxilar. Plămânii sunt alcătuiți din milioane de alveole (săculeți microscopici cu aer)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "După îndepărtarea septului nazal (care împarte median cavitatea nazală), pe peretele lateral al cavităților nazale se pot observa următoarele structuri:",
+        "answers":  [
+                        {
+                            "text":  "atlasul și axisul, care delimitează posterior cavitățile nazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trei cornete (superior, mijlociu, inferior) și meaturile delimitate de acestea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "șaua turcească a sfenoidului (osul sfenoidal) și palatul moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornetul superior, sub care se află meatul mijlociu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornetul inferior, care delimitează superior meatul inferior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false despre diferite cartilaje care intră în structura organelor sistemului respirator:",
+        "answers":  [
+                        {
+                            "text":  "epiglota sau cartilajul glotic are formă de inel cu pecete și aparține laringelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cel mai mare cartilaj al laringelui se numește hioid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în structura traheei se află inele cartilaginoase de susținere, de forma literei „C”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajele traheale și bronșice sunt de tip hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul tiroid se evidențiază în partea dorsală a gâtului și este mai pronunțat la femei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate referitoare la detalii structurale ale plămânilor și ale alveolelor:",
+        "answers":  [
+                        {
+                            "text":  "peretele bronhiolelor este alcătuit din mușchi netezi, dispuși sub formă de benzi și susținuți de țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhiile devin din ce în ce mai mici pe măsură ce se divid în plămâni, până la atingerea unui diametru de aproximativ 1 milimetru, nivel de la care vor fi denumite bronhiole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânul stâng primește aerul prin bronhia stângă, ale cărei ramificații se vor distribui celor trei lobi (superior, median și inferior)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhiile devin din ce în ce mai mici pe măsură ce se divid în mediastin, atingând în final un diametru de aproximativ 1x10\u003csup\u003e-3\u003c/sup\u003e metri, nivel de la care vor fi denumite bronhiole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plămânul drept este divizat în trei lobi (superior, median și inferior) și primește aerul prin bronhia dreaptă, care are o poziție mai verticală decât omoloaga ei pentru plămânul stâng",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru cele 5 enunțuri de mai jos, notate cu cifre de la 1 la 5, alegeți răspunsul A – dacă asocierile de la 1 și 4 sunt corecte, răspunsul B – dacă asocierea de la 2 este greșită, răspunsul C – dacă afirmațiile de la 3 sunt ambele adevărate, răspunsul D – dacă asocierile de la 1 și 2 sunt corecte și răspunsul E – dacă afirmația de la 5 este adevărată:\u003cbr\u003e\n1. Pleură – membrană dublu stratificată – cavitate pleurală – lichid care permite alunecarea foițelor pleurale\u003cbr\u003e\n2. Inspirație – mușchi intercostali externi – ridicarea coastelor spre superior și exterior\u003cbr\u003e\n3. Laringele se continuă cu un tub semirigid, denumit trahee, cu lungimea de aproximativ 10–12 cm. Traheea asigură o cale de intrare și ieșire a aerului și este tapetată cu o mucoasă ale cărei celule sunt ciliate\u003cbr\u003e\n4. Expirație – relaxarea mușchilor intercostali externi și a diafragmei – scăderea volumului toracic – revenirea toracelui la forma inițială\u003cbr\u003e\n5. Activitatea centrului respirator și cea a chemoreceptorilor sunt mecanisme voluntare de control respirator",
+        "answers":  [
+                        {
+                            "text":  "D",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "E",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "A",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "C",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dacă în urma unui accident este afectată inervația jumătății stângi a diafragmei (mușchi respirator), este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "jumătatea dreaptă a diafragmei va fi paralizată, cu consecințe asupra inspirului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "jumătatea stângă a diafragmei va fi paralizată, neputând participa la procesul inspirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inspirația este realizată cu participarea jumătății drepte a diafragmei, care se contractă și coboară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volumul toracic crește în inspirație pe seama contracției mușchilor intercostali externi și a jumătății drepte a diafragmei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "întreaga diafragmă va fi paralizată, inspirul nemaiputându-se produce",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ionul bicarbonat (HCO₃⁻) se formează:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul plămânului – din CO₂ și H₂O, sub acțiunea anhidrazei carbonice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul țesuturilor, în eritrocitele din capilarele periferice – din disocierea acidului carbonic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul țesuturilor, în plasma din capilarele periferice – din CO₂ și H₂O₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul plămânilor, în plasma din capilarele pulmonare – din disocierea bicarbonatului de sodiu (NaHCO₃)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din acidul fosforic, sub acțiunea unei fosfataze",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate dintre cele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "CO₂ este transportat spre țesuturi în totalitate sub formă de gaz dizolvat în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "CO₂ este transportat de la nivelul țesuturilor spre plămâni prin vase ale circulației sistemice și pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul ajunge de la plămâni la inimă prin vase ale circulației pulmonare (prin venele pulmonare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxigenul este transportat de la plămâni sub formă de carbaminohemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxigenul este transportat de la inimă la nivelul țesuturilor prin vase ale sistemului arterial derivat din artera aortă",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

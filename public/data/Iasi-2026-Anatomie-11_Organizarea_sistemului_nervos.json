@@ -1,0 +1,2377 @@
+﻿[
+    {
+        "question":  "Care este funcția principală a cerebelului?",
+        "answers":  [
+                        {
+                            "text":  "coordonarea activităților motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmiterea impulsurilor reflexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea echilibrului hormonal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea lichidului cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea temperaturii corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură protejează măduva spinării?",
+        "answers":  [
+                        {
+                            "text":  "diencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "meningele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul limbic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de nervi controlează funcțiile involuntare?",
+        "answers":  [
+                        {
+                            "text":  "nervi spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi vegetativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervi somatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi cranieni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este cel mai mare organ al sistemului nervos?",
+        "answers":  [
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "encefalul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum se numește spațiul dintre arahnoidă și pia mater?",
+        "answers":  [
+                        {
+                            "text":  "ventricul lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiu subarahnoidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalul central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiu epidural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiu subdural",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce funcție are nervul vag (X)?",
+        "answers":  [
+                        {
+                            "text":  "detectarea mirosurilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlul mișcărilor oculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea ritmului cardiac și a digestiei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coordonarea mușchilor feței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea echilibrului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură este implicată în memoria pe termen lung?",
+        "answers":  [
+                        {
+                            "text":  "hipocampul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce lichid circulă în ventriculii cerebrali?",
+        "answers":  [
+                        {
+                            "text":  "ser",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sânge arterial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii nervi conține atât fibre senzoriale, cât și motorii?",
+        "answers":  [
+                        {
+                            "text":  "nervul vestibulocohlear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul facial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul accesor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul olfactiv",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce neurotransmițător este eliberat la sinapsa neuromusculară?",
+        "answers":  [
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "GABA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glutamatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce regiune a encefalului reglează senzația de sete?",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul calos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Câte perechi de nervi spinali există?",
+        "answers":  [
+                        {
+                            "text":  "24",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "15",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "31",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția nervului cranian II?",
+        "answers":  [
+                        {
+                            "text":  "văz",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gust",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "auz",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "echilibru",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce parte a sistemului nervos controlează situațiile de criză?",
+        "answers":  [
+                        {
+                            "text":  "nervii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul limbic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul somatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul parasimpatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce funcție au ventriculii cerebrali?",
+        "answers":  [
+                        {
+                            "text":  "reglarea echilibrului ionic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea lichidului cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlul mișcărilor reflexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "detectarea semnalelor senzoriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmiterea impulsurilor motorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum reglează sistemul nervos parasimpatic funcțiile organismului în condiții de repaus?",
+        "answers":  [
+                        {
+                            "text":  "crește activitatea musculară și dilată pupilele pentru a pregăti organismul pentru acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează activitatea glandelor sudoripare pentru reglarea temperaturii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "accelerează procesele metabolice pentru a menține nivelul energetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă funcțiile digestive pentru a prioritiza alte procese fiziologice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scade ritmul cardiac, stimulează digestia și promovează constricția pupilelor, ajutând astfel organismul să revină la starea de homeostazie după situații stresante",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul principal al lichidului cefalorahidian (LCR) în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "protejează creierul și măduva spinării împotriva șocurilor mecanice, oferind în același timp suport nutrițional și eliminând produșii reziduali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmite semnale electrice între diferitele regiuni ale creierului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează formarea noilor sinapse între neuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură reglarea termică a encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează echilibrul ionic al sângelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul hipotalamusului în menținerea homeostaziei?",
+        "answers":  [
+                        {
+                            "text":  "reglează funcțiile autonome, cum ar fi temperatura corpului și setea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează strict răspunsurile reflexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea echilibrului și a posturii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea impulsurilor motorii pentru contracții reflexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberarea hormonilor din glanda epifiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum comunică nervii cranieni între creier și organele periferice?",
+        "answers":  [
+                        {
+                            "text":  "prin transmiterea exclusivă a semnalelor motorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin integrarea reflexelor direct în măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin eliberarea neurotransmițătorilor în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin transmiterea semnalelor motorii și senzoriale specifice fiecărei perechi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin coordonarea răspunsurilor involuntare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum răspunde sistemul nervos simpatic în situații de stres?",
+        "answers":  [
+                        {
+                            "text":  "stimularea digestiei și creșterea fluxului sanguin către stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește ritmul cardiac și inhibă digestia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce inhibiția sistemului nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește activitatea reflexelor involuntare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reduce ritmul cardiac și dilată pupilele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce funcție are cerebelul în activitățile motorii?",
+        "answers":  [
+                        {
+                            "text":  "controlează strict reflexele somatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depozitează informațiile legate de memoria motorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează secrețiile hormonale implicate în mișcare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează neurotransmițători pentru mișcările voluntare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrează semnalele senzoriale și motorii pentru coordonarea mișcărilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie sistemul nervos somatic la activitățile organismului?",
+        "answers":  [
+                        {
+                            "text":  "transmite semnale motorii voluntare către mușchii scheletici și procesează informațiile senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce neurotransmițători pentru funcții reflexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează activitatea sistemului nervos simpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează funcțiile involuntare ale organelor interne",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează secreția de hormoni pentru mișcare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce funcții vitale reglează trunchiul cerebral?",
+        "answers":  [
+                        {
+                            "text":  "generarea potențialelor de acțiune în neuronii motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ritmul cardiac, respirația și reflexele esențiale, precum deglutiția și tusea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea de amintiri pe termen lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea lichidului cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonarea mișcărilor voluntare complexe",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a cerebelului?",
+        "answers":  [
+                        {
+                            "text":  "procesarea informațiilor senzoriale legate de auz și vedere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonarea mișcărilor voluntare și menținerea echilibrului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea presiunii intracraniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlul funcțiilor endocrine prin eliberarea de hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea lichidului cefalorahidian în ventricule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură anatomică face legătura între emisferele cerebrale?",
+        "answers":  [
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul calos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculii laterali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt funcțiile principale ale diencefalului?",
+        "answers":  [
+                        {
+                            "text":  "reglarea temperaturii corporale, a setei și a foamei prin hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "integrarea informațiilor motorii din măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonarea mișcărilor voluntare prin cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea mielinei pentru neuronii din SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlul reflexelor auditive și vizuale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol joacă ventriculii cerebrali în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "integrează informațiile senzoriale din sistemul periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează răspunsurile reflexe prin eliberarea de neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc și transportă lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conduc impulsurile motorii de la cortex către măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mențin echilibrul ionic al sistemului nervos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură nervoasă conectează SNC cu măduva spinării?",
+        "answers":  [
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pia mater",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul calos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce regiune a creierului este implicată în procesarea emoțiilor și a memoriei?",
+        "answers":  [
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul calos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul limbic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce parte a creierului controlează funcțiile cognitive superioare, cum ar fi gândirea și luarea deciziilor?",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortexul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculii laterali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie talamusul la procesarea informațiilor senzoriale?",
+        "answers":  [
+                        {
+                            "text":  "produce neurotransmițători pentru menținerea homeostaziei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrează semnalele senzoriale primite și le transmite către cortexul cerebral pentru interpretare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coordonează răspunsurile reflexe în sistemul nervos autonom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrează impulsurile nervoase care ajung la măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează reflexele motorii legate de stimuli externi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este structura responsabilă pentru coordonarea arcului reflex?",
+        "answers":  [
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii bazali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a măduvei spinării în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "producerea neurotransmițătorilor implicați în reglarea ritmului cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează secrețiile glandelor endocrine prin eliberarea de hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea presiunii intracraniene prin controlul lichidului cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "servește drept canal principal de transmitere a impulsurilor nervoase între creier și restul corpului, gestionând atât reflexele simple, cât și transmiterea semnalelor motorii și senzoriale către și dinspre sistemul nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "integrarea semnalelor senzoriale și motorii din sistemul limbic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie lobii parietali la funcțiile cognitive?",
+        "answers":  [
+                        {
+                            "text":  "transmit semnale motorii către sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt implicați în procesarea informațiilor senzoriale, cum ar fi atingerea, durerea și temperatura, și joacă un rol esențial în integrarea acestor date pentru percepția spațială și coordonarea mișcărilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc și reglează fluxul de lichid cefalorahidian între ventriculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează reflexele autonome pentru menținerea homeostaziei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează funcțiile de auz și echilibru",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a lobului occipital?",
+        "answers":  [
+                        {
+                            "text":  "reglează temperatura corpului prin intermediul hipotalamusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează activitatea motorie prin conexiunile cu cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea hormonilor implicați în funcțiile metabolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesarea informațiilor vizuale primite de la ochi, interpretând formele, culorile și mișcarea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "integrarea informațiilor auditive cu cele motorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie ganglionii bazali la controlul mișcărilor?",
+        "answers":  [
+                        {
+                            "text":  "coordonează secrețiile glandelor endocrine implicate în metabolism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează echilibrul prin conexiunile directe cu sistemul vestibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează reflexele motorii la nivelul măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează tonusul muscular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc teci de mielină pentru a crește viteza de transmitere a semnalelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol are corpul calos în integrarea funcțiilor cerebrale?",
+        "answers":  [
+                        {
+                            "text":  "reglează secreția de hormoni din hipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unește cele două emisfere cerebrale și permite transferul rapid de informații între ele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitează reflexele autonome prin trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează producția de lichid cefalorahidian în ventriculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează răspunsurile emoționale legate de sistemul limbic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la lobul temporal, informația corectă este:",
+        "answers":  [
+                        {
+                            "text":  "are rol în vederea bilaterală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "situat dorsal lobului frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "localizat în spatele lobului parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are rol în memoria auditivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în memoria vizuală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol joacă hipotalamusul în reglarea funcțiilor endocrine?",
+        "answers":  [
+                        {
+                            "text":  "coordonează activitatea sistemului limbic în timpul emoțiilor intense",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrează semnalele senzoriale și le transmite către cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul controlează secreția de hormoni prin intermediul hipofizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea lichidului cefalorahidian pentru ventriculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea mișcărilor reflexe prin conexiunile cu cerebelul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie trunchiul cerebral la reflexele esențiale?",
+        "answers":  [
+                        {
+                            "text":  "trunchiul cerebral controlează reflexele vitale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrează impulsurile senzoriale care ajung la creier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce neurotransmițători care controlează echilibrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează secreția de lichid cefalorahidian în ventriculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrează semnalele vizuale și auditive din talamus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul principal al trunchiului cerebral în sistemul nervos?",
+        "answers":  [
+                        {
+                            "text":  "controlul contracțiilor voluntare ale mușchilor scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea neurotransmițătorilor în axonii periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlul funcțiilor vitale, cum ar fi respirația, ritmul cardiac și reflexele esențiale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menținerea echilibrului prin coordonarea cu cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrarea informațiilor senzoriale complexe din cortex",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele structuri anatomice intră în componența encefalului, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduva spinării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre meninge, se pot afirma următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în spațiul subarahnoidian delimitat de pia mater și arahnoidă se găsește un lichid asemănător cu limfa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arahnoida care intră în structura sa are rol în resorbția lichidului cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în spațiul subarahnoidian delimitat de pia mater și arahnoidă se găsește un lichid care se găsește și în ventriculii encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pia mater care intră în structura sa conține țesut conjunctiv fibros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dura mater care intră în structura sa conține vase și nervi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre măduva spinării nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se termină la nivelul discului intervertebral dintre prima și a doua vertebră toracică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o lungime de aproximativ 45 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea sa profundă este constituită în principal din corpi neuronali și interneuroni amielinici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "partea sa superficială este constituită din substanță albă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în constituția sa se găsește canalul ependimar care conține lichid cefalorahidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Bulbul rahidian are următoarele funcții specifice, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "trimite semnale către talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trimite semnale către cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține arii care recepționează și integrează semnalele senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține centri care reglează presiunea sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește și integrează semnale de la măduva spinării",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația corectă referitoare la talamus:",
+        "answers":  [
+                        {
+                            "text":  "procesează senzații brute",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un segment al trunchiului cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține centrii plăcerii și pedepsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează mișcările reflexe ale capului ca răspuns la stimulii vizuali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "direcționează semnalele senzoriale către măduva spinării",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "sistemul limbic este implicat în menținerea posturii și secvențierea mersului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bulbul rahidian conține grupuri de nuclei care constituie formațiunea reticulară implicată în activarea cortexului cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "medulla oblongata este situată între punte și diencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul conține arii corticale în care sunt stocate amintirile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul diencefalului se găsește ventriculul IV",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "nervul hipoglos are funcție senzorială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul facial are funcție senzorială, fiind implicat în sensibilitatea feței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul olfactiv devine vizibil la nivelul bulbului rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul abducens are funcție motorie, fiind implicat în masticație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul accesor are funcție motorie și devine vizibil la nivelul medullei oblongata",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "în interiorul bulbului rahidian se găsesc nuclei care reprezintă centrii de control ai deglutiției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul optic devine vizibil la nivelul diencefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii spinali au distribuție predominant la nivelul capului și gâtului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul nervos autonom operează involuntar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în realizarea mișcărilor oculare este implicat nervul trohlear",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structura anatomică care stabilește care amintiri sunt stocate este:",
+        "answers":  [
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "puntea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipocampul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii bazali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul bulbului rahidian, devin vizibili următorii nervi cranieni, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "nervul hipoglos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul trigemen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul vag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul accesor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următorii nervi cranieni are originea aparentă între bulbul rahidian și punte:",
+        "answers":  [
+                        {
+                            "text":  "nervul accesor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul trigemen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul trohlear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul facial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următorii nervi cranieni are doar funcție senzorială:",
+        "answers":  [
+                        {
+                            "text":  "nervul vag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul facial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul hipoglos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul vestibulo-cohlear",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre plexul brahial se pot afirma următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "de la nivelul său se desprinde nervul median",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de la nivelul său se desprinde nervul sciatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de la nivelul său se desprinde nervul ulnar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de la nivelul său se desprinde nervul radial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre senzoriale și motorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stimularea sistemului nervos simpatic nu determină:",
+        "answers":  [
+                        {
+                            "text":  "relaxarea bronhiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amplificarea contracțiilor cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "încetinirea ritmului cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "relaxarea vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dilatarea pupilei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos parasimpatic nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "utilizează ca neurotransmițător acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii săi sunt localizați și pe traiectul nervilor IX și X",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pregătește organismul pentru situații stresante",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii săi sunt localizați și pe traiectul nervilor III și VII",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține puține fibre postganglionare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "nervul sciatic provine din plexul cervical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramura dorsală a nervilor spinali conține un ganglion în care se află corpii celulari ai neuronilor senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos parasimpatic utilizează acetilcolina drept mediator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rădăcina ventrală a nervilor spinali conține ganglionul spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii cranieni formează rețele complexe numite plexuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ganglionii parasimpatici sunt localizați la nivelul următorilor nervi cranieni, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "nervului hipoglos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervului oculomotor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervului glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervului vag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervului facial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul oculomotor se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este un nerv senzorial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are originea aparentă la nivelul bulbului rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat în masticație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat în activitatea sistemului nervos parasimpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are funcție senzorială și motorie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul facial nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este a VIII-a pereche de nervi cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are funcție senzorială și motorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are originea aparentă între punte și bulbul rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat în realizarea mimicii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicat în activitatea sistemului nervos parasimpatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre emisferele cerebrale nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conțin șanțul central care separă lobul frontal de cel parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă lobul insular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt unite între ele prin corpul calos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "comunică cu alte părți ale sistemului nervos central prin pedunculii cerebelari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în partea lor anterioară se găsește lobul frontal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte: \u003cbr\u003e 1. aria lui Broca este o regiune a lobului parietal răspunzătoare de planificarea vorbirii; 2. aria motorie principală este localizată în lobul temporal; 3. anumite regiuni din lobul parietal răspund de înțelegerea vorbirii și exprimarea ideilor; 4. lobul temporal este implicat în realizarea vederii bilaterale; 5. aria motorie principală este situată înaintea șanțului central",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false: \u003cbr\u003e 1. lobul temporal este separat de lobul frontal prin șanțul lateral; 2. între ventriculul III și ventriculul IV se găsește apeductul cerebral; 3. lobul temporal conține arie senzorială pentru auz; 4. ventriculii laterali comunică cu ventriculul IV prin foramenul interventricular; 5. ventriculii laterali se găsesc deasupra corpului calos",
+        "answers":  [
+                        {
+                            "text":  "2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul măduvei spinării nu se descrie:",
+        "answers":  [
+                        {
+                            "text":  "fisura mediană anterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șanțul median posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornul anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "decusația piramidală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Aria corticală implicată în memoria vizuală și auditivă se găsește la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "lobului insulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobului occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobului frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobului temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobului parietal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți toate afirmațiile corecte cu privire la funcțiile lobului frontal: \u003cbr\u003e 1. are rol în deglutiție; 2. are rol în elaborarea memoriei; 3. este implicat în elaborarea gândirii; 4. are rol în percepția auzului; 5. are rol în percepția vederii controlaterale; 6. se găsește la nivelul său, aria senzorială principală",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 4, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4, 5, 6",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cerebel nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conține nuclei implicați în starea de veghe și somn",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajută la menținerea posturii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește semnale senzoriale de la ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează echilibrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are calitate de centru reflex pentru coordonarea activității mușchilor scheletici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul emisferelor cerebrale nu se descrie următorul element:",
+        "answers":  [
+                        {
+                            "text":  "insula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fisura medială ventrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "șanțul central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aria lui Broca",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul limbic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul limbic se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "nu intervine în comportamentul unei persoane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o structură anatomică descrisă la nivelul cerebelului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol de activare a cortexului cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde o serie de structuri situate în jurul decusației piramidale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține o structură anatomică numită hipocamp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre talamus se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "direcționează către cortexul cerebelos semnale care mențin starea de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "direcționează semnalele senzoriale - văzul și auzul către cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este organizat sub formă de mase de substanță cenușie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni care reglează activitatea mai multor viscere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează mișcările reflexe ale globilor oculari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul cardiac primește inervație prin intermediul fibrelor nervoase somatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tracturile corticospinale conțin impulsuri care provin de la neuroni piramidali de talie mare situați în lobul temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul vag determină constricția bronhiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotalamusul primește semnale senzoriale de la organele interne prin intermediul cerebelului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul oftalmic este o extensie a encefalului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum se numește spațiul dintre arahnoidă și piamater?",
+        "answers":  [
+                        {
+                            "text":  "spațiu subarahnoidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spațiu epidural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiu subdural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiu intermediar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canal central",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce lichid se află în spațiul subarahnoidian?",
+        "answers":  [
+                        {
+                            "text":  "lichid limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ser sanguin",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Câte perechi de rădăcini nervoase pornesc din măduva spinării?",
+        "answers":  [
+                        {
+                            "text":  "62",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "24",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "42",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "31",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "40",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce transmit rădăcinile nervoase dorsale?",
+        "answers":  [
+                        {
+                            "text":  "semnale de echilibru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "semnale motorii către viscere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "comenzi motorii către mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "informații senzoriale către măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "comenzi către glande endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum este denumit lichidul aflat în ventriculii encefalului?",
+        "answers":  [
+                        {
+                            "text":  "lichid intercelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid cefalorahidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichid plasmatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid perivascular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură este responsabilă pentru coordonarea activităților motorii?",
+        "answers":  [
+                        {
+                            "text":  "mezencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "medulla oblongata",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a diencefalului?",
+        "answers":  [
+                        {
+                            "text":  "controlul digestiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonarea mușchilor scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea echilibrului hidric și temperaturii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "generarea reflexelor primitive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesarea senzorială și motorie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt cele patru plexuri majore ale nervilor spinali?",
+        "answers":  [
+                        {
+                            "text":  "brahial, toracic, lombar, sacral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cervical, brahial, lombar, sacral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toracic, brahial, lombar, coccigeal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cervical, toracic, sacral, coccigeal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cervical, brahial, toracic, coccigeal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce neurotransmițător este utilizat de componenta parasimpatică a sistemului nervos autonom?",
+        "answers":  [
+                        {
+                            "text":  "noradrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "GABA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Substanța albă a măduvei spinării este alcătuită din:",
+        "answers":  [
+                        {
+                            "text":  "corpi neuronali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglioni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule gliale exclusiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinapse",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tracturi nervoase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii motori somatici au corpul celular localizat în:",
+        "answers":  [
+                        {
+                            "text":  "cortexul senzitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornul anterior medular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii vegetativi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos simpatic are originea medulară în:",
+        "answers":  [
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "segmentele cervico-toraco-lombare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "segmentele coccigiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "segmentele sacrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii bipolari sunt caracterizați prin:",
+        "answers":  [
+                        {
+                            "text":  "lipsa axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doi axoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "multiple dendrite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un axon și o dendrită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o singură prelungire",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spațiul subarahnoidian este situat între:",
+        "answers":  [
+                        {
+                            "text":  "duramater și piamater",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piamater și arahnoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duramater și arahnoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arahnoidă și țesutul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortex și piamater",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii cranieni sunt în număr de:",
+        "answers":  [
+                        {
+                            "text":  "8 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "10 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "24 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "31 perechi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "12 perechi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Substanța cenușie corticală este bogată în:",
+        "answers":  [
+                        {
+                            "text":  "axoni mielinizați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervi spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre vegetative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tracturi ascendente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpi neuronali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos parasimpatic este implicat în:",
+        "answers":  [
+                        {
+                            "text":  "bronhodilatație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activități de repaus și digestie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasoconstricție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea frecvenței cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacții de stres",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lobul frontal are rol în:",
+        "answers":  [
+                        {
+                            "text":  "memorie vizuală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "percepție senzorială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "auz",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "salivație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "elaborarea gândirii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cerebelul este implicat predominant în:",
+        "answers":  [
+                        {
+                            "text":  "coordonarea mișcărilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "percepția durerii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "control endocrin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcțiile cognitive superioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrarea vizuală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Formațiunea reticulată:",
+        "answers":  [
+                        {
+                            "text":  "are rol în echilibru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în reglarea stării de somn-veghe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are conexiuni cu retina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține centrii plăcerii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conectată cu glanda hipofiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Leziunile măduvei spinării produc paralizie deoarece:",
+        "answers":  [
+                        {
+                            "text":  "cortexul devine hiperactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul este inhibat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii spinali sunt stimulați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește secreția de neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întrerupe transmiterea impulsurilor nervoase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos simpatic crește frecvența cardiacă deoarece:",
+        "answers":  [
+                        {
+                            "text":  "induce relaxare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă glandele suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "favorizează digestia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pregătește organismul pentru stres",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade tonusul vascular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipotalamusul participă la reacția față de experiențele emoționale împreună cu:",
+        "answers":  [
+                        {
+                            "text":  "sistemul limbic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezencefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scoarța cerebrală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cerebelul influențează coordonarea mișcărilor deoarece:",
+        "answers":  [
+                        {
+                            "text":  "primește informații gustative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inițiază contracția musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează reflexele vegetative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sediul conștiinței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "integrează informații motorii și proprioceptive",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "question":  "Următorii receptori specifici sunt exteroceptori, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "celulele gustative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din ampulă și maculă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele cu bastonașe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele olfactive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu conuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "compartimentul posterior al ochiului reflectă lumina prin intermediul umorii apoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umoarea vitroasă umple camera anterioară a ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "irisul conține vasele sanguine ale structurilor oculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul ciliar secretă umoarea apoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coroida este importantă în procesul de acomodare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Camera anterioară a ochiului se află între:",
+        "answers":  [
+                        {
+                            "text":  "cristalin și retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iris și cristalin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pupilă și retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iris și cornee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cristalin și scleră",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "în presbitism scade elasticitatea cristalinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul miopiei, imaginea se formează în fața retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astigmatismul reprezintă incapacitatea de a distinge două puncte apropiate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miopia se corectează cu lentile biconvexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "discromatopsia poate fi determinată genetic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "principala structură cu rol în formarea imaginii este coroida",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu conuri sunt mai numeroase la nivelul discului optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când obiectul privit este aproape și lumina este puternică, pupila se micșorează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "când obiectul privit este departe, cristalinul devine convex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu bastonașe sunt mai numeroase la nivelul foveei centrale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mediile refractare ale ochiului sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "cristalinul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umoarea apoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umoarea vitroasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foveea centralis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corneea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ariile auditive majore se află în:",
+        "answers":  [
+                        {
+                            "text":  "cortexul lobilor temporali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortexul lobilor frontali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortexul lobilor occipitali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diencefal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "trompa lui Eustachio leagă faringele de urechea medie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intensitatea sunetului variază în funcție de amplitudinea undei sonore și se exprimă în decibeli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capătul proximal al scăriței este conectat cu fereastra ovală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organul lui Corti conține axonii neuronilor care formează ramura cohleară a nervilor auditivi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vibrațiile ferestrei ovale determină modificări ale presiunii perilimfei din cohlee",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Undele sonore sunt transformate în impulsuri nervoase, la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "urechii medii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervilor vestibulocohleari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urechii interne",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobilor temporali ai emisferelor cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timpanului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Modificarea presiunii endolimfei determină mișcarea:",
+        "answers":  [
+                        {
+                            "text":  "membranei bazilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăriței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranei tectoria",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nicovalei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciocanului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "gustul dulce este cel mai bine detectat la vârful limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o celulă gustativă este asociată cu un grup de fibre nervoase senzoriale ce transmit impulsurile către encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gustul acru stimulează partea postero-laterală a limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii pentru umami sunt localizați la vârful limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gustul acru stimulează partea posterioară a limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă cu privire la labirintul osos:",
+        "answers":  [
+                        {
+                            "text":  "conține canalele semicirculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține vestibulul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o structură aflată în interiorul osului temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă originea simțului echilibrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este plin cu lichid interstițial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Presiunile și vibrațiile puternice de la nivelul pielii sunt detectate de către:",
+        "answers":  [
+                        {
+                            "text":  "discurile Merkel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminațiile nervoase libere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Meissner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele nervoase simpatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Pacini",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "organismul uman poate detecta maxim 400 mirosuri diferite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele olfactive nu prezintă fenomenul de oboseală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele olfactive specializate sunt localizate în mucoasa porțiunii superioare a cavității nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul olfactiv pătrunde în cutia craniană prin lama ciuruită a osului sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortexul olfactiv se află în lobii occipitali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structurile accesorii ale ochiului sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "corpul ciliar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pleoapele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conjunctiva",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparatul lacrimal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "corpul ciliar reflectă lumina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cristalinul absoarbe lumina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cristalinul este important în procesul de acomodare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compartimentul anterior al ochiului conține umoare vitroasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coroida secretă umoarea apoasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă cu privire la organele de simț:",
+        "answers":  [
+                        {
+                            "text":  "în imediata apropiere a coroidei se află un strat de neuroni multipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii din talamus transportă impulsuri către lobul frontal, unde stimulii gustativi sunt interpretați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din ampulă detectează echilibrul dinamic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la locul de joncțiune cu utricula, fiecare canal semicircular prezintă o porțiune dilatată numită saculă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mugurii gustativi sunt localizați pe suprafața ventrală a limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mișcarea endolimfei din canalele semicirculare stimulează:",
+        "answers":  [
+                        {
+                            "text":  "celulele ciliate din utriculă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din vestibul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din saculă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din ampulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul cohlear",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tulburările de vedere sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "astigmatismul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miopia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discromatopsia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoacuzia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipermetropia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă, organ de simț - natura stimulului:",
+        "answers":  [
+                        {
+                            "text":  "aparatul vestibular - mecanoreceptor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ochiul - chemoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa olfactivă - fotoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mugurele gustativ - mecanoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cohleea - chemoreceptor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea falsă, receptor specific - natura stimulului:",
+        "answers":  [
+                        {
+                            "text":  "organul lui Corti (celulele ciliate) - mecanoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celula gustativă - chemoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celula olfactivă - mecanoreceptor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "macula și ampula (celulele ciliate) - mecanoreceptor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu conuri și cu bastonașe - fotoreceptor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "chemoreceptorii detectează stimuli chimici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proprioceptorii sunt localizați în interiorul mușchilor netezi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exteroceptorii se găsesc pe suprafața corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mecanoreceptorii detectează stimuli mecanici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proprioceptorii detectează poziția corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "receptorii pentru vedere sunt situați la nivelul stratului intern al globului ocular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul intern al globului ocular este reprezentat de retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "irisul se găsește în stratul mijlociu al globului ocular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul extern al globului ocular este bine vascularizat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare lob occipital primește imagini de la ambii ochi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Camera posterioară a ochiului se află între:",
+        "answers":  [
+                        {
+                            "text":  "cristalin și retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iris și cornee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iris și cristalin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "iris și retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pupilă și cornee",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cristalin se pot afirma următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "refractă lumina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru a focaliza imaginile, forma sa se modifică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un disc transparent, biconvex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este ferm ancorat de ligamentul suspensor prin intermediul corpilor ciliari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are importanță în procesul de acomodare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre retină se pot afirma următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este stratul cel mai intern al ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se extinde anterior până la porțiunea posterioară a corpului ciliar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de ea se atașează mușchii extrinseci ai globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absoarbe lumina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă un strat extern, pigmentat, care conține melanină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre umoarea apoasă se pot afirma următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "menține presiunea intraoculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "detectează lumina și formează imaginile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "umple camera posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține forma ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umple camera anterioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă referitor la celulele cu bastonașe:",
+        "answers":  [
+                        {
+                            "text":  "nu pot detecta mișcarea din mediul înconjurător",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt concentrate la nivelul foveei centrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt răspunzătoare de vederea diurnă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "detectează lumina slabă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deosebesc culorile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre umoarea vitroasă se pot afirma următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "conferă formă ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține presiunea intraoculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umple compartimentul posterior al ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține retina atașată pe coroidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absoarbe lumina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Compartimentul posterior al ochiului se află între:",
+        "answers":  [
+                        {
+                            "text":  "cristalin și retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "iris și cornee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornee și pupilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cristalin și cornee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornee și retină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glutamatul determină gustul:",
+        "answers":  [
+                        {
+                            "text":  "dulce",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umami",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "când presiunea perilimfei se modifică, membrana tectoria mișcă celulele ciliate, declanșând impulsuri nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la altitudini mari, o cantitate de aer cu presiune înaltă rămâne captivă în interiorul urechii interne",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la altitudini mici, aerul cu presiune înaltă urcă prin trompa lui Eustachio în urechea medie pentru a egaliza presiunile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interpretarea sunetului are loc în lobii temporali ai emisferelor cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vibrația timpanului determină mișcarea oscioarelor din urechea medie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la caracteristicile undelor sonore, se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "intensitatea depinde de armonicele tonale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timbrul reprezintă numărul de vibrații ale aerului în unitatea de timp",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timbrul se exprimă în cili pe secundă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frecvența se exprimă în decibeli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intensitatea variază în funcție de amplitudinea undei sonore",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Echilibrul static este detectat de către celulele ciliate localizate în:",
+        "answers":  [
+                        {
+                            "text":  "canalele semicirculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ampulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "otoliți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organul lui Corti",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "trompa lui Eustachio leagă faringele de urechea medie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în interiorul cohleei se află perilimfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intrarea în canalul auditiv extern se numește orificiul auditiv extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la capătul distal al canalului auditiv extern se află timpanul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vibrațiile perilimfei generează impulsuri nervoase care provoacă senzația sonoră",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "prin modificarea poziției capului, perilimfa stimulează celulele ciliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "compoziția endolimfei este identică cu cea a plasmei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "modificarea presiunii endolimfei este transmisă perilimfei prin membrana vestibulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o celulă gustativă individuală este însoțită de câteva celule de susținere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "discurile Merkel din piele detectează durerea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Discurile Merkel se află în:",
+        "answers":  [
+                        {
+                            "text":  "stratul papilar al dermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul reticular al dermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutul adipos subcutanat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipoderm",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mugurii gustativi sunt localizați:",
+        "answers":  [
+                        {
+                            "text":  "pe suprafața ventrală a limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe mucoasa laringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe suprafața dorsală a limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în jurul papilelor gustative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul frâului limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Echilibrul dinamic este detectat de către celulele ciliate localizate în:",
+        "answers":  [
+                        {
+                            "text":  "otoliți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalele semicirculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organul lui Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "macule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cortexul olfactiv este localizat în lobii:",
+        "answers":  [
+                        {
+                            "text":  "temporal și parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parietal și occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporal și occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frontal și temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "frontal și parietal",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

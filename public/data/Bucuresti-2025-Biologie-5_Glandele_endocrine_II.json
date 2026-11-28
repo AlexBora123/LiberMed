@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Care dintre următoarele structuri nu secretă hormoni:",
+        "answers":  [
+                        {
+                            "text":  "rinichi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "antru piloric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duoden",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt glande endocrine situate median:",
+        "answers":  [
+                        {
+                            "text":  "ovarele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipofiza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "STH are următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "stimulează creșterea în lungime a oaselor lungi în pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în hipersecreție apare creșterea limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intelectul este afectat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în hiposecreție, indivizii sunt dezvoltați disproporționat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină retenția de Ca, Na, K și Mg",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul luteotrop:",
+        "answers":  [
+                        {
+                            "text":  "atinge un vârf înainte de naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efortul fizic inhibă secreția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulii mecanici determină creșterea nivelului său",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcția sa este controlată de GRH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neurohipofiza:",
+        "answers":  [
+                        {
+                            "text":  "secretă oxitocină și vasopresină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între ea și hipotalamus se află sistemul port",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține lobului anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la ea aderă lobul intermediar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă 2% din hipofiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormonii gonadotropi este falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "testiculul secretă estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH stimulează secreția de progesteron și estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt controlați de un hormon secretat de hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH determină creșterea estrogenilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH stimulează la bărbat secreția de androgeni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre vasopresină:",
+        "answers":  [
+                        {
+                            "text":  "în hiposecreție se elimină 20 L de urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în doze mari produce vasoconstricție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diabetul insipid apare în leziuni ale neurohipofizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește volumul și concentrația urinii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la menținerea lichidelor din organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre oxitocină:",
+        "answers":  [
+                        {
+                            "text":  "este secretată de neurohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează contracția uterului doar în preajma travaliului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează contracția musculaturii striate a uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină secreția laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de hipotalamusul anterior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre aldosteron:",
+        "answers":  [
+                        {
+                            "text":  "în hipersecreție apare astazie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menține volemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bolnavii cu boala Addison apare adinamie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține echilibrul acido-bazic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține presiunea osmotică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la glucocorticoizi este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "principalul reprezentant este hidrocortizolul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc anabolism glucidic în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc concentrația de acizi grași liberi plasmatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea cantității lor determină alterarea personalității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o mare parte exercită efecte metabolice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cortizol nu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "are efect asupra sistemului imun",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are efect hiperglicemic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția sa este stimulată de stres, ritm cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea cortizolului produce modificări ale electroencefalogramei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește numărul de plachete sangvine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormoni care nu stimulează creșterea:",
+        "answers":  [
+                        {
+                            "text":  "tiroidienii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii gonadici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LTH",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre MSR este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "acțiunea hormonilor secretați este identică cu cea a sistemului nervos simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă adrenalină în proporție de 20%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă zona externă a suprarenalei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu secretă catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un ganglion parasimpatic care și-a pierdut prelungirile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii MSR nu au următoarele acțiuni:",
+        "answers":  [
+                        {
+                            "text":  "produc tahicardie, hipertensiune, vasoconstricție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă sistemul reticulat activator ascendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractă splina și ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contractă fibrele mușchilor netezi ai firului de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină relaxarea bronhiilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii tiroidieni nu au următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "stimulează mielinizarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea anormală a sinapselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc tonusul muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc amplitudinea mișcărilor respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc forța contracțiilor cardiace",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre parathormon este falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "stimulează reabsorbția tubulară a calciului la nivelul nefronului proximal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă reabsorbția tubulară a fosfaților anorganici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectele conjugate sunt hipofosfatemia și hipercalcemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are efecte asupra osului, rinichiului și tractului digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își exercită efectele fie direct, fie prin intermediul vit. D\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre efectele tiroidei asupra sistemelor și organelor sunt false, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "nu are efect asupra mielinizării (la nivelul sist. nervos)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are efect asupra promptitudinii răspunsului reflexului miotatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are efect asupra tonusului muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește forța și frecvența contracțiilor cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce vasoconstricție la nivelul sist. cardiovascular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre efectele glucocorticoizilor asupra organelor hematopoietice și sistemului imunitar sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "limfopenie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc numărul hematiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc numărul de eozinofile și bazofile circulante",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc numărul plachetelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc stabilitatea membranelor lizozomale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre lobul intermediar al hipofizei este falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "hormonul pe care îl secretă are același precursor ca și ACTH-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anatomic face parte din hipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcțional face parte din hipofiză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă 2% din masa hipofizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă un hormon stimulator al pigmentogenezei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Boala Conn se caracterizează prin următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "retenție de sare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retenție de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "edeme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreție de aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipertensiune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre efectele insulinei asupra metabolismului lipidic în țesutul adipos se numără:",
+        "answers":  [
+                        {
+                            "text":  "creșterea enzimelor lipogenetice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea sintezei de trigliceride și acizi grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea transportului de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea lipolizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Deficitul de insulină (diabet zaharat) nu se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "glicozurie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dezechilibre doar la nivel electrolitic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiperglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poliurie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre timus sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "are localizare retrosternală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unitatea histologică a sa este lobul timic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unul dintre efectele extractelor de timus este oprirea meiozelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcțiile acestuia sunt puternic blocate de hormonii steroizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt adevărate despre prolactină, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "secreția de prolactină revine la nivelul de control la 8 zile după naștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "suptul determină creșterea temporară a secreției de prolactină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un inhibitor al activității antigonadotrope",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unul dintre stimulii secreției de prolactină în afara sarcinii este hiperglicemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormonul luteinizant sunt false afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "stimulează secreția de androgeni de către celulele Leydig la bărbat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția de estrogeni și progesteron a corpului galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la femeie, acesta determină doar ovulația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină doar secreția de estrogeni la nivelul corpului galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre tiroidă:",
+        "answers":  [
+                        {
+                            "text":  "are raport anterior cu traheea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coloidul conține tiroxină și tireoglobulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între foliculii tiroidieni se găsesc și celule parafoliculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parenchimul glandular este organizat în foliculi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre epifiză sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "formează conexiuni anatomice și funcționale cu epitalamusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulii luminoși produc, prin intermediul nervilor parasimpatici, reducerea secreției de melatonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extractele de epifiză au efecte metabolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată între coliculii cvadrigemeni inferiori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre efectele glucagonului nu se numără:",
+        "answers":  [
+                        {
+                            "text":  "proteoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt false despre structura glandelor suprarenale, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "zona reticulată se învecinează cu medulosuprarenala",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona reticulată se află între cea glomerulară și fasciculată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona glomerulară se învecinează cu corticala",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona glomerulară se află între cea fasciculată și reticulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre hormonii mineralocorticoizi:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția Na nu este însoțită de reabsorbția niciunui alt electrolit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu sunt indispensabili vieții",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt de natură protidică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă H\u003csup\u003e+\u003c/sup\u003e la nivelul tubilor uriniferi contorți distali și colectori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aldosteronul are următoarele efecte:",
+        "answers":  [
+                        {
+                            "text":  "menține echilibrul acido-bazic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu are efect asupra volumului sangvin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reține Na\u003csup\u003e+\u003c/sup\u003e în organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menține volumul sangvin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre medulosuprarenală este fals:",
+        "answers":  [
+                        {
+                            "text":  "hormonii săi au rolul de a adapta organismul la agresiuni interne sau externe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un ganglion simpatic, ai cărui neuroni nu au prelungiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția sa poate fi stimulată și în afara stresului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se învecinează cu zona fasciculată a corticosuprarenalei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fracțiunea liberă a hidrocortizonului are următoarele efecte asupra metabolismului intermediar:",
+        "answers":  [
+                        {
+                            "text":  "crește lipoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiperglicemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește catabolismul în mușchii scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade anabolismul în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sindromul Cushing sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este cauzat de hiposecreția de glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "predomină semnele dereglării metabolismului intermediar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bolnavii prezintă obezitate, diabet și hipotensiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cauzat de hipersecreția de glucocorticoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre catecolamine este fals:",
+        "answers":  [
+                        {
+                            "text":  "noradrenalina are predominant acțiuni vasodilatatoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractă splina și ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mobilizează grăsimile de rezervă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina contractă vasele din piele, mucoase, viscere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pancreasul:",
+        "answers":  [
+                        {
+                            "text":  "canalul pancreatic principal comunică cu canalul biliar comun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din celule alfa (80%) și beta (20%)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă raporturi anatomice cu vena cavă inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produsul de secreție al celulelor beta are efecte lipolitice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre PTH sunt adevărate afirmațiile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "poate avea fie efecte directe, fie efecte indirecte prin vit. D\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un hormon hipercalcemiant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește absorbția intestinală a Ca",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează osteocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucagonul:",
+        "answers":  [
+                        {
+                            "text":  "stimulează lipoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează forța de contracție miocardică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează glucogenogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția gastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre efectele fracțiunii libere a hidrocortizonului se numără:",
+        "answers":  [
+                        {
+                            "text":  "limfopenie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește numărul de eozinofile și bazofile circulante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește stabilitatea membranelor lizozomale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade numărul de neutrofile, plachete, hematii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oxitocină este fals:",
+        "answers":  [
+                        {
+                            "text":  "este secretată de neurohipofiză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează expulzia laptelui din glanda mamară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează contracția musculară a uterului gravid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată în hipotalamusul posterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre efectele FSH la bărbat se numără:",
+        "answers":  [
+                        {
+                            "text":  "dezvoltarea tubilor seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea bărbii și mustății",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea spermatogenezei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezvoltarea gonadelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre insulină sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este un hormon hipoglicemiant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează creșterea organismului împreună cu alți hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează lipogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade gluconeogeneza în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre STH putem afirma:",
+        "answers":  [
+                        {
+                            "text":  "efectele sale se exercită indirect prin intermediul somatomedinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină retenția de Ca, Na, K, P, N",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după pubertate, produce îngroșarea oaselor lungi și dezvoltarea oaselor scurte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "singurul organ a cărui creștere nu o stimulează este creierul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre acromegalie:",
+        "answers":  [
+                        {
+                            "text":  "în general, produce creșterea exagerată a oaselor scurte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cauza hipersecreției STH după pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mâinile și picioarele se alungesc exagerat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină creșterea viscerelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ACTH sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "nu are efect asupra concentrației sangvine a sexosteroizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu influențează concentrația glucocorticoizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are efecte ridicate asupra secreției de mineralocorticoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează indirect melanogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipofiza:",
+        "answers":  [
+                        {
+                            "text":  "se găsește în șaua turcească a osului etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cântărește 500 mg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește și glanda pineală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are formă rotunjită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipotalamusul:",
+        "answers":  [
+                        {
+                            "text":  "tractul nervos hipotalamo-hipofizar este între hipotalamusul posterior și neurohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează activitatea întregului sistem endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are legături anatomice și funcționale cu hipofiza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipofiza este legată anatomic de acesta prin tija pituitară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "există neuroni hipotalamici care au funcție endocrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul endocrin controlează sistemul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principalul rol al glandelor endocrine constă în reglarea metabolismului celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pancreasul insular este considerat glandă exocrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre adenohipofiză sunt false afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "înconjoară aproape complet neurohipofiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ACTH, TSH, LH, FSH au ca țintă alte organe endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii adenohipofizei sunt glandulotropi și non-gonadotropi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează cu regiunea mediană a hipotalamusului sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre lobul intermediar al hipofizei sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "secretă MSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă 2% din masa hipofizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotalamusul secretă un hormon de inhibare a secreției de MSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcțional face parte din adenohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul tireotrop:",
+        "answers":  [
+                        {
+                            "text":  "secreția sa este controlată de TRH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipersecreția duce la boala Basedow",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește și tireostimulina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiposecreția se caracterizează diferit în funcție de vârstă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Catecolaminele:",
+        "answers":  [
+                        {
+                            "text":  "produc alertă corticală, anxietate, frică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu au efect asupra SRAA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dilată pupila",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractă fibrele striate ale mușchilor erectili ai firelor de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormonii sexosteroizi sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "au efect asupra sistemului respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "completează acțiunea hormonilor sexuali respectivi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rolul lor se manifestă în special în cazul apariției și dezvoltării caracterelor sexuale secundare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea glandei mamare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii tiroidieni:",
+        "answers":  [
+                        {
+                            "text":  "cresc tonusul și forța de contracție a mușchilor scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc vasoconstricție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cresc forța și frecvența contracțiilor cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scad amplitudinea și frecvența mișcărilor respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hiperfuncția tiroidiană:",
+        "answers":  [
+                        {
+                            "text":  "rareori apar tulburări funcționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cauzează creșterea metabolismului bazal cu +100%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "accentuează efectele fiziologice ale hormonilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în toate tipurile de hipertiroidism apare exoftalmie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Calcitonina:",
+        "answers":  [
+                        {
+                            "text":  "este secretată atât de tiroidă, cât și de paratiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon hipocalcemiant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele paratiroidelor care secretă calcitonina sunt identice cu cele ale tiroidei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulul declanșator al secreției de calcitonină este hipocalcemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul:",
+        "answers":  [
+                        {
+                            "text":  "are rol de glandă endocrină în ultima parte a ontogenezei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o glandă cu parenchim mixt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la pubertate nu dispare complet",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat retrosternal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Gușa endemică:",
+        "answers":  [
+                        {
+                            "text":  "este o creștere anatomică a glandei tiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipertrofia glandei tiroide nu se întâlnește numai în regiunile sărace în iod",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este însoțită de obicei de hiperfuncție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cauza apariției sale este prezența în alimente și apă a unor substanțe gușogene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În sindromul Cushing:",
+        "answers":  [
+                        {
+                            "text":  "bolnavii prezintă diabet, obezitate, hipertensiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cauzat de hipersecreția unor hormoni de natură proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cauza este hipersecreția de glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "predomină semnele dereglării metabolismului intermediar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Efectele hormonilor tiroidieni asupra metabolismului intermediar sunt:",
+        "answers":  [
+                        {
+                            "text":  "proteic – catabolism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucidic – hiperglicemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucidic – hipoglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidic – hipocolesterolemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

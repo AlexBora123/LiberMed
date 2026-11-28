@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Care dintre următoarele afirmații descrie corect masa unui proton în raport cu masa unui electron:",
+        "answers":  [
+                        {
+                            "text":  "masa unui proton este egală cu masa unui electron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa unui proton și a unui electron sunt complet diferite, fără o relație specifică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa unui proton depășește masa unui electron de aproximativ 1835 de ori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "masa unui proton este de 835 de ori mai mică decât masa unui electron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa unui proton este aproximativ 1/1835 din masa unui electron",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reacția în urma căreia un atom pierde electroni se numește:",
+        "answers":  [
+                        {
+                            "text":  "reducere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxidare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stabilizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce elemente sunt considerate inerte datorită stratului extern complet de electroni:",
+        "answers":  [
+                        {
+                            "text":  "carbon și azot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "potasiu și magneziu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidrogen și oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sodiu și calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "helium, neon și krypton",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Izotopii unui element sunt definiți de următoarea caracteristică:",
+        "answers":  [
+                        {
+                            "text":  "număr atomic diferit, dar aceeași masă atomică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "număr diferit de protoni și același număr de neutroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "același număr de electroni și neutroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "același număr de protoni și electroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "același număr de protoni, dar masă atomică diferită",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de legătură chimică rezultă din împărțirea unor electroni între 2 atomi:",
+        "answers":  [
+                        {
+                            "text":  "legătură ionică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "legătură de hidrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "legătură metalică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "legătură covalentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "legătură moleculară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un produs de degradare al metabolismului proteic este:",
+        "answers":  [
+                        {
+                            "text":  "amoniacul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroxid de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid clorhidric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid sulfuric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Monozaharida cea mai frecvent întâlnită în organism este:",
+        "answers":  [
+                        {
+                            "text":  "zaharoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "galactoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maltoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce dizaharidă este rezultatul unei legături între glucoză și fructoză:",
+        "answers":  [
+                        {
+                            "text":  "glicogenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maltoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zaharoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celuloza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea componentă este comună tuturor grăsimilor:",
+        "answers":  [
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcooli cu lanțuri lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicerol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colesterol",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este structura de bază a aminoacizilor:",
+        "answers":  [
+                        {
+                            "text":  "grupare fosfat și radical R",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupare hidroxil și grupare carboxil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupare amino și grupare carboxil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "grupare amino și fosfați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupare carboxil și glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a acizilor nucleici:",
+        "answers":  [
+                        {
+                            "text":  "au rol structural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "catalizatori ai reacțiilor metabolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportul oxigenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stocarea energiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "informații pentru sinteza proteinelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce reprezintă procesul de replicare semiconservativă a ADN-ului:",
+        "answers":  [
+                        {
+                            "text":  "enzima ADN polimerază separă componentele nucleotidice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "replicarea ADN-ului după diviziunea celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "replicarea ADN-ului în care ambele catene sunt complet noi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "replicarea ADN-ului în care una dintre catene este veche și cealaltă este nouă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "replicarea ADN-ului care implică formarea unei singure catene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este răspunsul care conține toate afirmațiile adevărate:\u003cbr\u003e\n1. conținutul în hidrogen, carbon, oxigen și azot reprezintă aproximativ jumătate din greutatea corpului uman\u003cbr\u003e\n2. unitatea fundamentală din care sunt alcătuite elementele chimice definește atomul\u003cbr\u003e\n3. neutronii sunt lipsiți de încărcătură electrică\u003cbr\u003e\n4. masa atomică a unui element reprezintă suma protonilor și neutronilor din atom\u003cbr\u003e\n5. o reacție în urma căreia se primesc electroni se numește reacție de oxidare",
+        "answers":  [
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "o reacție în urma căreia se pierd electroni se numește reducere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacțiile de acceptare și donare de electroni se desfășoară împreună și poartă numele de reacții de oxido-reducere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atomii compuși dintr-un număr egal de protoni și electroni sunt încadrați ca fiind neutri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă prezintă un proton în plus, atunci ionul are sarcină pozitivă, iar dacă prezintă un electron în plus, ionul are sarcină negativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin primirea sau pierderea de electroni, atomii capătă încărcătură electrică și devin ioni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "moleculele sunt combinații chimice de 2 sau mai mulți atomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exprimarea masei moleculare se face în daltoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alcătuirea moleculelor unui element intră mai multe tipuri de atomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "izotopii sunt definiți de număr atomic identic, dar masă atomică diferită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa moleculară este egală cu masa atomică a atomilor din moleculă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este răspunsul care conține toate afirmațiile adevărate:\u003cbr\u003e\r\n1. formarea unei legături presupune apropierea atomilor suficient de mult încât să permită suprapunerea straturilor lor electronice\u003cbr\u003e\r\n2. din punct de vedere al tăriei, legătura covalentă este o legătură slabă\u003cbr\u003e\r\n3. legătura covalentă rezultă prin punerea în comun a unuia sau mai multor electroni din alcătuirea a 2 atomi\u003cbr\u003e\r\n4. din punct de vedere al tăriei, legătura ionică este o legătură slabă",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre lipide sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în cursul digestiei, sub acțiunea lipazei are loc degradarea grăsimilor până la stadiul de acid glutamic și glicerol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "porțiunea de oxigen din lipide este mai mică decât cea din glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt molecule organice alcătuite din atomi de carbon, hidrogen și oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerurile sunt o clasă de lipide alcătuite din acizi grași și alcooli cu lanțuri lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "raportul dintre atomii de hidrogen și oxigen din lipide este mult mai mare decât la glucide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre adenozintrifosfat faptul că:",
+        "answers":  [
+                        {
+                            "text":  "în perioada de relaxare sau de contracție lentă a mușchiului, utilizarea ATP-ului este rapidă, cu instalarea oboselii musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează ca sursă de energie pentru organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își are originea într-o nucleotidă din ARN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alimentează funcționarea organismului prin eliberarea unei grupări fosfat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "obținerea sa se face utilizând energia din moleculele alimentare prin procesul de respirație celulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre proteine sunt false cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în cadrul unei reacții, enzimele sunt consumate și nu mai rămân disponibile pentru reacții viitoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "desfășurarea reacțiilor de sinteză și de descompunere poate avea loc independent de enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele au rol în transportul oxigenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin bazele purinice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă unitatea acizilor nucleici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în celulele umane are loc replicarea a 46 de cromozomi sau 46 de molecule de ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "replicarea ADN-ului are loc după diviziunea celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul de replicare al ADN-ului este inițiat în momentul în care enzimele specializate rup sau desfac dublul helix",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secvența de baze din structura ADN-ului dictează ordinea corectă a aminoacizilor din structura proteinelor ce vor fi sintetizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "succesiunea bazelor ADN constituie esența codului genetic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "pH-ul alcalin al sucului pancreatic, care neutralizează aciditatea chimului, este dat de unul dintre compușii de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "săruri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ioni de bicarbonat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii compuși sunt aminoacizi cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "triptofanul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suberina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul glutamic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alanina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesul de replicare al ADN-ului sunt adevărate următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este inițiat de momentul în care enzimele specializate rup sau desfac dublul helix concomitent cu separarea celor două catene, bazele purinice și pirimidinice de pe fiecare catenă sunt expuse",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când o catenă veche se conservă în fiecare nou dublu helix de ADN, procesul poartă numele de replicare semiconservativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vechea catenă se unește cu noua catenă și rezultă un dublu helix",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADN polimeraza desface componentele nucleotidice pentru a forma un șir lung de nucleotide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare catenă de ADN determină sinteza unei noi catene de ADN prin împachetarea bazelor complementare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea afirmație este falsă:",
+        "answers":  [
+                        {
+                            "text":  "țesutul adipos este cel care depozitează grăsimile intracelular, atât la animale, cât și la om",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grăsimile de la nivelul țesutului adipos înmagazinează o cantitate mare de energie și sunt necesare organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cursul digestiei, sub acțiune enzimatică, grăsimile sunt descompuse până la stadiul de acizi grași și glicerol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depozitarea grăsimilor la nivel celular le menține, în general, sub formă de picături clare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul anumitor afecțiuni, este de preferat să se includă în dietă acizi grași saturați, față de cei nesaturați",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "o soluție cu pH 5 prezintă de 1000 de ori mai mulți ioni de hidrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o soluție cu pH 6 are de 10 ori mai mulți ioni de hidrogen decât o soluție neutră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru o soluție cu pH 7, numărul ionilor de H⁺ și OH⁻ este egal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o soluție cu pH 9 prezintă 1/100 din numărul ionilor de hidrogen al unei soluții neutre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o soluție cu pH 8 prezintă 1/10 din numărul ionilor de hidrogen al unei soluții neutre",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "baza este un compus chimic care atrage hidrogenul la introducerea sa în apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidroxidul de sodiu este o bază tare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "guanina este o bază slabă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atomii compuși dintr-un număr egal de protoni și electroni sunt încadrați ca fiind neutri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adenina este o bază tare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii compuși sunt lipide cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "cutină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "steroizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histidină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosfolipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerumen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre proteine este fals faptul că:",
+        "answers":  [
+                        {
+                            "text":  "sinteza de proteine unice este făcută de variate celule ale corpului care adăpostesc la nivelul nucleului lor informații sub forma codului genetic din ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc și extracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de material de suport și întărire",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii din structura proteinelor pot funcționa și ca sursă de energie pentru celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cantitate mică se întâlnesc și în oase, cartilaj, tendoane, ligamente",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unitatea acizilor nucleici este reprezentată de:",
+        "answers":  [
+                        {
+                            "text":  "glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleotid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compuși anorganici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "aciditatea soluției este dată de concentrația de protoni eliberați de un acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenul constituie cea mai importantă formă de depozitare a glucozei la nivel hepatic și în mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monozaharidele sunt formate din două unități moleculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "raportul dintre atomii de hidrogen și oxigen din glucide este de 2:1",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alcătuirea lactozei intră o moleculă de glucoză și una de galactoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

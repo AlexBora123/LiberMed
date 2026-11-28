@@ -1,0 +1,2220 @@
+﻿[
+    {
+        "question":  "Care dintre următoarele variante despre sistemul nervos central (SNC) este adevărată:",
+        "answers":  [
+                        {
+                            "text":  "SNC este compus din encefal și măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "SNC este compus doar din encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNC este alcătuit din receptorii aflați în organele de simț",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNC conține nervi motori si nervi senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNC este compus doar din măduva spinării",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul corect referitor la sistemul nervos periferic (SNP):",
+        "answers":  [
+                        {
+                            "text":  "SNP conține 12 perechi de nervi spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNP este compus din encefal și măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNP conține 31 perechi de nervi cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "SNP conține nervi motori și nervi senzoriali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "SNP servește drept centru de control al întregului organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul nervos periferic (SNP) este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "nervii senzoriali aduc mesajele provenite de la receptorii organismului spre SNC",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține nervii motori sau aferenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține nervii senzoriali sau eferenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este compus din encefal și măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii motori aduc mesajele provenite de la receptorii organismului spre SNC",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Porțiunile motorii ale sistemului nervos periferic (SNP) cuprind:",
+        "answers":  [
+                        {
+                            "text":  "componenta somatică ce controlează mușchii involuntari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta somatică ce controlează glandele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta somatică ce controlează mușchii scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta autonomă ce controlează mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta somatică ce controlează mușchii netezi și mușchiul cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la celulele gliale este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "astrocitele formează teaca de mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oligodendrocitele contribuie la formarea barierei hematoencefalice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai poartă și numele generic de nevroglii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oligodendrocitele au formă stelată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primesc și transmit semnale biochimice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul corect referitor la neuroni:",
+        "answers":  [
+                        {
+                            "text":  "corpul celular reprezintă un foarte mare procent din volumul total al celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interneuronii se găsesc atât în sistemul nervos central cât și în sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzoriali transmit mesajele sistemului nervos central către mușchi, inimă și glande",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii motori transmit informația dinspre receptor înspre sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii motori transmit mesajele sistemului nervos central către mușchi, inimă și glande",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii bipolari:",
+        "answers":  [
+                        {
+                            "text":  "au o dendrită și numeroși axoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o singură prelungire, care se divide pentru a forma o dendrită și un axon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "majoritatea neuronilor senzoriali sunt bipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un axon și numeroase dendrite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizați în retină, urechea internă și mucoasa olfactivă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Teaca de mielină:",
+        "answers":  [
+                        {
+                            "text":  "este sintetizată de oligodendrocite în sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată de celulele Schwann în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o parte internă numită neurilemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește la nivelul nodurilor lui Ranvier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sintetizată de oligodendrocite în sistemul nervos periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul corect referitor la structura nervilor:",
+        "answers":  [
+                        {
+                            "text":  "un nerv este format din mai multe fascicule de axoni și/sau dendrite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul este învelit la exterior de un țesut conjunctiv fibros numit perinerv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perinervul solidarizează fasciculele între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare fascicul nervos este înconjurat de o teacă numită epinerv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurile celulare ale neuronilor sunt grupate în structuri numite nervi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la actul reflex este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "exemplul tipic este reflexul rotulian, în care apare extensia gambei la percutarea ligamentului patelar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exemplul tipic este reflexul de retragere, în care apare extensia gambei la percutarea ligamentului patelar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în reflexul rotulian, retragerea degetului este determinată de contracția mușchilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un exemplu complex de activitate nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exemplul tipic este reflexul rotulian, în care un deget atins de un stimul dureros este retras imediat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante legate de componentele arcului reflex este corectă:",
+        "answers":  [
+                        {
+                            "text":  "neuronul senzorial transmite impulsul nervos de la encefal către un efector",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronul motor transmite impulsuri nervoase de la receptor către encefal sau măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorul răspunde la stimularea provenită de la neuronul motor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectorul răspunde la stimularea provenită de la neuronul motor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronul motor servește drept centru de procesare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la impulsul nervos este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "deseori, activitatea nervoasă este inițiată prin stimularea unui receptor de la suprafața corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un neuron în repaus transmite impulsuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare ca urmare a menținerii distribuției ionilor în celula nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsul nervos se transmite mai rapid de-a lungul dendritelor demielinizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mesajul neuronal este transmis spre SNC prin intermediul unui neuron motor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorul enunț despre potențialul de repaus este corect:",
+        "answers":  [
+                        {
+                            "text":  "un neuron în repaus nu este polarizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "într-un neuron în repaus, citoplasma din interior este electropozitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "potențialul de repaus reprezintă un dezechilibru între sarcinile electrice aflate de o parte și de alta a membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "într-un neuron în repaus, potențialul de repaus este de aproximativ 30 de milivoli (mV)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "într-un neuron în repaus, suprafața externă a membranei celulare are o încărcătură electrică negativă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorul enunț despre pompa de sodiu-potasiu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "funcționează împotriva gradientului de concentrație al ionilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "introduce în celulă câte trei ioni de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "introduce în celulă câte trei ioni de sodiu și câte doi ioni de potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcționează în sensul gradientului de concentrație al ionilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă câte doi ioni de potasiu în afara celulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acetilcolină se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "este eliberată de către neuronii simpatici pentru a declanșa reacția \"fight or flight\"",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată de către neuronii ce inervează mușchii scheletici la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi implicată în funcții mentale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă diverși neuroni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte legate de sistemul nervos:",
+        "answers":  [
+                        {
+                            "text":  "sistemul nervos periferic este compus din encefal și măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos central este compus din encefal și măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul nervos central servește drept centru de control al întregului organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul nervos central conține două tipuri de nervi, motori și senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos periferic conține 12 perechi de nervi cranieni și 31 perechi de nervi spinali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul nervos periferic sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "nervii senzoriali se mai numesc și aferenți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii senzoriali transmit mesajele de la sistemul nervos central către mușchi sau către alte organe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii senzoriali aduc mesajele provenite de la receptorii organismului spre sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii senzoriali se mai numesc și eferenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține două tipuri de nervi, motori și senzoriali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele enunțuri legate de porțiunile motorii ale sistemului nervos periferic sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "componenta autonomă controlează glandele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta autonomă controlează mușchii netezi și mușchiul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta autonomă controlează mușchii scheletici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta autonomă controlează mușchii involuntari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt subîmpărțite în componentă somatică și componentă autonomă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Componenta autonomă a sistemului nervos periferic:",
+        "answers":  [
+                        {
+                            "text":  "prezintă două tipuri de nervi motori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă nervii parasimpatici ce asigură o stare relaxată organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă nervii simpatici ce determină reacții la situații de stres",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă un singur tip de nervi motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă nervii simpatici ce stimulează digestia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile corecte despre celulele gliale sunt:",
+        "answers":  [
+                        {
+                            "text":  "au funcție de suport",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în sistemul nervos sunt în număr de aproximativ 10 ori mai mic decât neuronii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai poartă și numele generic de nevroglii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primesc și transmit semnale biochimice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în sistemul nervos sunt în număr de aproximativ 10 ori mai mare decât neuronii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile corecte despre astrocite sunt:",
+        "answers":  [
+                        {
+                            "text":  "fagocitează microorganismele care invadează țesutul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la formarea barierei hematoencefalice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajută la izolarea țesutului nervos lezat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au formă stelată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contribuie la sinteza tecii de mielină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre teaca de mielină se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "este sintetizată de celulele Schwann în sistemul nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată de oligodendrocite în sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată de celulele Schwann în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă prelungirile neuronilor din sistemul nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată de oligodendrocite în sistemul nervos periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile adevărate despre neuroni sunt:",
+        "answers":  [
+                        {
+                            "text":  "din punct de vedere funcțional, sunt neuroni senzoriali, motori și interneuroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din punct de vedere structural, sunt multipolari, bipolari și pseudounipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din punct de vedere funcțional, sunt multipolari, bipolari și pseudounipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din punct de vedere structural, sunt neuroni senzoriali, motori și interneuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule specializate în recepționarea și transmiterea informației în sistemul nervos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la neuroni, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "interneuronii se găsesc numai în sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzoriali transmit mesajele de la sistemul nervos central către mușchi, inimă și glande",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzoriali transmit informația dinspre receptori înspre sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "interneuronii se găsesc numai în sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii senzoriali se mai numesc și eferenți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri legate de structura neuronilor sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "pot fi multipolari, bipolari și pseudounipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "majoritatea neuronilor senzoriali sunt multipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii bipolari au un axon și o singură dendrită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii pseudounipolari au o singură prelungire, care se divide pentru a forma o dendrită și un axon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii multipolari prezintă numeroase dendrite și un singur axon",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte legate de funcțiile neuronilor:",
+        "answers":  [
+                        {
+                            "text":  "neuronii senzoriali transmit mesajele de la sistemul nervos central către mușchi, inimă și glande",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interneuronii conectează neuronii senzoriali cu cei motori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii motori transmit informația dinspre receptori înspre sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii senzoriali sunt aferenți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii motori sunt aferenți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile adevărate despre corpul celular al neuronilor:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă un foarte mare procent din volumul total al celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă prelungiri ramificate numite dendrite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține nucleul celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține mitocondrii, aparat Golgi și lizozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă doar un mic procent din volumul total al celulei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele variante despre teaca de mielină sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "fibrele mielinice conduc rapid impulsurile nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mielina este o substanță lipidică de culoare albă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele amielinice conduc rapid impulsurile nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "teaca de mielină izolează axonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mielina este o substanță glucidică de culoare galbenă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la teaca de mielină este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "mielina este răspunzătoare pentru culoarea substanței albe din encefal și măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "partea internă a tecii de mielină se numește neurilemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deteriorarea mielinei în sistemul nervos central poate da naștere unei afecțiuni denumită scleroză multiplă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mielina este răspunzătoare pentru culoarea substanței cenușii din encefal și măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonii prezintă mielină la nivelul nodurilor lui Ranvier",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ceea ce privește structura nervilor este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "fiecare fascicul nervos este înconjurat de o teacă numită perinerv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare fascicul nervos este înconjurat de o teacă numită epinerv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul este învelit la exterior de un țesut conjunctiv fibros numit perinerv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul este învelit la exterior de un țesut conjunctiv fibros numit epinerv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un nerv este format din mai multe fascicule de axoni și/sau dendrite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În ceea ce privește fiziologia nervilor este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "recepția presupune captarea informațiilor din mediul înconjurător",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cursul transmiterii este determinată reacția potrivită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principalii efectori din organism sunt mușchii și glandele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "recepția presupune transmiterea impulsului nervos către efectori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cursul integrării, informația este livrată sistemului nervos central de către neuronii senzoriali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Produc impulsuri nervoase pentru a transmite informații:",
+        "answers":  [
+                        {
+                            "text":  "interneuronii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii senzoriali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii motori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte referitoare la activitatea nervoasă:",
+        "answers":  [
+                        {
+                            "text":  "neuronii care produc impulsuri nervoase sunt organizați în circuite neuronale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "actul reflex are ca bază anatomică arcul reflex",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "joncțiunea dintre doi neuroni alăturați se numește sinapsă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "într-un circuit neuronal, axonul unui neuron se termină în apropierea dendritei următorului neuron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arcul reflex are ca bază anatomică actul reflex",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la circuitul neuronal este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "într-un circuit neuronal, axonul unui neuron se termină în apropierea dendritei următorului neuron, fără a o atinge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "joncțiunea dintre doi neuroni alăturați se numește sinapsă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doar neuronii senzoriali pot produce impulsuri nervoase pentru a transmite informații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "într-un circuit neuronal, axonul unui neuron se termină în apropierea dendritei următorului neuron, atingând o mare suprafață din aceasta",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar neuronii motori pot produce impulsuri nervoase pentru a transmite informații",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre arcul reflex se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "are în componență doar neuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are ca bază anatomică actul reflex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are în componență doar receptori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă baza anatomică a actului reflex",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în componență receptori, neuroni și efectori",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre actul reflex se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "este un exemplu simplu de activitate nervoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca bază anatomică arcul reflex",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un exemplu de act reflex este reflexul rotulian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un exemplu complex de activitate nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un exemplu de act reflex este reflexul de retragere",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reflexul rotulian se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "presupune retragerea unui deget atins de un stimul dureros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un exemplu tipic de act reflex",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un exemplu simplu de activitate nervoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește și reflex de retragere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune extensia gambei la percutarea ligamentului patelar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile adevărate despre reflexul de retragere:",
+        "answers":  [
+                        {
+                            "text":  "se mai numește și reflex rotulian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune retragerea unui deget atins de un stimul dureros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "va determina retragerea degetului în urma unei contracții musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupune extensia gambei la percutarea ligamentului patelar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un exemplu tipic de act reflex",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la componentele unui arc reflex este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "efectorul produce acțiunea reflexă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronul motor transmite impulsul nervos de la encefal sau măduva spinării către un efector",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "efectorul răspunde la stimularea provenită de la neuronul motor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "interneuronul servește drept centru de procesare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorul transmite impulsul nervos de la encefal sau măduva spinării către un efector",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre un neuron în repaus se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "nu transmite impulsuri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este polarizat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă suprafața externă a membranei celulare încărcată electric pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă suprafața externă a membranei celulare încărcată electric negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmite continuu impulsuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la neuroni în repaus este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "prezintă suprafața externă a membranei celulare încărcată electric negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoplasma din interior este electronegativă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt polarizați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "citoplasma din interior este electropozitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă suprafața externă a membranei celulare încărcată electric pozitiv",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre potențialul de repaus sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este rezultatul unui exces de ioni pozitivi în exteriorul membranei celulare comparativ cu interiorul acesteia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o valoare de aproximativ -70 milivolți într-un neuron în repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este rezultatul unui exces de ioni pozitivi în interiorul membranei celulare comparativ cu exteriorul acesteia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o valoare de aproximativ 30 milivoli într-un neuron în repaus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un dezechilibru între sarcinile electrice aflate de o parte și de alta a membranei celulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre pompa de sodiu-potasiu se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "introduce în celulă câte doi ioni de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă câte trei ioni de sodiu în afara celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este foarte eficientă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "introduce în celulă câte doi ioni de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă câte trei ioni de potasiu în afara celulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la pompa de sodiu-potasiu este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "introduce în celulă câte doi ioni de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționează în sensul gradientului de concentrație al ionilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă câte trei ioni de sodiu în afara celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționează împotriva gradientului de concentrație al ionilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă câte trei ioni de potasiu în afara celulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la potențialul de acțiune este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "la generarea lui, un stimul modifică potențialul de repaus prin deschiderea canalelor de potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în faza de repolarizare, canalele de sodiu se deschid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la generarea lui, un stimul modifică potențialul de repaus prin deschiderea canalelor de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un impuls nervos se numește potențial de acțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o undă de depolarizare se propagă ca o reacție în lanț",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante referitoare la teaca de mielină sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "este sintetizată de către oligodendrocite în sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite o transmitere mai rapidă a impulsului nervos de-a lungul dendritelor demielinizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacțiile reflexe necesită neuroni mielici în sistemul nervos periferic pentru o viteză de reacție mai mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată de către celulele Schwann în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite o transmitere mai rapidă a impulsului nervos de-a lungul dendritelor mielinizate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre conducerea saltatorie se poate spune că:",
+        "answers":  {
+
+                    }
+    },
+    {
+        "question":  "Despre sinapsă se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă joncțiunea dintre doi neuroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinapsa dintre un neuron și o celulă musculară poartă numele de placă motorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spațiul din interiorul sinapsei se numește fantă sinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spațiul din interiorul sinapsei se numește placă motorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă joncțiunea dintre un neuron și un efector",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neurotransmițători se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "sunt sintetizați ocazional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajung prin exocitoză în fanta sinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc în butonii terminali ai axonilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sintetizați continuu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajung prin endocitoză în fanta sinaptică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la neurotransmițători este adevărat că:",
+        "answers":  {
+
+                    }
+    },
+    {
+        "question":  "Enunțurile adevărate despre acetilcolină sunt:",
+        "answers":  [
+                        {
+                            "text":  "este eliberată de unii neuroni din componenta vegetativă a sistemului nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este unul dintre cei mai cunoscuți neurotransmițători",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliberată de unii neuroni din encefal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți care dintre următoarele enunțuri referitoare la neurotransmițători sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "serotonina face parte dintr-o clasă de substanțe organice numite catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolina face parte dintr-o clasă de substanțe organice numite catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina este eliberată de către neuronii simpatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "noradrenalina face parte dintr-o clasă de substanțe organice numite catecolamine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolina este eliberată de unii neuroni din encefal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte între neurotransmițători și zonele din sistemul nervos unde sunt produși:",
+        "answers":  [
+                        {
+                            "text":  "dopamina - măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicina - măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "noradrenalina - sistem nervos simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolina - sistem nervos somatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "serotonina - sistem nervos simpatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre noradrenalină enunțurile adevărate sunt:",
+        "answers":  [
+                        {
+                            "text":  "este eliberată la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după ce se leagă de receptori, este descompusă de o enzimă denumită colinesterază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată de către neuronii simpatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "declanșează reacția \"fight or flight\"",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliberată la nivelul măduvei spinării în cea mai mare parte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fac parte din clasa catecolaminelor:",
+        "answers":  [
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acetilcolină se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "este eliberată de către axonii neuronilor postganglionari simpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte dintr-o clasă de substanțe organice denumite catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează reacția \"fight or flight\"",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după ce se leagă de receptori, este descompusă de o enzimă denumită colinesterază",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre serotonină se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "face parte dintr-o clasă de substanțe organice denumite catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberată la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după ce se leagă de receptori, este descompusă de o enzimă denumită colinesterază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi implicată în funcții mentale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neurotransmițători se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "glutamatul este produs în special în cortexul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după ce difuzează în fanta sinaptică, se leagă de receptorii aflați pe membrana postsinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicina este produsă mai ales în cortexul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicina este produsă mai ales în măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glutamatul este produs în special în măduva spinării",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile adevărate referitoare la rolurile acetilcolinei sunt:",
+        "answers":  [
+                        {
+                            "text":  "crește ritmul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excită mușchii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încetinește ritmul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmite diverse semnale în sistemul nervos vegetativ și în encefal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți variantele corecte referitoare la rolurile neurotransmițătorilor:",
+        "answers":  [
+                        {
+                            "text":  "acetilcolina crește ritmul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamina este implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamina este implicată în controlul unor funcții motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "serotonina poate fi implicată în reglarea somnului și a stării de veghe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolina excită mușchii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă din variantele de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "glicină / măduva spinării / acțiune inhibitoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "noradrenalină / sistem nervos somatic / reglează activitatea viscerelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamină / encefal / controlul unor funcții senzoriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonină / encefal / ritmul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolină / sistem nervos simpatic / încetinește ritmul cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oligodendrocite este adevărat următorul enunț:",
+        "answers":  [
+                        {
+                            "text":  "au rol fagocitar principal în țesutul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la formarea barierei hematoencefalice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează teaca de mielină în sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt neuroni multipolari cu rol de integrare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează teaca de mielină în sistemul nervos periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Potențialul de repaus al membranei neuronale se datorează în principal:",
+        "answers":  [
+                        {
+                            "text":  "activării receptorilor postsinaptici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschiderii canalelor voltaj-dependente de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziei ionilor de sodiu către interiorul celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permeabilității crescute pentru ionii de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deschiderii canalelor voltaj-dependente de calciu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre teaca de mielină se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "crește viteza de conducere a impulsului nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se întâlnește doar în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezentă la nivelul tuturor neuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este caracteristică exclusiv corpului neuronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată exclusiv din citoplasmă neuronală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cadrul sinapsei chimice, eliberarea neurotransmițătorului este determinată de:",
+        "answers":  [
+                        {
+                            "text":  "intrarea ionilor de calciu în terminația presinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intrarea ionilor de potasiu în butonul terminal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activarea pompei sodiu–potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschiderea canalelor ligand-dependente postsinaptice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ieșirea ionilor de sodiu din terminația presinaptică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre astrocite se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "produc impulsuri nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule secretoare de neurotransmițători în fanta sinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează mielina în sistemul nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule excitabile electric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la menținerea homeostaziei mediului extracelular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Conducerea saltatorie a impulsului nervos are loc:",
+        "answers":  [
+                        {
+                            "text":  "în fibrele nervoase mielinizate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în fibrele nervoase amielinice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul dendritelor neuronale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul sinapselor electrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exclusiv la nivelul corpului neuronal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neurotransmițători se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "pot avea efect excitator sau inhibitor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt produși doar de celulele gliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu sunt depozitați în vezicule sinaptice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează numai la nivel postsinaptic excitator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt eliberați exclusiv prin transport activ",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Depolarizarea membranei neuronale în timpul potențialului de acțiune este determinată de:",
+        "answers":  {
+
+                    }
+    },
+    {
+        "question":  "Despre neuron se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "toți neuronii sunt mielinizați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul celular conține substanță Nissl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axonul poate fi unic și lung",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă excitabilitate și conductibilitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dendritele conduc impulsul către corpul celular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile corecte despre celulele Schwann sunt:",
+        "answers":  [
+                        {
+                            "text":  "formează mielina în sistemul nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot mieliniza mai multe segmente axonale simultan",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente exclusiv în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la regenerarea fibrelor nervoase periferice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "învelesc un singur segment al unui axon",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte referitoare la astrocite:",
+        "answers":  [
+                        {
+                            "text":  "participă la formarea barierei hematoencefalice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează mielina în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc potențiale de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează concentrația ionilor din mediul extracelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contribuie la nutriția neuronilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre microglie se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "formează teaca de mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicată în procese inflamatorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la răspunsul imun local",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă macrofagele sistemului nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol fagocitar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante referitoare la potențialul de repaus sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este determinat de distribuția inegală a ionilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are valoare aproximativă de -70 mV",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este pozitiv la interior față de exterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depinde de permeabilitatea crescută pentru potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este menținut prin activitatea pompei sodiu–potasiu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul depolarizării membranei neuronale:",
+        "answers":  [
+                        {
+                            "text":  "cresc influxurile de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "potențialul devine mai negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se deschid canale voltaj-dependente de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc inversarea polarității membranei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se închid canalele de potasiu voltaj-dependente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul repolarizării membranei neuronale:",
+        "answers":  [
+                        {
+                            "text":  "cresc efluxurile de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid canale voltaj-dependente de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "potențialul revine către valoarea de repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc intrarea masivă de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana devine temporar hiperpolarizată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Conducerea impulsului nervos este influențată de:",
+        "answers":  [
+                        {
+                            "text":  "prezența tecii de mielină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "temperatura mediului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lungimea dendritelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diametrul fibrei nervoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezistența membranei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile corecte despre conducerea saltatorie sunt:",
+        "answers":  [
+                        {
+                            "text":  "are loc la nivelul nodurilor Ranvier",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupune propagarea continuă a depolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește viteza de conducere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reduce consumul energetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este specifică fibrelor mielinizate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante referitoare la sinapsa chimică sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "poate fi excitatorie sau inhibitorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupune contact direct citoplasmatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "implică eliberarea de neurotransmițători",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă unidirecționalitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are fanta sinaptică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În cadrul sinapsei chimice:",
+        "answers":  [
+                        {
+                            "text":  "există întârziere sinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmiterea este mai rapidă decât în sinapsa electrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana presinaptică conține vezicule sinaptice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "influxul de calciu determină exocitoza neurotransmițătorilor din vezicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neurotransmițătorul se leagă de receptori postsinaptici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Enunțurile corecte despre sinapsa electrică sunt:",
+        "answers":  [
+                        {
+                            "text":  "prezintă întârziere sinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă joncțiuni gap",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite transmiterea bidirecțională",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "implică eliberare de neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mai rapidă decât sinapsa chimică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neurotransmițători se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "sunt eliberați prin exocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi inactivați prin recaptare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt depozitați în vezicule sinaptice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au exclusiv efect excitator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt produși doar de celulele gliale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acetilcolină sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "acționează numai la nivel muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un neurotransmițător",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate avea efect excitator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este degradată de acetilcolinesterază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este produsă exclusiv de celulele gliale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre nodurile Ranvier sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "prezintă densitate crescută de canale voltaj-dependente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi localizate pe dendrite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă întreruperi ale tecii de mielină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contribuie la conducerea saltatorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente în fibrele amielinice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte referitoare la fibrele nervoase mielinizate:",
+        "answers":  [
+                        {
+                            "text":  "sunt prezente exclusiv în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au teaca formată din celule gliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conduc mai rapid impulsul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă noduri Ranvier",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu pot transmite potențial de acțiune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante despre sistemul nervos central sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "include măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include encefalul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include ganglionii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include nervii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține substanță albă și cenușie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul nervos periferic se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "include ganglionii nervoși",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format exclusiv din neuroni mielinizați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include encefalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face legătura între sistemul nervos central și organe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include nervii cranieni și spinali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante despre dendrite sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "sunt prelungiri scurte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conduc impulsul către corpul celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă segmentul inițial al axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi numeroase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt întotdeauna mielinizate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre axon putem spune că:",
+        "answers":  [
+                        {
+                            "text":  "poate avea lungime mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este întotdeauna amielinic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este unic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se termină prin butoni terminali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține substanță Nissl",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele enunțuri referitoare la hiperpolarizare sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă potențialul de repaus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este determinată de efluxul prelungit de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "potențialul devine mai negativ decât valoarea de repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "urmează repolarizării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește excitabilitatea membranei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre excitabilitate se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "depinde de proprietățile membranei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă capacitatea de a răspunde la stimuli",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stă la baza generării potențialului de acțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este identică cu conductibilitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezentă exclusiv în sistemul nervos central",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

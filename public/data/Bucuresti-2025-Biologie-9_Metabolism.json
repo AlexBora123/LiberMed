@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Sunt adevărate afirmațiile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "anabolismul se face cu consum de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în eforturi mari predomină catabolismul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în perioadele de convalescență predomină catabolismul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anabolismul și catabolismul se află în echilibru dinamic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolismul predomină la vârste tinere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la metabolismul glucidic este fals:",
+        "answers":  [
+                        {
+                            "text":  "glucoza este principala sursă de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cea mai mare parte din fructoză e transformată în glucoză în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoza poate fi stocată sub formă de maltoză la nivel hepatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "galactoza e absorbită în totalitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenul este un polimer al glucozei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la glicoliză nu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "are loc în 15 etape succesive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul piruvic se transformă în acetil-coenzima A în prezența oxigenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în urma glicolizei rezultă cantități relativ mari de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se desfășoară în mitocondrie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultatul net al glicolizei anaerobe este de 2 molecule de ATP",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "în lipsa ADP, glicoliza continuă până când întreg procesul glicolitic a fost încheiat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eficiența transferului de energie prin catabolismul unui mol de glucoză este de 66%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul fosforilării oxidative se obțin 34 de molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliza presupune desfacerea glucozei în 2 molecule de acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxidarea hidrogenului se face prin fosforilare oxidativă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Precizați afirmația falsă despre glicoliza anaerobă:",
+        "answers":  [
+                        {
+                            "text":  "acidul lactic difuzează în afara celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are un randament de 3%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e salvatoare pentru organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când oxigenul e indisponibil, din glucoză se eliberează cantități mari de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cantități mari de acid piruvic se transformă în acid lactic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu se poate obține energie din glucoză prin:",
+        "answers":  [
+                        {
+                            "text":  "absența de oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după epuizarea ADP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calea pentozo-fosfaților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliza aerobă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliza anaerobă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre gluconeogeneză nu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "se realizează ca urmare a aportului insuficient de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare când scade glicemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune transformarea acizilor grași și a aminoacizilor în glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e predominantă în sedentarism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași necesari acesteia provin din scindarea lipidelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "glucidele intră în structura membranelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzimele pot fi de natură glucidică și proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din degradarea glucidelor se obțin produși reziduali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenul e mobilizat în condiții de solicitare fizică de scurtă durată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rolul energetic al glucidelor e primordial în organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la metabolismul proteic este fals:",
+        "answers":  [
+                        {
+                            "text":  "concentrația plasmatică normală a aminoacizilor este 35–65 mg/dL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii vor traversa membranele prin transport activ și difuziune facilitată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii nu participă la reacții metabolice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii se pot forma din precursori glucidici și lipidici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii provin din aportul alimentar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu stimulează sinteza proteică:",
+        "answers":  [
+                        {
+                            "text":  "testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la rolurile proteinelor în organism:",
+        "answers":  [
+                        {
+                            "text":  "degradarea proteinelor se face după folosirea rezervelor de glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arderea unui gram de proteine eliberează 9,3 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deseori se folosesc ca sursă de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu intră în structura țesutului osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă diferite substanțe prin sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la valoarea metabolismului bazal e falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "este 40 kcal/m\u003csup\u003e2\u003c/sup\u003e/oră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este 1 kcal/m\u003csup\u003e2\u003c/sup\u003e/oră",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se calculează în funcție de greutate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se calculează în funcție de suprafața corporală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "variază în funcție de condițiile climaterice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre coeficientul respirator e adevărat:",
+        "answers":  [
+                        {
+                            "text":  "se calculează referitor la oxidarea de principii alimentare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "e raportul dintre CO\u003csub\u003e2\u003c/sub\u003e eliberat și CO\u003csub\u003e2\u003c/sub\u003e consumat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru un gram de glucoză este 1,5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e raportul dintre O\u003csub\u003e2\u003c/sub\u003e eliberat și CO\u003csub\u003e2\u003c/sub\u003e consumat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru un mol de alanină e 0,83",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la rolurile lipidelor este fals:",
+        "answers":  [
+                        {
+                            "text":  "degradarea unui gram de lipide eliberează 9,3 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un precursor al unor hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lecitina nu intră în constituția membranelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele fosfolipide intervin în prima fază a procesului de coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă cel mai mare rezervor de energie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la inaniție nu este adevărată afirmația:",
+        "answers":  [
+                        {
+                            "text":  "proteinele au 3 faze de depleție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot apărea semne directe și indirecte ale carențelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primele depozite golite sunt cele lipidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depleția proteinelor se face rapid, lent și apoi din nou rapid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în orice etapă a inanitiei apar modificări metabolice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt adevărate despre glicoliză, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "glicoliza prezintă 10 trepte de reacții chimice succesive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu face parte din procesele met. intermediar al glucidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă desfacerea a două molecule de glucoză pentru a obține o moleculă de acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu poate avea loc anaerob",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cele două molecule de acid piruvic obținute prin glicoliză pot fi transformate în acetil-CoA în prezența O\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ADP este fals:",
+        "answers":  [
+                        {
+                            "text":  "are rol atât în controlul glicolizei, cât și al oxidării glucozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la reacția 2ADP \u003c-\u003e ATP + AMP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este necesar în diferite etape pentru obținerea ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absența acestuia nu duce la stoparea degradării moleculei de glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la reacția PC + ADP \u003c-\u003e creatină + ATP",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rolul glucidelor în organism nu sunt false, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "glicogenul constituie o rezervă energetică de aproximativ 3000 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rolul energetic este primordial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenul este depozitat în special în ficat și în mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucidele sunt degradate rapid, fără obținerea de produși reziduali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol funcțional (anumite structuri glucidice intră în alcătuirea unor țesuturi/membrane celulare)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărată afirmația:",
+        "answers":  [
+                        {
+                            "text":  "glucagonul stimulează glicoliza și gluconeogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valorile normale ale glicemiei se situează între 65–110 mg/100 mL de plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina scade glicemia prin facilitarea pătrunderii și utilizării ei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni determină mobilizarea lentă a grăsimilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii glucocorticoizi au efecte lipogenetice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre acizii grași:",
+        "answers":  [
+                        {
+                            "text":  "pătrund în celula nervoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc în cantitate mică în plasmă (acizi grași liberi)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi utilizați pentru resinteza unor compuși lipidici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina și noradrenalina determină mobilizarea acestora",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel celular pot trece printr-o secvență de reacții chimice de \u0026beta;-oxidare cu eliberare de energie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt vitamine liposolubile:",
+        "answers":  [
+                        {
+                            "text":  "calciferol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "riboflavina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filochinona",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul ascorbic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre rolurile retinolului nu se numără:",
+        "answers":  [
+                        {
+                            "text":  "funcționarea epiteliilor de acoperire",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "funcționarea sistemului nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "imunitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "centrii nervoși din partea inferioară a trunchiului cerebral controlează mișcările propriu-zise din timpul alimentației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apetitul este dorința de alimente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în inaniție, primele depozite golite în câteva ore sunt cele glucidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrii foamei și sațietății se găsesc în hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fosfocreatină sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "legătura macroergică de la nivelul său înmagazinează 13 kcal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate transfera energie prin schimb cu ATP-ul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu poate acționa ca agent de legătură pentru transferul de energie între principiile alimentare și sistemele funcționale celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este de câteva ori mai abundentă decât ATP-ul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre proteine sunt false afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "cortizolul favorizează predominanța proceselor catabolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii estrogeni stimulează procesele de sinteză a proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproape un sfert din masa corporală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația normală a aminoacizilor este de 35–65 mg/100 mL sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre ATP:",
+        "answers":  [
+                        {
+                            "text":  "cantitatea sa de energie liberă este 12000 calorii/mol în condiții fiziologice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "obținerea sa se datorează utilizării glucidelor, lipidelor și proteinelor de către celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are două legături fosfat macroergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai abundent depozit de legături fosfat macroergice din celulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre lipide:",
+        "answers":  [
+                        {
+                            "text":  "lipidele reprezintă primul depozit ce se consumă în câteva ore în caz de inaniție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele fosfolipide intervin în a doua fază a procesului de coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipidele intră în constituția tuturor sistemelor de citomembrane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele reprezintă o rezervă energetică de aproximativ 50000 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt vitamine ce au ca sursă microflora intestinală:",
+        "answers":  [
+                        {
+                            "text":  "filochinona",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "riboflavina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piridoxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre rolurile vitaminei PP nu se numără:",
+        "answers":  [
+                        {
+                            "text":  "funcționarea sistemului nervos periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționarea SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "respirație tisulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "circulație periferică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt false despre coeficientul respirator, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este raportul dintre CO\u003csub\u003e2\u003c/sub\u003e eliberat și cel consumat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este raportul dintre CO\u003csub\u003e2\u003c/sub\u003e eliberat și O\u003csub\u003e2\u003c/sub\u003e consumat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are valoarea 1 pentru glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru aminoacidul alanină are valoarea 0,83",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Avitaminoza de vitamină C se caracterizează prin următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "friabilitate osoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemoragii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tulburări respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tulburări de creștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate reacțiile:",
+        "answers":  [
+                        {
+                            "text":  "PC + ADP \u003c-\u003e creatină + ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2ATP \u003c-\u003e ADP + AMP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2ADP \u003c-\u003e ATP + AMP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "PC + ATP \u003c-\u003e creatinină + ADP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolismul intermediar al proteinelor nu sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "aminoacizii traversează membrana celulară prin transport activ sau difuziune facilitată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația normală a aminoacizilor este de 35–65 mg/100 mL plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele reprezintă aproape un sfert din masa corporală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în procesul sintezei de proteine se utilizează și aminoacizi rezultați din procesele de catabolism ale proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mecanismele de reglare a metabolismului intermediar lipidic sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "insulina scade lipoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul somatotrop are efecte lipogenetice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina și noradrenalina determină degradarea trigliceridelor și mobilizarea acizilor grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii glucocorticoizi au efecte lipolitice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre rolul proteinelor în organism sunt false afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "rol energetic: arderea 1 g proteină furnizează 4,1 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rol funcțional: proteinele reprezintă scheletul pe care are loc constituirea ultrastructurii celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele intră în alcătuirea macrostructurilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradarea proteinelor pentru a acoperi consumul energetic se poate face și în afara cazurilor extreme",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt vitamine hidrosolubile:",
+        "answers":  [
+                        {
+                            "text":  "cobalamină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piridoxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nicotinamidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "riboflavină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu sunt adevărate despre metabolismul bazal, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "rata metabolismului bazal se determină prin calorimetrie directă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea activității celulare determină și creșterea ratei metabolice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valoarea metabolismului bazal poate fi exprimată în funcție de greutate (1 cal/kg/oră)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rata metabolismului bazal reprezintă cheltuieli energetice fixe ale unui organism pentru întreținerea funcțiilor vitale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "degradarea 1 g de lipide eliberează 4,1 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele nu reprezintă principalul rezervor energetic din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele dintre substanțele lipidice reprezintă precursori ai unor hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele fosfolipide intervin în prima fază a procesului de coagulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt componente ale căii glicolizei anaerobe:",
+        "answers":  [
+                        {
+                            "text":  "acid piruvic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetil-CoA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid lactic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Valorile metabolismului bazal sunt mai ridicate:",
+        "answers":  [
+                        {
+                            "text":  "la persoane ce au o activitate fizică susținută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la persoane de sex masculin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la vârstnici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la persoanele cu hipotiroidism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Compoziția aproximativă a dietei unei persoane este alcătuită din:",
+        "answers":  [
+                        {
+                            "text":  "50% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "35% glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "15% lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele, glucidele și proteinele se consumă în proporții egale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "O boală ce se manifestă prin tulburări senzo-motorii de tip polinevritic, tulburări cardiace și respiratorii este cauzată de avitaminoza vitaminei:",
+        "answers":  [
+                        {
+                            "text":  "B12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B1",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Necesarul zilnic de vitamină E pentru un adolescent este de:",
+        "answers":  [
+                        {
+                            "text":  "0,025 g",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1,8 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,0025 mg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Anemia este consecința avitaminozei:",
+        "answers":  [
+                        {
+                            "text":  "vitaminei B12",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cobalaminei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitaminei C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitaminei antiscorbutice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sterilitatea este consecința avitaminozei:",
+        "answers":  [
+                        {
+                            "text":  "vitaminei K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "riboflavinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piridoxinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitaminei E",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele glucide ajung pe calea venei porte la ficat:",
+        "answers":  [
+                        {
+                            "text":  "galactoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "riboza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre depolimerizarea glicogenului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "procesul poartă numele de glicogenoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are loc în anaerobioză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este activată de glucagon și adrenalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "implică desfacerea moleculelor de glucoză pentru a forma acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt substanțe de natură proteică:",
+        "answers":  [
+                        {
+                            "text":  "oseina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipoproteinlipaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "condrina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Avitaminozele următoarelor vitamine au efect asupra sistemului osos:",
+        "answers":  [
+                        {
+                            "text":  "piridoxină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calciferol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tocoferol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acizii grași sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "rămân în cantitate mică în plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi utilizați pentru resinteza diferiților compuși lipidici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot trece printr-o secvență de reacții chimice de beta-oxidare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află în echilibru dinamic cu acizii grași din celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații nu sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "în timpul fosforilării oxidative se obțin 36 de molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eficiența transferului de energie prin catabolismul unui mol de glucoză este 66%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timpul glicolizei și a ciclului Krebs se sintetizează cantități foarte mici de ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cea mai mică parte a cantității de ATP furnizată de o moleculă de glucoză se va sintetiza în timpul fosforilării oxidative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii hormoni au efecte lipolitice:",
+        "answers":  [
+                        {
+                            "text":  "estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vitamine hidrosolubile ce au rol în metabolismul glucidic sunt:",
+        "answers":  [
+                        {
+                            "text":  "tiamina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cobalamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nicotinamida",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina antipelagroasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Rezultatul net per moleculă de glucoză la sfârșitul ciclului Krebs este de:",
+        "answers":  [
+                        {
+                            "text":  "2 molecule de ADP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 molecule de ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 molecule de acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 molecule de acetil-CoA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii hormoni stimulează sinteza proteinelor?",
+        "answers":  [
+                        {
+                            "text":  "cortizol (în mușchii scheletici)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "estrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Avitaminozele căror vitamine se manifestă la nivel cutanat?",
+        "answers":  [
+                        {
+                            "text":  "piridoxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tocoferol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "riboflavina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "sațietatea este senzația de împlinire a ingestiei de alimente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apetitul este dorința pentru un anumit tip de aliment",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foamea reprezintă dorința de alimente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "obezitatea apare printr-un aport excesiv de energie în comparație cu consumul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pelagra se manifestă prin:",
+        "answers":  [
+                        {
+                            "text":  "tulburări de vedere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dermatite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tulburări severe digestive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tulburări severe ale SNC",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Necesarul zilnic de vitamină B12 pentru un adolescent este de:",
+        "answers":  [
+                        {
+                            "text":  "15 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1,8 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1,5 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5 mg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Are efect strict anabolizant:",
+        "answers":  [
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

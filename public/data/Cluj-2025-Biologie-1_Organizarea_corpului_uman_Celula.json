@@ -1,0 +1,2752 @@
+﻿[
+    {
+        "question":  "Despre tegument se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "prezintă cartilaje, păr, unghii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține receptori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acoperă și protejează corpul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă glande sudoripare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din piele, păr, unghii, glande endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Principalele tipuri de țesuturi sunt:",
+        "answers":  [
+                        {
+                            "text":  "țesutul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutul cartilaginos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutul conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutul epitelial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura stomacului se întâlnesc următoarele tipuri de țesuturi:",
+        "answers":  [
+                        {
+                            "text":  "muscular striat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epitelial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epidermal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Integrarea activității întregului organism este realizată de:",
+        "answers":  [
+                        {
+                            "text":  "sistemul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul imunitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul circulator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre enunțurile următoare sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "în procesele de creștere a organismului este implicată reproducerea asexuată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cadrul catabolismului se consumă de obicei energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un organ este compus din două sau trei tipuri diferite de țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul digestiv este alcătuit din mai multe organe cu funcții complementare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conductibilitatea este caracteristică doar celulelor nervoase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la celulă:",
+        "answers":  [
+                        {
+                            "text":  "citoplasma celulei eucariote are consistență de gel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate celulele corpului uman conțin nucleu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele eucariote se divid mitotic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celula procariotă prezintă nucleu și organite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componentele principale ale celulei sunt memebrana celulară și nucleul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre celula musculară se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "cea striată scheletică, prezintă miofibrile alcătuite din sarcomere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o celulă procariotă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul inimii, prezintă mai mulți nuclei poziționați central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se contractă sub acțiunea unui stimul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă metabolism propriu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Dezechilibrul mediului intern poate să apară în următoarele condiții:",
+        "answers":  [
+                        {
+                            "text":  "aport scăzut de oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "durere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căldură excesivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "boală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aport optim de substanțe organice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrele superioare sunt în poziție anatomică dacă sunt:",
+        "answers":  [
+                        {
+                            "text":  "în adducție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cu policele spre exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe lângă corp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în abducție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cu palmele în pronație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri sunt situate în partea posterioară a corpului aflat în poziție anatomică?",
+        "answers":  [
+                        {
+                            "text":  "sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fața dorsală a mâinii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "patela (rotula)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coatele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scapula",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Inima se găsește:",
+        "answers":  [
+                        {
+                            "text":  "în raport anterior cu sternul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în raport inferior cu diafragmul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "posterior de coloana vertebrală, într-un plan coronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior față de diafragm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "medial față de plămâni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Plămânii sunt:",
+        "answers":  [
+                        {
+                            "text":  "înveliți de foița parietală a pleurei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasați în cavitatea pleurală a mediastinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "situați profund față de coaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "localizați superior față de diafragm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în raport medial cu inima",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "sistem respirator - îndepărtarea unor produși de degradare rezultați din metabolism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conductibilitate - propagarea unei unde de depolarizare de-a lungul unui neuron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "catabolism - consum de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistem digestiv - transport de substanțe în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reproducere sexuată - diviziunea unei celule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre funcțiile organismului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "excreția reprezintă procesul de eliminare a moleculelor absorbite digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reproducerea asexuată asigură dezvoltarea unui nou individ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul urinar cuprinde rinichii, vezica urinară și căile urinare asociate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcarea, rezultată din contracția celulelor musculare, poate fi voluntară sau involuntară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excitabilitatea reprezintă capacitatea organismului de a răspunde la stimuli interni sau externi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "receptorii detectează orice deviere de la valoarea normală a unui parametru al mediului intern al organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în poziție anatomică, policele este orientat medial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina se eliberează din pancreas în caz de hipoglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul parasagital împarte corpul în două părți simetrice, dreaptă și stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipsa de oxigen afectează homeostazia mediului intern",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre principalele tipuri de țesuturi sunt adevărate următoarele enunțuri:",
+        "answers":  [
+                        {
+                            "text":  "cel muscular este de un singur tip",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel conjunctiv intră în alcătuirea scheletului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cel epitelial intră în alcătuirea unui organ abdominal situat în cavitatea peritoneală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cel endocrin intră și în alcătuirea hipofizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel nervos intră în alcătuirea unor organe de simț",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemele de organe se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "sistemul circulator este format doar din inimă și vase sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul digestiv absoarbe toți componenții din hrana ingerată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul urinar se găsește în pelvis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprind organe cu aceeași funcție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul imunitar cuprinde limfocite, cu rol în apărarea organismului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cavitatea abdominală sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "conține toate segmentele intestinului subțire și gros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în regiunea ombilicală se găsesc ansele intestinului subțire",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în hipocondrul stâng se găsește ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde și organe retroperitoneale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este delimitată superior de diafragmă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrele superioare:",
+        "answers":  [
+                        {
+                            "text":  "sunt pereche și controlaterale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă carpienele situate proximal față de falange",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprind sternul, situat anterior față de inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă femurul, localizat proximal față de tibie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă ulna situată medial față de radius",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cavitățile principale ale corpului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "în subdiviziunea abdomino-pelviană, median, se găsesc regiunile: epigastrică, ombilicală și hipogastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subdiviziunea abdominală cuprinde 2 flancuri pereche",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subdiviziunea pelviană include și regiunile iliacă stângă, iliacă dreaptă și epigastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea anterioară a corpului este divizată de un mușchi neted, diafragma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea dorsală a corpului conține toate componentele sistemului nervos central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre planurile corpului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "un plan sagital este vertical și împarte întotdeauna corpul în 2 părți egale, dreaptă și stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul orizontal împarte corpul în 2 părți: cranială și caudală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul parasagital este paralel cu planul mediosagital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele 3 planuri importante ale corpului, sagital, frontal și coronal sunt perpendiculare unul pe celălalt",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul coronal împarte corpul într-o regiune superioară și una inferioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre homeostazie sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "fiziologic, se menține și în cazul variațiilor din mediul extern al organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru menținerea ei, crește secreția de insulină în caz de hipoglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este menținută prin sisteme de autoreglare, realizate și cu ajutorul hormonilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru menținerea ei, în hiperglicemie crește secreția de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este menținută prin feedback negativ, ce presupune creșterea permanentă a unui parametru al mediului intern al organismului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru organismul uman, alegeți enunțurile corecte privind planurile și raporturile anatomice:",
+        "answers":  [
+                        {
+                            "text":  "planul medio-sagital divide corpul în două jumătăți egale, stângă și dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regiunea lombară a coloanei vertebrale este situată caudal față de regiunea toracală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "femurul se articulează proximal cu tibia și cu rotula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul sagital împarte corpul într-o parte anterioară și una posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul orizontal împarte corpul într-o parte superioară și una inferioară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile cu privire la celulă nu sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "reprezintă unitatea fundamentală a organismelor vii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă nivelul final de organizare structurală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă cel mai simplu nivel de organizare structurală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă un nivel de organizare inferior moleculei și organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă un nivel de organizare funcțională",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile incorecte privind țesutul:",
+        "answers":  [
+                        {
+                            "text":  "nu este inferior organului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă un grup de celule care îndeplinesc aceeași funcție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt patru tipuri principale în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un grup de celule cu structură diferită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare țesut îndeplinește anumite roluri în organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile incorecte:",
+        "answers":  [
+                        {
+                            "text":  "mediastinul conține inima, timusul, esofagul, plămânii, traheea, bronhiile, precum și vase sanguine și limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coastele sunt situate în profunzime față de plămâni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul seros dintre foițele membranelor seroase permite organelor să alunece cu ușurință pe pereții cavităților corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "termenul medial se referă la o direcție apropiată de linia medială a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul parasagital divide corpul în două părți inegale (anterioară și posterioară)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile cu privire la reproducere sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "este o caracteristică importantă a homeostaziei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi asexuată atunci când se obțin două celule diferite, necesare creșterii sau reparației țesuturilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi asexuată și sexuată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă capacitatea organismului de a procrea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sexuată atunci când implică producerea de spermatozoizi și ovule și contopirea acestora",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind valoarea de referință a unui mecanism de feed-back:",
+        "answers":  [
+                        {
+                            "text":  "poate fi menținută și prin intervenția sistemului endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o expresie a menținerii relativ constante a parametrilor mediului intern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă punctul față de care se îndepărtează sistemul prin feed-back negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în caz de modificare, devierea ei este detectată de un efector",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă valoarea normală a unui factor variabil",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În poziție anatomică, nasul este poziționat:",
+        "answers":  [
+                        {
+                            "text":  "cefalic și dorsal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caudal și anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cranial și anterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lateral față de ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cefalic și anterior/ventral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În poziție anatomică, vezica biliară și splina sunt poziționate:",
+        "answers":  [
+                        {
+                            "text":  "controlateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în epigastru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ipsilateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în hipocondrul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlateral, în flancuri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În poziție anatomică, următoarele afirmații privind raporturile anatomice sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "colonul ascendent și cel descendent sunt situate ipsilateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "antebrațul este situat proximal de articulația cotului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "antebrațul este situat distal față de braț",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "palma stângă este în pronație, ipsilateral cu splina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul pulmonar este situat caudal de arcul aortic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru organismul uman, alegeți afirmațiile corecte privind planurile anatomice:",
+        "answers":  [
+                        {
+                            "text":  "planul mediosagital trece prin coloana vertebrală, stern și inimă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul orizontal este perpendicular pe planul sagital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un plan parasagital divide corpul în două jumătăți inegale, anterioară și posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în plan frontal, ficatul este inferior față de plămânul drept și diafragmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul frontal împarte corpul în 2 jumătăți egale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Într-o secțiune prin planul mediosagital, se disting:",
+        "answers":  [
+                        {
+                            "text":  "două cavități principale, anterioară și posterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "patru cavități: posterioară, anterioară, ventrală și toracică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trei cavități, posterioară, toracică și abdomino-pelviană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o singură cavitate, cea toracică, situată superior de diafragmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două cavități, cea posterioară și abdomino-pelviană",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cavitatea toracică cuprinde:",
+        "answers":  [
+                        {
+                            "text":  "două cavități pleurale și o cavitate pericardică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cavitatea craniană și canalul rahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epigastru și hipogastru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două cavități pleurale, dreaptă și stângă, și o cavitate peritoneală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pericardică, medial de cavitățile pleurale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Față de regiunea ombilicală:",
+        "answers":  [
+                        {
+                            "text":  "epigastrul este anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipocondrul drept este situat cranial, lateral, dreapta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipogastrul se găsește caudal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regiunile inghinale (iliace) sunt dispuse caudal și lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flancul stâng este situat medial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cavitatea abdomino-pelviană:",
+        "answers":  [
+                        {
+                            "text":  "conține organele interne abdominale și pelviene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are două membrane seroase, pleura și pericardul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este separată de cavitatea posterioară prin diafragmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține stomacul și splina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparține cavității ventrale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind membranele seroase:",
+        "answers":  [
+                        {
+                            "text":  "una dintre ele, peritoneul, acoperă organele retroperitoneale doar pe fața lor anterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acoperă total sau parțial organe din regiunea toracică și abdomino-pelviană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt reprezentate de pleure, pericard și peritoneu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foița parietală acoperă diferite organe interne",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formate din două foițe între care se găsește o cantitate mare de lichid seros",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea pericardică se află între inimă și mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foița viscerală a pleurei tapetează cavitatea în care se află inima",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul seros permite organelor să alunece cu ușurință între ele, fără frecare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pericardul visceral se numește epicard",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul seros secretat de membranele seroase este produs de celulele sanguine din aceste membrane",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre subdiviziunile anatomiei nu face parte:",
+        "answers":  [
+                        {
+                            "text":  "citologia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anatomia dezvoltării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anatomia macroscopică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anatomia microscopică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histologia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind celula:",
+        "answers":  [
+                        {
+                            "text":  "conține și structuri subcelulare, precum ribozomii sau lizozomii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cel mai simplu nivel de organizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este nivelul imediat superior atomului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cele cu structură și funcție similare formează țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este unitatea fundamentală a organismelor vii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Față de flancul drept:",
+        "answers":  [
+                        {
+                            "text":  "flancul stâng este controlateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipocondrul drept este caudal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea inghinală stângă (iliacă) este plasată cranial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea ombilicală este plasată lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipogastrul este plasat caudal și medial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la homeostazie sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "reprezintă capacitatea organismului de a menține în limite normale parametrii mediului înconjurător",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă în distrugerea hematiilor sub acțiunea unei soluții hipotone",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă procesul de oprire a unei hemoragii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi perturbată în condiții de hipoxie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă capacitatea organismului de a menține în limite normale parametrii mediului intern",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următori termeni direcționali sunt corecți, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "medial - de aceeași parte a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "distal - la distanță față de locul de atașare a unui membru de trunchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral - de partea opusă a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "caudal - spre partea superioară a unei structuri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "superficial - spre suprafața corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Planul mediosagital:",
+        "answers":  [
+                        {
+                            "text":  "separă corpul în două părți inegale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite realizarea unor secțiuni transversale/paralele cu planul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un plan vertical, similar planului coronal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "divide corpul în două jumătăți egale: superioară și inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împarte corpul în două jumătăți egale: stângă și dreaptă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare referitoare la cavitățile organismului sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea peritoneală conține organele interne toracice, abdominale și pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea toracică prezintă o regiune centrală, cavitatea pleurală, și două cavități laterale, pericardice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea posterioară a corpului este delimitată de pereți osoși și adăpostește sistemul nervos central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul cavității rahidiene se găsește măduva spinării înconjurată de meningele spinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mediastinul este situat în centrul cavității toracice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cavitatea abdomino-pelviană este subîmpărțită în următoarele regiuni:",
+        "answers":  [
+                        {
+                            "text":  "inghinale - dispuse lateral față de regiunea hipogastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epigastrică - situată în centrul abdomenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipogastrică - situată superior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ombilicală - situată inferior de regiunea epigastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flancurile - situate inferior față de hipocondru și superior față de regiunea iliacă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul mediastinului întâlnim:",
+        "answers":  [
+                        {
+                            "text":  "cavitățile pleurale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pericardică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traheea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esofagul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind seroasele sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "conțin, în spațiul dintre cele două foițe, o cantitate redusă de lichid seros cu rol de lubrifiere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foița viscerală tapetează la interior pereții unei cavități",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au două foițe: parietală și viscerală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foița parietală învelește un viscer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt reprezentate de pleură, endocard și peritoneu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "traheea este situată anterior față de esofag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unitatea fundamentală a organismelor vii este țesutul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pelviană conține și vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul seros permite glisarea celor două foițe ale membranelor seroase fără frecare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cazul poziției anatomice, policele este orientat spre exterior, iar palmele sunt orientate spre posterior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații privind funcția de reproducere sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "pe cale asexuată, se contopesc un spermatozoid cu un ovul pentru a forma un ovul fecundat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează exclusiv pe cale sexuată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi sexuată sau asexuată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă capacitatea organismului de a procrea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este una dintre funcțiile importante",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre planurile corpului uman sunt adevărate afirmațiile următoare:",
+        "answers":  [
+                        {
+                            "text":  "planul orizontal împarte corpul într-o parte superioară și una inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul frontal împarte corpul într-o parte ventrală și una dorsală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul sagital poartă numele și de plan coronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "planul sagital este vertical și împarte corpul într-o parte dreaptă și una stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "planul mediosagital divide corpul în două părți inegale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la cavitatea toracică sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "adăpostește plămânii, localizați în mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține o cavitate pleurală stângă și una dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este delimitată de coaste și mușchi intercostali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține cavitatea pericardiacă, situată medial față de cavitățile pleurale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face parte din cavitatea posterioară a corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte despre cavitatea abdomino-pelviană sunt:",
+        "answers":  [
+                        {
+                            "text":  "este mai des întâlnită sub denumirea de cavitate pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este separată de cavitatea toracică printr-un mușchi numit diafragmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subdiviziunea abdominală conține organe precum stomacul, splina și ficatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subdiviziunea pelviană conține vezica urinară și intestinele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "subdiviziunea abdominală conține două glande digestive mari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre tegument:",
+        "answers":  [
+                        {
+                            "text":  "este format din cartilaje, păr, unghii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează protecția corpului și integrează activitățile organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă și protejează corpul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din piele, păr, unghii, glande sudoripare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din piele, păr, unghii, glande endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În organizarea structurală a corpului uman sunt cuprinse:",
+        "answers":  [
+                        {
+                            "text":  "atomi de O, C, N și Na",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele, la cel mai simplu nivel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sisteme de organe cu aceeași funcție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "molecule ca apă, clorură de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organe compuse dintr-un singur țesut",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "metabolismul prezintă două subcategorii: catabolismul și anabolismul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "homeostazia menține parametrii mediului extern în limite normale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conductibilitatea este proprietatea unor celule de a propaga potențiale de acțiune sub formă de undă de depolarizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mișcarea voluntară este rezultatul contracției mușchilor scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excreția reprezintă procesul de eliminare a produșilor de sinteză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemele de autoreglare ale organismului cuprind:",
+        "answers":  [
+                        {
+                            "text":  "feed-back-ul negativ, care intervine în mod excepțional pentru menținerea homeostaziei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectorii, care pot readuce organismul la starea de echilibru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valoarea de referință, care reprezintă valoarea normală a unui factor variabil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorul, care detectează devierile de la valoarea de referință",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "feed-back-ul pozitiv, care determină devierea de la valoarea de referință până la obținerea răspunsului dorit",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte cu privire la diviziunile suplimentare ale cavității abdomino-pelviene:",
+        "answers":  [
+                        {
+                            "text":  "regiunea hipogastrică se află superior față de regiunea ombilicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral de regiunea ombilicală se află flancurile stâng și drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regiunea ombilicală se află în centrul abdomenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regiunea epigastrică este situată între hipocondrul drept și stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lateral de regiunea hipogastrică se află regiunile iliace",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sisteme se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "endocrin - coordonează și integrează mecanic activitățile organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imunitar - interacționează cu agenți străini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "respirator - colectează dioxidul de carbon și elimină oxigenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervos - integrează informațiile primite prin stimuli și coordonează funcțiile organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "circulator - transportă celule și substanțe în tot coprul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "inima este situată posterior față de stern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tibia se află distal față de femur",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esofagul este situat anterior de trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerusul este localizat proximal de ulnă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colonul ascendent și colonul descendent sunt situate ipsilateral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana plasmatică:",
+        "answers":  [
+                        {
+                            "text":  "prezintă fosfolipide ce conțin acizi grași în porțiunea hidrofobă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fuziona cu veziculele aparatului Golgi datorită colesterolului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite ieșirea apei din celulă dacă aceasta este situată într-un mediu hipoton",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține colesterol cu rol în stabilizarea lipidelor și creșterea fluidității membranare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are în structura sa glicolipide și glicoproteine, de obicei pe fața internă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la celulă sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul ribozomilor acizii grași sunt combinați chimic pentru a forma proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele membranare periferice pot acționa ca enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lizozomii conțin enzime pentru digestia extracelulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicolipidele și glicoproteinele atașate la interiorul membranei pot juca rol de receptori pentru unii hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele transmembranare permit trecerea anumitor molecule dintr-o zonă cu concentrație mare într-una cu concentrație mică prin difuziune facilitată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "la nivelul membranei neuronale, ionii de sodiu sunt transportați prin difuziune facilitată în afara celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana plasmatică este alcătuită din două straturi duble de fosfolipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii cu rol în sinteza proteinelor celulare sunt formați din materiale conținute în nucleol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin fagocitoză, celula preia în interiorul ei substanțe chimice dizolvate în apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele periferice membranare pot avea rol în remodelarea celulară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare sunt incorecte?",
+        "answers":  [
+                        {
+                            "text":  "globulele albe îndepărtează microbii din circulația sanguină prin pinocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleolul este un corpuscul dens delimitat de o membrană subțire, învelișul nuclear, și alcătuit din proteine și ARN",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția apei la nivelul tubilor renali se face printr-un mecanism pasiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul membranei celulare capătul polarizat al fosfolipidelor este hidrofil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza neurotransmițătorilor de către celulele nervoase se face prin exocitoză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare nu sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "secreția de mucus se realizează prin difuziune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin difuziune facilitată glucoza intră în hematii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrozomul este o structură membranoasă compusă din doi centrioli în formă de tijă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele au un nucleu lobat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mitocondria are rol în respirația celulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre membrana plasmatică sunt corecte următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "lipidele sale, majoritar fosfolipide, formează o structură bistratificată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în principal, este alcătuită din proteine și glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin dispoziția proteinelor, prezintă o structură de tip mozaic fluid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucidele de la nivelul acesteia par să plutească printre lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cunoscută și sub numele de membrană celulară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lizozomii:",
+        "answers":  [
+                        {
+                            "text":  "sunt derivați din sacii aparatului Golgi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin vezicule cu neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin enzime pentru digestia intranucleară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradează particule nutritive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fac parte dintre structurile citoplasmatice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt incorecte:",
+        "answers":  [
+                        {
+                            "text":  "citoscheletul conține rețele de fibre și filamente glucidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul pasiv consumă oxigen și energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "citoscheletul asigură deplasarea moleculelor intracitoplasmatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondria este generatoare de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana celulară este permeabilă pentru toate tipurile de molecule și ioni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fosfolipidele:",
+        "answers":  [
+                        {
+                            "text":  "oferă membranei plasmatice o structură de tip sandwich",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permit membranei plamatice să-și mărească suprafața atunci când veziculele aparatului Golgi fuzionează cu ea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin capătul polarizat respinge apa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt componente ale membranei plasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au un capăt polarizat, ce conține fosfor, și unul nepolarizat, alcătuit din lanțuri de acizi grași",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind proteinele transmembranare:",
+        "answers":  [
+                        {
+                            "text":  "au exclusiv rol de enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt transportori ai moleculelor organice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la difuziunea facilitată și la transportul activ al moleculelor și ionilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "servesc drept canale pentru transportul membranar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la remodelarea celulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "moleculele de oxigen trec prin osmoză din alveolele pulmonare în globulele roșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziunea facilitată depinde de numărul proteinelor transportoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuziunea reprezintă mișcarea moleculelor dintr-o zonă cu o concentrație mare într-una cu concentrație mică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "soluția cu o concentrație mare de solvit se numește hipertonă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osmoza reprezintă difuziunea moleculelor de apă printr-o membrană permeabilă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nucleul celulei se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "are ADN organizat în cromozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul cromozomilor, genele reprezintă segmentele funcționale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este compus în principal din histone și acid dezoxiribonucleic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în toate celulele sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histonele împreună cu ADN-ul formează nucleolii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reticulul endoplasmatic:",
+        "answers":  [
+                        {
+                            "text":  "sintetizează lipide la nivelul reticulului endoplasmatic rugos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate prezenta atașat structuri ce sintetizează proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depozitează calciu la nivelul reticulului endoplasmatic neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă un ansamblu de membrane ce se extind intracitoplasmatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din mai mulți saci turtiți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Citoscheletul:",
+        "answers":  [
+                        {
+                            "text":  "este o rețea de fibre, filamente și molecule neconectate între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "servește drept structură de suport a celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate componentele acestuia sunt alcătuite din subunități lipidice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principalele componente ale acestuia sunt microtubulii, microfilamentele și filamentele intermediare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o extensie numită flagel",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cilii sunt prezenți la nivelul tractului respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flagelii sunt mult mai numeroși decât cilii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele celule umane au extensii numite flageli și cili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatozoidul este o celulă flagelată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cilii sunt mai scurți decât flagelii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Osmoza:",
+        "answers":  [
+                        {
+                            "text":  "se produce pentru rebsorbția sărurilor minerale din tubii renali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constituie difuziunea apei prin canalele proteice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în timpul reabsorbției apei din tubii renali proximali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu se produce dacă soluția salină pericelulară este în concentrație de 0,1%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite ieșirea apei dacă celula este introdusă în mediu hipoton, ducând la liza celulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Transportul activ:",
+        "answers":  [
+                        {
+                            "text":  "participă la secreția de mucus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "necesită desfacerea legăturilor fosfat macroergice din molecule încărcate energetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o rată a transportului limitată de numărul de molecule de colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se face fără consum de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se produce împotriva gradientului de concentrație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cromatina - ADN",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cromozomi - gene, segmente funcționale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleozomi - ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleoli - ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromozomi - nucleozomi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reticulul endoplasmatic sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "asamblează intranuclear unitățile ribozomale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organit localizat într-o substanță semilichidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reticulul endoplasmatic neted - sintetizează fosfolipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reticulul endoplasmatic - este format din saci și canale extinse intracitoplasmatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reticulul endoplasmatic rugos - este sediul sintezei lipidice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aparatul Golgi:",
+        "answers":  [
+                        {
+                            "text":  "degradează particule nutritive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează spre nucleu molecule împachetate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din saci turtiți, curbați la capete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesează și împachetează proteine pentru secreție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la respirația celulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "pinocitoza este endocitoza unor picături de lichid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "enzimele digestiei intracelulare degradează particulele nutritive în produși finali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cilii sunt prezenți la nivelul celulelor care căptușesc căile aeriene superioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flagelul asigură mișcarea tuturor celulelor sexuale prin tractul genital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "veziculele pot conține substanțe transportate în celulă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "transport conform gradientului de concentrație - cu consum de ATP - lipidele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziune facilitată - glucoză - membrana hematiei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fagocitoză - microbii din circulație - celulele roșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osmoză - membrană semipermeabilă - pentru solventul din soluția apoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exocitoză - butoni terminali - neurotransmițători",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele umane:",
+        "answers":  [
+                        {
+                            "text":  "conțin filamentele intermediare ce asigură deplasarea intercelulară a particulelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au nucleu - cea mai mare componentă celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin proteine periferice cu rol enzimatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează apă din oxigenul inspirat, prin respirația celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se divid prin mitoză pentru creștere și reparare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre organitele celulare:",
+        "answers":  [
+                        {
+                            "text":  "în reticulul endoplasmatic neted se poate depozita calciul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleolul este un corpuscul dens fără membrană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flagelii permit mișcarea anumitor celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "microtubulii sunt tije fine situate în citoplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în reticulul endoplasmatic are loc și sinteza membranelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fiziologia organitelor celulare sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "lizozomii, prin enzimele pe care le conțin, participă la digestia intracelulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "veziculele citoplasmatice conțin substanțe transportate în celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromatina conține informația genetică pentru sinteza proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondria are rol în respirația celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrozomii sunt structuri nonmembranoase compuse din 2 centrioli",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nucleul celulei sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul membranei există pori prin care comunică cu citoplasma",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat la periferia celulei pentru celulele adipoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este înconjurat de o membrană formată dintr-un dublu strat fosfolipidic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în structura tuturor celulelor eucariote",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este unic pentru celulele musculare netede",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre structura componentelor de bază ale celulelor umane se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "reticulul endoplasmatic rugos este o rețea de membrane interconectate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoplasma are consistența unui gel ce conține și vacuole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organitele sunt „mici organe” în care se desfășoară diverse funcții celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana celulară conține și proteine globulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparatul Golgi este alcătuit din mai mulți saci turtiți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate despre osmoză:",
+        "answers":  [
+                        {
+                            "text":  "nu are loc dacă o celulă umană este suspendată într-o soluție izotonă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce dacă celulele umane sunt introduse într-o soluție hipertonă, cu concentrație de 0,30%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc întotdeauna pentru reabsorbția apei la nivelul tubilor renali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină zbârcirea hematiei suspendate în mediu hipoton",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duce la hemoliza hematiei suspendate în mediu hipoton",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre exocitoză:",
+        "answers":  [
+                        {
+                            "text":  "se realizează prin fuzionarea unei vezicule citoplasmatice cu membrana celulară și eliberarea conținutului ei în celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este utilizată pentru eliberarea neurotransmițătorilor în fanta sinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "implică aducerea de particule solide din exterior în citoplasma celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este utilizată pentru secreția de hormoni de către celulele exocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicată în secreția de mucus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre componentele de bază ale celulei sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "membrana plasmatică are fosfolipide al căror capăt polarizat este alcătuit din lanțuri de acizi grași",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoscheletul este alcătuit din subunități lipidice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele transmembranare din structura membranei celulare pot fi transportori pentru moleculele organice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reticulul endoplasmatic neted are loc și sinteza proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră întotdeauna în componența celulelor procariote",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la organitele celulare:",
+        "answers":  [
+                        {
+                            "text":  "nucleolii conțin proteine și ARN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparatul Golgi împachetează proteine și lipide în vezicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrozomii facilitează distribuția cromozomilor spre celulele fiice în timpul reproducerii celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cilii permit propulsia fluidelor pe suprafețele celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromatina conține informația genetică pentru sinteza proteică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind organitele celulare sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "cilii și flagelii sunt formațiuni asemănătoare firelor de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondriile sintetizează ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleolul este un corpuscul dens, fără membrană, alcătuit din proteine și ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în aparatul Golgi, proteinele și lipidele celulare sunt procesate și împachetate în vezicule înainte de a fi transportate spre destinația lor finală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lizozomii sunt saci membranoși cu partiție interioară care conțin enzime pentru digestia intracelulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind celulele eucariote sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "includ bacteriile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au nucleu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu se divid prin procesul de mitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au organite celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente la oameni și animale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte privind caracterele morfologice ale membranei plasmatice:",
+        "answers":  [
+                        {
+                            "text":  "delimitează celula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține și proteine globulare ce par să plutească printre lipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o structură de mozaic fluid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată din fosfolipide, al căror capăt polarizat este hidrofob",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele transmembranare pot servi drept canale de transport",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mecanismele de transport prin membrană:",
+        "answers":  [
+                        {
+                            "text":  "includ exocitoza prin care globulele albe îndepărtează microbii din circulația sanguină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ endocitoza pentru eliberarea neurotransmițătorilor la nivelul terminațiilor celulelor nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot necesita proteine transportoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ unele procese pasive cum este osmoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se pot realiza pasiv în direcția gradientului de concentrație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile incorecte privind osmoza:",
+        "answers":  [
+                        {
+                            "text":  "duce la umflarea unei celule umane introduse într-o soluție cu o concentrație de 5% ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină zbârcirea unei celule umane introduse într-o soluție cu o concentrație de 0,3%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă difuziunea apei printr-o membrană semipermeabilă, dintr-o regiune cu o concentrație mică de solvit într-una cu o concentrație mare de solvit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu modifică dimensiunile unei celule umane introduse într-o soluție cu o concentrație de 1%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă deplasarea apei din citoplasmă, prin membrana celulară, în direcția concentrației mai mici de sare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ribozomii au rol în:",
+        "answers":  [
+                        {
+                            "text":  "sinteza proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxidoreducere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "polaritatea celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia intracelulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidroliza proteinelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lizozomii conțin:",
+        "answers":  [
+                        {
+                            "text":  "enzime pentru sinteza proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoplasmă fundamentală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzime pentru digestia intracelulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "incluziuni celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzime care degradează particulele nutritive pătrunse în celulă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Transportul prin membrana celulară:",
+        "answers":  [
+                        {
+                            "text":  "include și transportul prin vezicule: difuziunea și osmoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel activ asigură deplasarea moleculelor și a ionilor în sensul gradientelor de concentrație, dintr-o regiune cu o concentrație mare spre o regiune cu concentrație mică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură și transferul de glucoză în hematii, cu ajutorul proteinelor transportoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se poate realiza activ cu proteine transportoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include forme particulare de exocitoză: fagocitoza și pinocitoza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind lizozomii:",
+        "answers":  [
+                        {
+                            "text":  "au rol în sinteza de proteine și colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt grupuri de saci membranoși turtiți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organite celulare comune, localizate în apropierea nucleului celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezenți în celulele fagocitare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezenți și în neuron și în fibra musculară striată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind ribozomii:",
+        "answers":  [
+                        {
+                            "text":  "pot fi liberi sau atașați reticulului endoplasmatic, formând reticulul endoplasmatic neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt corpusculi în care se sintetizează proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt corpusculi în care aminoacizii sunt combinați chimic pentru a forma proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol și în depozitarea calciului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezenți în celulele tubulare renale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile incorecte privind celulele procariote:",
+        "answers":  [
+                        {
+                            "text":  "sunt prezente la plante, oameni și animale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt celule anucleate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ bacteriile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au organite celulare comune în citoplasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se divid prin procesul de mitoză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind componentele de bază ale celulei:",
+        "answers":  [
+                        {
+                            "text":  "sunt citoplasma, membrana plasmatică și nucleul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromatina este formată din fibre compuse din proteine și moecule de ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoplasma este o substanță lichidă, fundamentală pentru celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana plasmatică are o structură de mozaic fluid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana celulară separă celula de mediul extern",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte privind caracterele funcționale ale membranei plasmatice:",
+        "answers":  [
+                        {
+                            "text":  "are rol în facilitarea acțiunii moleculelor de semnalizare asupra celulei, prin glicolipidele și glicoproteinele localizate la exterior, ce servesc ca receptori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuită în principal din proteine și lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la remodelarea celulei din timpul contracțiilor celulare, prin proteinele periferice atașate suprafeței sale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuită din cantități mari de colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține colesterol ce fluidifică lipidele din membrană",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte privind transportul activ de substanțe prin membrana plasmatică:",
+        "answers":  [
+                        {
+                            "text":  "pompa de sodiu și potasiu transportă câte doi ioni de sodiu în afara celulei și introduce câte trei ioni de potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează împotriva gradientului de concentrație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură transportul ionilor de sodiu în afara neuronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rata transportului activ este limitată de numărul proteinelor transportoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură ieșierea ionilor de potasiu la nivelul neuronilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind nucleul:",
+        "answers":  [
+                        {
+                            "text":  "conține circa 50.000 de gene, pentru celulele umane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este delimitat de patru straturi fosfolipidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsește în eritrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este compus în principal din histone și ADN",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține nucleoli în care se vor sintetiza subunitățile ribozomale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la membrana celulară:",
+        "answers":  [
+                        {
+                            "text":  "are o structură lipoproteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are structura unui mozaic rigid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în dublul strat lipidic sunt încorporate proteine globulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă canale formate din proteine transmembranare ce proemină pe ambele fețe ale membranei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "principalele lipide membranare sunt reprezentate de fosfolipide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "o celulă imersată într-o soluție de sare cu concentrația de aproximativ 1% poate liza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "soluțiile izotone nu determină modificări ale volumului celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o soluție de sare de concentrație 5 % determină zbârcirea celulelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o celulă introdusă într-o soluție hipertonă își reduce volumul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "soluțiile hipertone determină creșterea volumului celular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la transportul vezicular:",
+        "answers":  [
+                        {
+                            "text":  "prin endocitoză participă la eliberarea de hormoni din celulele endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include endocitoza și exocitoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervine în eliberarea neurotransmițătorilor la nivelul fantei sinaptice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate participa la apărarea antibacteriană a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sub formă de pinocitoză este utilizat pentru înglobarea de material solid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre componentele nucleare sunt corecte afirmațiile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "histonele și ADN-ul contribuie la formarea cromozomilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "genele reprezintă segmentele funcționale ale cromozomilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromozomii sunt formați din nucleozomi ce se înfășoară între ei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleolii intervin în producerea subunităților lizozomale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleolii sunt formați din proteine și ARN",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

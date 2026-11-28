@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Planul frontal are următoarele caracteristici, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "are o lungime mai mare decât planul transversal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împarte corpul într-o parte ventrală și alta posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "merge paralel cu fruntea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are un pol anterior și unul posterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trece prin axul longitudinal și transversal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule de formă fusiformă sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "neuronii bipolari olfactivi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematiile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele musculare cu lanț nuclear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele secretoare din epiteliul intestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primul neuron al căii optice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu organizarea moleculară a membranelor celulare se pot afirma următoarele, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "fosfolipidele se dispun în bistrat în partea centrală a membranelor celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "moleculele de fosfolipide au porțiunea hidrofilă situată către exteriorul și către interiorul celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "moleculele glucidice se leagă de domeniile extracelulare ale proteinelor și de porțiunile hidrofile ale moleculelor de lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colesterolul cu molecule globulare se dispune în zona hidrofobă a bistratului lipidic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "molecule de glucide se pot dispune și pe versantul intern al membranei celulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Modelul de mozaic fluid se referă la:",
+        "answers":  [
+                        {
+                            "text":  "glicoproteine și glicolipide atașate pe fața externă a plasmalemei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "modul de dispunere al lipidelor în bistrat în partea centrală a plasmalemei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteine, care nu se dispun uniform în cadrul bistratului lipidic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele, care străbat bistratul lipidic și sunt transmembranare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miezul hidrofob al plasmalemei, care restricționează pasajul transmembranar al moleculelor hidrosolubile și al ionilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele organite celulare sunt delimitate de citomembrane, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "ergastoplasma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrozomul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dictiozomii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondriile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lizozomii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți din enumerarea de mai jos prelungirile celulare temporare:",
+        "answers":  [
+                        {
+                            "text":  "corpusculii de legătură care solidarizează celulele între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "microvilii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pseudopodele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "desmozomii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cilii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mitocondriile:",
+        "answers":  [
+                        {
+                            "text":  "în matricea mitocondrială se găsesc enzime hidrolitice care realizează fosforilarea oxidativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana externă formează crestele mitocondriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citomembranele mitocondriale se continuă cu citomembranele reticulului endoplasmic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "structura trilaminată este caracteristică atât membranei interne, cât și membranei externe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc numai în apropierea nucleului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neurofibrilele au următoarele caracteristici adevărate, mai puțin una:",
+        "answers":  [
+                        {
+                            "text":  "au rol în conducerea impulsului nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organite specifice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează o rețea prezentă în dendrite, corp neuronal, axon până în butonul terminal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de susținere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organite delimitate de citomembrane",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În corpul neuronal nu se găsesc/găsește:",
+        "answers":  [
+                        {
+                            "text":  "incluziuni pigmentare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrozom",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpi tigroizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neurofibrile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tecile discontinue ale axonului au următoarele caracteristici, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "formează zonele internodale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt întrerupte la nivelul nodurilor Ranvier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "teaca Schwann este formată din celule Schwann, care se dispun concentric în jurul axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă axonul pe toată lungimea lui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt mielină și Schwann",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu mielinizarea axonilor nu se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "un axon în sistemul nervos periferic este mielinizat de mai multe celule Schwann",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în sistemul nervos central, mielinizarea este făcută de către oligodendrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o celulă Schwann mielinizează mai mulți axoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în sistemul nervos periferic, mielinizarea este făcută de către celulele Schwann",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un oligodendrocit mielinizează mai mulți axoni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Butonii terminali:",
+        "answers":  [
+                        {
+                            "text":  "pot reprezenta membrana postsinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află la capătul ramificațiilor axonale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot crește suprafața de recepție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparțin dendritelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt înveliți de tecile discontinue ale axonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele gliale au următoarele caracteristici, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "celulele ependimare tapetează canalul ependimar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc teaca de mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin diviziune pot da naștere tumorilor în sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de protecție a centrilor nervoși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrocitele au rol fagocitar în sistemul nervos central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Potențialul de membrană nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "în condiții de repaus, efluxul de potasiu este pasiv, iar influxul este activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "panta ascendentă a potențialului de acțiune depinde de canalele voltaj-dependente pentru Na",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de repaus este -65-85 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depinde de pompa de Na și K, care funcționează ca o ATP-ază (realizează hidroliza directă a ATP-ului)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depinde de permeabilitatea membranei celulare pentru anioni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Transportul activ prin membrana celulară nu presupune:",
+        "answers":  [
+                        {
+                            "text":  "presupune transportul vezicular prin endocitoză și exocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un transport specific, saturabil pentru o anumită substanță",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură transportul moleculelor în sensul gradientului de concentrație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul proteinei transportoare se găsește un loc de conexiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "existența unor proteine transportoare care sunt proteine transmembranare, care hidrolizează ATP-ul pe frontul citoplasmatic al membranei celulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osmoza nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "este o formă de transport pasiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa trece din compartimentul mai diluat în cel mai concentrat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forța care trebuie aplicată pentru a preveni osmoza se numește presiune osmotică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana semipermeabilă care separă compartimentele între ele trebuie să fie mai permeabilă pentru solvent decât pentru solvit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune trecerea apei prin canale ionice speciale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Corpusculii Palade nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "formează ergastoplasma în majoritatea celulelor și corpii tigroizi în soma neuronală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se pot atașa de membrana externă nucleară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc liberi în ergastoplasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt granule ovale cu diametrul de 150–250 Å",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se mai numesc ribozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reticulul endoplasmic se caracterizează prin următoarele particularități structurale, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "este un sistem canalicular, care leagă plasmalema de membrana externă nucleară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lumenul lui se continuă cu spațiul perinuclear dispus între membrana externă și internă nucleară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate continua cu canaliculele dictiozomilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează ergastoplasma, ca organit comun",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi REN (reticul endoplasmatic neted)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nucleul:",
+        "answers":  [
+                        {
+                            "text":  "are poziție centrală în spermatozoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are poziție excentrică în celulele secretoare din epiteliul vilozității intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organit celular comun",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are întotdeauna poziție centrală la nivelul citoplasmei celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează cromozomii în perioadele dintre două diviziuni celulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aparatul Golgi nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "se mai numește dictiozom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "comunică cu spațiul perinuclear al învelișului nuclear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din cisterne alungite așezate „în stivă”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate găsi în apropierea nucleului sau în zona cea mai activă a citoplasmei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează ergastoplasma",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Centrul celular:",
+        "answers":  [
+                        {
+                            "text":  "nu are rol în diviziunea celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește întotdeauna în apropierea nucleului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din carioplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din doi centrioli cilindrici, perpendiculari unul pe celălalt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele celule intervin în sinteza de proteine:",
+        "answers":  [
+                        {
+                            "text":  "mitocondriile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparatul Golgi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ribozomii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Nissl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana celulară are în structura ei:",
+        "answers":  [
+                        {
+                            "text":  "fosfolipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Permeabilitatea selectivă a membranei celulare este datorată:",
+        "answers":  [
+                        {
+                            "text":  "repartiției inegale a ionilor de Na și de K de-o parte și de alta a membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosfolipidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "polarității electrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cililor și microvililor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Organul Corti poate fi format din următoarele tipuri celulare:",
+        "answers":  [
+                        {
+                            "text":  "celule de susținere de formă pavimentoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule senzoriale alungite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de susținere de formă cilindrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de susținere de formă cubică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Formațiunile secretorii ale glandelor endocrine sunt organizate sub formă de:",
+        "answers":  [
+                        {
+                            "text":  "ducte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cordoane",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foliculi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv are în componența sa următoarele elemente:",
+        "answers":  [
+                        {
+                            "text":  "celule conjunctive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "derm reticular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre elastice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stroma conjunctivă a timusului:",
+        "answers":  [
+                        {
+                            "text":  "conține timocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are multe fibre de colagen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are substanță fundamentală semidură",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule reticulare cu prelungiri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Legat de structura organitului implicat în elaborarea produșilor de secreție ai celulei se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "fața dispusă către membrana celulară are asociate vezicule mari de secreție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se poate găsi în apropierea nucleului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fața dispusă către nucleu are asociate vezicule mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are structură canaliculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glicogenul, incluziune celulară:",
+        "answers":  [
+                        {
+                            "text":  "este prezent în mai multe celule din organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi mobilizat cu ușurință printr-o serie de reacții de depolimerizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce sub acțiunea insulinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este forma de depozit a glucozei în ficat și mușchi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv ale cărui fibre conjunctive sunt dispuse în rețea:",
+        "answers":  [
+                        {
+                            "text":  "intră în structura timusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează dermul reticular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează dermul papilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură destinderea pasivă a peretelui arterial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ribozomii:",
+        "answers":  [
+                        {
+                            "text":  "sunt atașați de membrana externă nucleară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formațiuni sferice cu rol în sintezele proteinelor specifice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt atașați de membranele canaliculelor reticulului endoplasmatic, în corpul neuronal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt liberi în citoplasma fibrei musculare striate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Majoritatea celulelor au nucleul celular dispus central. Există și excepții de la această regulă:",
+        "answers":  [
+                        {
+                            "text":  "celulele epiteliale din mucoasa olfactivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele secretoare de mucus din epiteliul intestinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele senzoriale din organul Corti",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele adipoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ca și fibra musculară striată extrafusală, fibra musculară intrafusală are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "nucleii sunt dispuși central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este fusiformă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are striații transversale pe toată lungimea ei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă numeroși nuclei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul stratificat pavimentos:",
+        "answers":  [
+                        {
+                            "text":  "cel necheratinizat se găsește în mucoasa bucală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele epiteliale din structura acestui epiteliu sunt de formă cubică, poligonală, pavimentoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "denumirea lui este dată de ultimul strat de celule care vine în raport cu membrana bazală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul superficial al epiteliului stratificat de tip cornos este denumit epiderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din enumerarea de mai jos alegeți glandele tubulare:",
+        "answers":  [
+                        {
+                            "text":  "glandele sudoripare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele mamare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "criptele (glandele) Lieberkühn",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enzimele oxidoreducătoare sunt localizate la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "membranei externe mitocondriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiului delimitat de cele două membrane mitocondriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricei mitocondriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membranei interne a mitocondriilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Învelișul dublu nuclear are raport structural cu:",
+        "answers":  [
+                        {
+                            "text":  "ribozomii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cisternele complexului Golgi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondriile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reticulul endoplasmatic rugos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu prezintă cili următoarele celule:",
+        "answers":  [
+                        {
+                            "text":  "celulele fusiforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pavimentoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cubice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cilindrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Baza anatomică a contractilității (sarcomerul):",
+        "answers":  [
+                        {
+                            "text":  "în contracție, discul întunecat își păstrează lungimea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format dintr-un disc întunecat central și două jumătăți de disc clar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se scurtează în contracție prin apropierea membranelor Z",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în centrul său o bandă H luminoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu placa motorie se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "mediatorul chimic din butonul terminal este acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibra neuronală motorie prezintă butoni terminali care pătrund într-o depresiune a sarcolemei fibrei musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "între membrana butonului terminal și sarcolemă există o fantă joncțională",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește joncțiune neuromusculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul adipos:",
+        "answers":  [
+                        {
+                            "text":  "face parte din categoria țesuturilor conjunctive moi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o rezistență crescută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din celule adipoase cu nucleul dispus central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizat în țesutul subcutanat și în jurul unor organe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epitelii cu celule dispuse în mai multe straturi se găsesc în:",
+        "answers":  [
+                        {
+                            "text":  "uretere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa bucală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Citoplasma fundamentală nu are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "în alcătuirea ei intră incluziunile celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se prezintă ca un sistem coloidal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în alcătuirea ei intră organitele celulare comune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se numește hialoplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot prezenta componente cu rol de a mări suprafața de contact următoarele tipuri celulare:",
+        "answers":  [
+                        {
+                            "text":  "celulele epiteliale senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele de susținere din organul lui Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele epiteliale cilindrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot avea formă variabilă:",
+        "answers":  [
+                        {
+                            "text":  "celulele adipoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele leucocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "microgliile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele cartilaginoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Marginea în perie:",
+        "answers":  [
+                        {
+                            "text":  "este întâlnită exclusiv în tubul contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează numai transportul pasiv la nivelul tubului urinifer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezentă la polul bazal al celulelor epiteliale din tubul contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată din cilii de la polul apical al celulelor epiteliale cilindrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Diferențierile membranare sunt:",
+        "answers":  [
+                        {
+                            "text":  "intervin în procesele de secreție de la polul apical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezente la polul bazal al celulelor epiteliale cilindrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permanente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule anucleate sunt:",
+        "answers":  [
+                        {
+                            "text":  "hepatocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trombocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enterocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu nucleul celular se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "nucleul celular are legături structurale cu o parte din organitele celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intensitatea proceselor de diviziune celulară este direct proporțională cu numărul de nuclei și nucleoli celulari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate celulele hepatice sunt binucleate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forma nucleului este variabilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la forma celulelor se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "este variabilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt două afirmații corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este variată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depinde de funcția pe care o îndeplinesc",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana celulară a neuronului:",
+        "answers":  [
+                        {
+                            "text":  "se numește sarcolemă în corpul neuronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este excitabilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul dendritelor se numește axolemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate vedea cu ochiul liber",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afecțiuni ale sângelui pot apărea în leziuni ale țesutului:",
+        "answers":  [
+                        {
+                            "text":  "țesutului conjunctiv lax",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutului conjunctiv reticulat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "discurilor intervertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulelor hepatice endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din afirmațiile următoare privind membrana celulară nu sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "intervine în schimburile dintre celule și mediul extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este polarizată electric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are permeabilitate selectivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură bilaminată, fiind alcătuită din două tipuri de substanțe: proteine și fosfolipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nucleul celular se găsește în poziție centrală în următoarele celule, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "celulele secretoare din epiteliul intestinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele de susținere din stratul extern al organului Corti",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hematia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celula adipoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți din enumerarea de mai jos celulele cu formă stelată:",
+        "answers":  [
+                        {
+                            "text":  "celulele orizontale din retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele celule gliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele mitrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronul multipolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cartilajul hialin se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "formează cartilajele costale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează modelul osos în procesul de osificare encondrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un țesut conjunctiv dur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează cartilajele metafizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura unui epiteliu pluristratificat se găsesc celule de formă:",
+        "answers":  [
+                        {
+                            "text":  "pavimentoasă în stratul superficial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cubică în stratul germinativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rotundă sau ovală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poligonală în stratul superficial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un epiteliu pseudostratificat se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "nucleul celular se poate dispune central, bazal sau apical",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de înălțimi diferite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de formă fusiformă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în căile respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mitocondriile nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "au membrană dublă, fiecare având structură trilaminată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în matricea mitocondrială se găsesc enzime care funcționează în prezența oxigenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuse în întreaga citoplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciclul Krebs și fosforilarea oxidativă se desfășoară în matricea mitocondrială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

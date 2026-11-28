@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Care dintre următorii receptori nu pot fi încadrați în categoria exteroreceptorilor:",
+        "answers":  [
+                        {
+                            "text":  "receptorii otolitici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurii gustativi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu conuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii organului Corti",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmații reale referitoare la receptorii analizatorului vestibular:",
+        "answers":  [
+                        {
+                            "text":  "reacțiile motorii corectoare ale poziției corpului și capului sunt declanșate la nivelul centrilor nervoși, ca urmare a deplasării otolitelor, în sens opus deplasării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii otolitici participă la menținerea echilibrului în condițiile accelerărilor circulare ale capului și corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii vestibulari din labirintul membranos reprezintă punctul de plecare pentru impulsurile transmise prin fasciculul vestibulo-talamic, ce controlează echilibrul static și dinamic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii maculari detectează viteza de deplasare a corpului (utricula - orizontală, sacula - verticală)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "într-o maculă, celulele senzoriale cu cili pătrund într-o cupolă gelatinoasă și sunt excitate mecanic de deplasarea endolimfei în condițiile accelerațiilor circulare ale capului și corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți structura care nu conține țesut conjunctiv fibros:",
+        "answers":  [
+                        {
+                            "text":  "capsula fusului neuromuscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sclerotica",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capsula tiroidiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capsula cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dura mater",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Câmpul receptor al unui neuron implicat în sensibilitatea cutanată – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "suprafața câmpului receptor mai mică indică o densitate a receptorilor mai mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este distanța minimă la care, prin stimularea a două puncte apropiate, subiectul percepe atingerea fiecăruia dintre ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se caracterizează prin pragul de percepere distinctă a două puncte diferite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este aria tegumentară a cărei stimulare determină doar creșteri în rata de descărcare a neuronului respectiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este direct proporțional cu densitatea receptorilor din regiune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La polul apical al neuronilor olfactivi bipolari se află:",
+        "answers":  [
+                        {
+                            "text":  "lama ciuruită a etmoidului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii olfactivi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul columnar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonii celulelor bipolare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Persistența stimulului poate duce la creșterea senzației în cazul următorului receptor:",
+        "answers":  [
+                        {
+                            "text":  "terminațiile nervoase libere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii otolitici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Meissner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mugurii gustativi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii bipolari reprezintă receptorul și protoneuronul căii:",
+        "answers":  [
+                        {
+                            "text":  "auditive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "olfactive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cutanate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vizuale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vestibulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația ireală referitoare la fusurile neuromusculare:",
+        "answers":  [
+                        {
+                            "text":  "sunt formate din 5-10 fibre musculare modificate, conținute într-o capsulă conjunctivă și dispuse paralel cu cele extrafusale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "întinderea porțiunii centrale a fusului duce la stimularea fibrelor senzitive anulospirale și a celor „în floare”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt stimulate de tensiunea dezvoltată în timpul contracției musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonii neuronilor alfa din cornul anterior al măduvei ajung la partea periferică a fibrelor cu sac nuclear și cu lanț nuclear",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt activate prin relaxarea musculară și declanșează o contracție reflexă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Informarea permanentă a sistemului nervos central asupra poziției spațiale a corpului și a diferitelor segmente este furnizată de receptorii, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "vestibulari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vizuali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cerebelului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparatului locomotor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cutanați",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii receptori nu pot fi încadrați în categoria de chemoreceptori:",
+        "answers":  [
+                        {
+                            "text":  "receptorii maculari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurii gustativi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminațiile nervoase libere din capsula articulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminațiile nervoase libere din stratul vascularizat al pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația reală:",
+        "answers":  [
+                        {
+                            "text":  "fibrele vestibulare sunt poziționate anterior față de cele cohleare în perechea VIII de nervi cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în utriculă se deschid cele 3 canale semicirculare membranoase prin 5 orificii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în partea laterală a organului Corti se află un spațiu triunghiular numit tunelul Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul Corti este situat pe membrana bazilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt reale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Presiunea la nivelul pielii stimulează:",
+        "answers":  [
+                        {
+                            "text":  "corpusculii Meissner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Ruffini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpusculii Golgi-Mazzoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Vater-Pacini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Krause",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false:",
+        "answers":  [
+                        {
+                            "text":  "procesul de fuziune a imaginilor începe la nivelul corpului geniculat lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imaginile retiniene care se formează în puncte corespondente fuzionează pe scoarță într-o imagine unică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orice obiect aflat în câmpul vizual binocular formează câte o imagine pe retina fiecărui ochi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "partea comună a celor două câmpuri monoculare reprezintă câmpul vizual binocular macular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt adevărate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele senzoriale ale nervului glosofaringian fac sinapsă cu deutoneuronii în:",
+        "answers":  [
+                        {
+                            "text":  "nucleul solitar din măduva prelungită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii cohleari din punte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleii vestibulari din bulb",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul geniculat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul senzitiv de pe traseul nervului IX",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația reală referitoare la cornee:",
+        "answers":  [
+                        {
+                            "text":  "acomodarea se datorează elasticității cristalinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între ea și iris se află camera anterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este vascularizată de către artera care intră în globul ocular prin locul perforat al scleroticii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retina este situată la 17 mm în spatele corneei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o putere de convergență de aproximativ 20 dioptrii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre analizatorul auditiv:",
+        "answers":  [
+                        {
+                            "text":  "undele sonore se caracterizează prin vibrații armonice superioare însoțitoare, determinate de timbru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "undele sonore au ca proprietate frecvența, determinată de înălțime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urechea umană percepe sunete cu frecvența maximă de 130 dyne/cm\u003csup\u003e2\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "baza melcului intră în rezonanță cu sunetele cu frecvență înaltă (15.000 Hz)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Axonii neuronilor din ganglionul geniculat:",
+        "answers":  [
+                        {
+                            "text":  "fac sinapsă cu dendritele neuronilor din nucleul solitar bulbar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "străbat stratul conjunctiv situat inferior de epiteliul lingual",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în bulb prin șanțul retrolivar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vin în contact cu polul bazal al celulelor receptoare din mugurii gustativi de la nivelul vârfului limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot duce impulsuri declanșate doar de gustul dulce",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cazul miopiei întâlnim:",
+        "answers":  [
+                        {
+                            "text":  "distanța dintre centrul optic și retină este mai mică de 17 mm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "puterea de convergență a cristalinului este modificată la fel ca în prezbiție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axul antero-posterior al globului ocular este mai scurt față de cel al ochiului emetrop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "punctul remotum este mai îndepărtat de 6 m",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "punctul proximum este mai apropiat de globul ocular față de cel al unui ochi emetrop",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la crestele ampulare:",
+        "answers":  [
+                        {
+                            "text":  "detectează viteza de deplasare a capului, respectiv a corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ocupă o poziție anterioară față de receptorii maculari, la nivelul labirintului membranos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin celule epiteliale senzoriale ciliate, stimulate mecanic de deplasarea endolimfei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu participă la menținerea echilibrului în condițiile modificării accelerațiilor circulare ale capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sensibile la variații ale accelerațiilor liniare orizontale și verticale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lezarea jumătății drepte a mezencefalului nu va afecta conducerea impulsurilor:",
+        "answers":  [
+                        {
+                            "text":  "ce controlează echilibrul static și dinamic, de la nucleii vestibulari stângi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "termice, transmise prin axonii deutoneuronilor din cornul posterior medular stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tactile grosiere de la nivelul policelui stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmise de la organul Corti stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmise de la nucleul solitar stâng",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la senzația sau culoarea albă:",
+        "answers":  [
+                        {
+                            "text":  "lipsa stimulării bastonașelor produce senzația de lumină albă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurile care absorb toate radiațiile luminoase apar albe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurile care reflectă toate radiațiile luminoase apar albe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "orice culoare din spectru, în amestec cu culoarea ei complementară, dă culoarea albă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe fața medială a emisferelor cerebrale se află segmentul central al următorilor analizatori:",
+        "answers":  [
+                        {
+                            "text":  "vizual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cutanat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "kinestezic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana limitantă internă a retinei se învecinează cu:",
+        "answers":  [
+                        {
+                            "text":  "coroida",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul vitros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul fibrelor axonice ale celulelor ganglionare retiniene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul pigmentar retinian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile ireale referitoare la corpusculii Ruffini:",
+        "answers":  [
+                        {
+                            "text":  "se află în stratul superficial al capsulei articulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "recepționează atingerea și sunt considerați și receptori pentru cald",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizați doar în stratul profund al dermului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "recepționează poziția și mișcările din articulații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La răspunsul efector al reflexului de acomodare participă și:",
+        "answers":  [
+                        {
+                            "text":  "m. drept extern al globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "m. oblic inferior al globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un mușchi neted multiunitar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "m. ciliar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În avitaminoza A pot apărea:",
+        "answers":  [
+                        {
+                            "text":  "crește cantitatea pigmenților vizuali, în special a rodopsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se compromite adaptarea la lumină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "xeroftalmie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hemeralopie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule epiteliale nu se pot găsi la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "mucoasei olfactive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculilor neurotendinoși Golgi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurelui gustativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vederea unui obiect, în lumină puternică, aflat la 25 cm în fața globului ocular determină:",
+        "answers":  [
+                        {
+                            "text":  "scăderea cantității de pigmenți vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderea razei de curbură a cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea cantității de opsine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea curburii cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile inexacte referitoare la corpusculii Vater-Pacini:",
+        "answers":  [
+                        {
+                            "text":  "sunt sensibili la mișcări",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sensibili la modificări de presiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în hipoderm, fiind cei mai mari corpusculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sensibili la vibrații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți analizatorii care prezintă, la nivelul segmentului intermediar, protoneuroni ce se încrucișează în bulb:",
+        "answers":  [
+                        {
+                            "text":  "auditiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vizual",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vestibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gustativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Coliculii cvadrigemeni superiori primesc aferențe de la următoarele structuri, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "nucleul accesor al n. III",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria motorie principală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii pontini incluși în calea cohleară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "retină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epidermul nu are în structura sa:",
+        "answers":  [
+                        {
+                            "text":  "un strat superficial germinativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanțe din lichidul intercelular, prin osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii erectori ai firelor de păr",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un strat reticular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aferențele diencefalului provin de la următoarele structuri nervoase:",
+        "answers":  [
+                        {
+                            "text":  "nucleul solitar bulbar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii vestibulari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleii cohleari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La contactul dintre substanțele sapide și celulele receptoare ale mugurelui gustativ:",
+        "answers":  [
+                        {
+                            "text":  "substanțele chimice pătrund în membrana microvililor, activând pompe ionice și depolarizând membrana la acest nivel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare potențialul de receptor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid canale ionice la nivelul mugurilor gustativi din papilele filiforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește influxul pasiv de Na\u003csup\u003e+\u003c/sup\u003e în celulele receptoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Radiațiile optice – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "sunt radiațiile care ajung în câmpul macular și au lungimea de undă între 390–770 nm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt axonii neuronilor III ai căii vizuale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "datorită lor, pigmenții vizuali sunt descompuși în retinen și opsine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au originea în metatalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele structuri pot avea formă spiralată:",
+        "answers":  [
+                        {
+                            "text":  "membrana bazilară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dendritele unor neuroni pseudounipolari, care asigură inervația senzitivă a fibrelor musculare cu sac nuclear",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana vestibulară Reissner",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionul Scarpa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În miopie:",
+        "answers":  [
+                        {
+                            "text":  "punctul remotum este mai îndepărtat de globul ocular față de poziția normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "punctul remotum este mai apropiat de globul ocular față de poziția normală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "punctul proximum este mai apropiat de globul ocular față de poziția normală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "punctul proximum este mai îndepărtat de globul ocular față de poziția normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Endolimfa se află în:",
+        "answers":  [
+                        {
+                            "text":  "saculă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la exteriorul labirintului membranos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "helicotremă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melcul membranos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tonusul muscular – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "se datorează impulsurilor transmise prin motoneuronii gamma, de la fusurile neuromusculare întinse și activate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simțul tonusului muscular este asigurat de fasciculele spinocerebeloase - ce conduc sensibilitatea proprioceptivă inconștientă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o tensiune musculară de relaxare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este crescut de hormonii tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Corpul vitros – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "ocupă compartimentul posterior, situat înapoia cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este transparent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are consistență gelatinoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă posterior pata oarbă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul ciliar – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "fibrele circulare produc constricția pupilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele circulare contractate de parasimpatic, determină vederea de aproape",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele radiare sunt inervate de simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele radiare produc dilatarea pupilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile inexacte referitoare la mușchiul scăriței:",
+        "answers":  [
+                        {
+                            "text":  "reglează frecvența undei sonore",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amplifică vibrațiile sonore slabe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin contracție, diminuează vibrațiile sonore puternice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează înălțimea undei sonore",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Funcția principală a analizatorului vizual este:",
+        "answers":  [
+                        {
+                            "text":  "perceperea formei obiectelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "perceperea culorii obiectelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menținerea tonusului cortical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea echilibrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Simțul olfactiv, împreună cu simțul gustului, participă la:",
+        "answers":  [
+                        {
+                            "text":  "depistarea prezenței în aer a unor substanțe nocive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșarea secrețiilor digestive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aprecierea calității alimentelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depistarea prezenței în aer a unor substanțe mirositoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la membrana bazilară:",
+        "answers":  [
+                        {
+                            "text":  "mijlocul membranei bazilare rezonează cu frecvențe joase (5.000 Hz)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o structură comparabilă cu un rezonator cu coarde",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are particularitate de rezonanță",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are particularitate de elasticitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dacă un obiect nu poate fi văzut, el fiind poziționat în partea externă a câmpului vizual monocular stâng, poate fi lezat:",
+        "answers":  [
+                        {
+                            "text":  "tractul optic stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "partea externă a retinei ochiului stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tractul optic drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "chiasma optică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii care au două prelungiri ce pornesc de la polii opuși ai celulei se pot afla în:",
+        "answers":  [
+                        {
+                            "text":  "ganglionul Corti",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionul geniculat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule de susținere se pot găsi la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "mugurilor gustativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mucoasei olfactive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organului Corti",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maculelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la lama spirală:",
+        "answers":  [
+                        {
+                            "text":  "superior de ea se află rampa vestibulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se prinde pe columelă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este întregită de membrana bazilară a labirintului membranos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este întregită de membrana vestibulară Reissner",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule epiteliale senzoriale nu sunt:",
+        "answers":  [
+                        {
+                            "text":  "receptorii otolitici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele receptoare ale organului Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele mugurilor gustativi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele structuri sunt vascularizate:",
+        "answers":  [
+                        {
+                            "text":  "retina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul vitros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la corpusculii neurotendinoși Golgi:",
+        "answers":  [
+                        {
+                            "text":  "monitorizează, în anumite momente, tensiunea produsă în tendoane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt proprioreceptorii pentru sensibilitatea ce asigură simțul tonusului muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la prevenirea contracției excesive a mușchiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajută la prevenirea alungirii exagerate a mușchiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La care celule receptoare, citoplasma prezintă diferite prelungiri permanente acoperite de plasmalemă:",
+        "answers":  [
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugure gustativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de la nivelul maculelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule aflate sub forma a 3 șiruri, situate lateral de tunelul Corti",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuroni bipolari cu funcție de protoneuron putem întâlni în:",
+        "answers":  [
+                        {
+                            "text":  "bulbul olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul geniculat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurele gustativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Deutoneuronii căilor de conducere a următorilor analizatori străbat structuri osoase:",
+        "answers":  [
+                        {
+                            "text":  "vestibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cohlear",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vizual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibre elastice în fascicule groase se pot găsi la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "stratul reticular al hipodermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul dermului ce conține corpusculii Ruffini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul dermului ce conține corpusculii Meissner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul dermului ce conține discuri Merkel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Receptorii analizatorului gustativ sunt situați la nivelul următoarelor papile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "caliciforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "circumvalate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fungiforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Calea optică – afirmații reale:",
+        "answers":  [
+                        {
+                            "text":  "tractul optic se termină în lobul occipital, pe marginile scizurii calcarine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonii celulelor ganglionare retiniene sunt conectați cu coliculul cvadrigemen inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conduce impulsuri declanșate de acțiunea radiației cu lungimea de undă de 600 nm asupra unor neuroni unipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii bipolari realizează conexiuni doar cu celule fotoreceptoare din partea periferică a retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Receptori fazici pot fi:",
+        "answers":  [
+                        {
+                            "text":  "butonul olfactiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele cu conuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cu bastonașe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculii Vater-Pacini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dacă deplasăm un obiect de la 6 m la 25 cm în fața globului ocular:",
+        "answers":  [
+                        {
+                            "text":  "scade puterea de convergență a cristalinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește puterea de convergență a cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade raza de curbură a cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește raza de curbură a cristalinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

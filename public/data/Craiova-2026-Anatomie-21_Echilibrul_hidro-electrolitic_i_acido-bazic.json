@@ -1,0 +1,652 @@
+﻿[
+    {
+        "question":  "Homeostazia mediului intern depinde de echilibrul:",
+        "answers":  [
+                        {
+                            "text":  "leucocitelor și trombocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinelor și glucidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitaminelor și mineralelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidelor, electroliților, acizilor și bazelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonilor și enzimelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce proporție din greutatea corporală este reprezentată de apă, la un adult sănătos?",
+        "answers":  [
+                        {
+                            "text":  "40% la bărbat și 30% la femeie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "70% la bărbat și 60% la femeie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "60% la bărbat și 50% la femeie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "50% la bărbat și 60% la femeie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "55% la bărbat și 45% la femeie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aproximativ 1% din lichidul extracelular este reprezentat de:",
+        "answers":  [
+                        {
+                            "text":  "plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid transcelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid interstițial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Centrul nervos responsabil de declanșarea și reglarea senzației de sete este localizat în:",
+        "answers":  [
+                        {
+                            "text":  "cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipocamp",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cel mai puternic sistem tampon din organism este:",
+        "answers":  [
+                        {
+                            "text":  "sistemul tampon fosfat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul tampon al proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul acid carbonic–bicarbonat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul amoniac–ioni de amoniu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul tampon al clorurii de sodiu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cazul creșterii producției celulare de dioxid de carbon (de exemplu în efort fizic), mecanismul compensator imediat este:",
+        "answers":  [
+                        {
+                            "text":  "scăderea frecvenței respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea directă a secreției de bicarbonat în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea frecvenței și amplitudinii respirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea reabsorbției bicarbonatului la nivel renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea centrului respirator din trunchiul cerebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Compartimentul extracelular include:",
+        "answers":  [
+                        {
+                            "text":  "lichidul interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul transcelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasma",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfa",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la intrarea și eliminarea apei în organism, sunt corecte următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "apa este eliminată prin rinichi sub formă de urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în general, aportul de apă nu este egal cu pierderile de apă din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa pătrunde în organism prin ingestia de alimente și lichide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa este eliminată prin plămâni odată cu aerul expirat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa poate fi produsă în organism în urma reacțiilor metabolice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lichidul transcelular include:",
+        "answers":  [
+                        {
+                            "text":  "transpirația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul cerebrospinal (cefalorahidian)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichid din pericard/pleură/peritoneu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "albumina plasmatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul sinovial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lichidul extracelular conține cantități mari de:",
+        "answers":  [
+                        {
+                            "text":  "ioni organici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bicarbonat (HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Cl\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la diferențele de compoziție dintre plasmă și lichidul interstițial, care dintre următoarele afirmații sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "plasma nu conține proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasma este bogată în proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul interstițial este sărac în proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul interstițial este mai bogat în proteine decât plasma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ambele au aceeași concentrație de proteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lichidul intracelular se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "concentrație în general ridicată de proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cantități mici de Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cantități mari de K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "predominanța Na\u003csup\u003e+\u003c/sup\u003e față de K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrație foarte scăzută de proteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoare afirmații despre osmoză sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "solviții atrag apa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa se deplasează din regiunea cu concentrație mică de solviți spre regiunea cu concentrație mare de solviți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa se deplasează din regiunea cu concentrație mare de solviți spre regiunea cu concentrație mică de solviți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă difuziunea apei printr-o membrană semipermeabilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa se deplasează spre regiunea cu concentrație mai mare de solvent",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele situații stimulează senzația de sete?",
+        "answers":  [
+                        {
+                            "text":  "scăderea concentrației solviților din plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea volumului sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea concentrației solviților din plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gura uscată prin scăderea secreției salivare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea volumului plasmatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre osmoreceptori sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "sunt localizați în talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se „zbârcesc” și se depolarizează când crește concentrația solviților",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scad senzația de sete când crește concentrația solviților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află în hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimit impulsuri către cortex pentru a stimula senzația de sete",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre sistemul renină-angiotensină-aldosteron sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "renina este eliberată de rinichi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "angiotensina II inhibă senzația de sete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "angiotensinogenul este o proteină sintetizată în ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "angiotensina II stimulează secreția de aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "angiotensina I este transformată în angiotensina II în ficat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la aldosteron și sistemul renină–angiotensină–aldosteron sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "aldosteronul scade reabsorbția ionilor de sodiu la nivel tubular renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteronul este un hormon corticosuprarenalian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "angiotensina II stimulează secreția de aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele de apă urmează ionii de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa este reabsorbită independent de sodiu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre Na\u003csup\u003e+\u003c/sup\u003e sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "atunci când pierderile sunt mai mari decât aportul rezultă creșterea presiunii arteriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atunci când pierderile sunt mai mari decât aportul rezultă scăderea volumului plasmatic și scăderea presiunii arteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate cauza edeme și creștere în greutate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 90% din cationii lichidului extracelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atunci când aportul este mai mare decât pierderile rezultă retenție de apă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre K\u003csup\u003e+\u003c/sup\u003e sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "intervine în activitatea electrică a nervilor și mușchilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cationul extracelular cel mai important",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excesul poate provoca fibrilații cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excesul cauzează aritmii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în lichidul extracelular contribuie la reglarea echilibrului acido-bazic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre Cl\u003csup\u003e-\u003c/sup\u003e sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "este aproape totdeauna legat de Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este excretat în sucul gastric sub forma acidului clorhidric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contribuie la stabilitatea presiunii osmotice intra și extracelulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este reabsorbit de regulă în porțiunea proximală a tractului gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai comun anion extracelular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Rezistența la curgere a sângelui este influențată de:",
+        "answers":  [
+                        {
+                            "text":  "lungimea vaselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diametrul vasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul de ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vâscozitatea sanguină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul sângelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vâscozitatea sanguină depinde de:",
+        "answers":  [
+                        {
+                            "text":  "presiunea coloid-osmotică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proporția globulelor roșii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diametrul vasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proporția solviților în lichidul sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lungimea vasului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemele pot apărea prin următoarele mecanisme:",
+        "answers":  [
+                        {
+                            "text":  "creșterea presiunii hidrostatice capilare (ex. tromboză venoasă, insuficiență cardiacă)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hiperventilație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea presiunii coloid-osmotice prin albumină crescută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea volumului extracelular prin retenție (insuficiență renală)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea proteinelor plasmatice (malnutriție, boli hepatice/renale, permeabilitate capilară crescută)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Reglarea echilibrului acido-bazic include:",
+        "answers":  [
+                        {
+                            "text":  "intervenția rinichilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrul respirator din trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția de insulină ca mecanism principal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sisteme tampon acido-bazice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbția cutanată de apă ca mecanism principal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la ionii de calciu sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "reprezintă principalul anion extracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt reglați de calcitonina secretată de tiroidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol în contracția musculară și conducerea nervoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt reglați de hormonii glandelor paratiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu intervin în procesul de coagulare a sângelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre acizi și baze sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "o bază este un compus chimic care preia ioni de hidrogen dintr-o soluție și lasă un exces de ioni hidroxil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul clorhidric este un acid tare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul carbonic este un acid slab",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un acid este un compus chimic care eliberează ioni de hidrogen în soluție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul carbonic este un acid tare",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

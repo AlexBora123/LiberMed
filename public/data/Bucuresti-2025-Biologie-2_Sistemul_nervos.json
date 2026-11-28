@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Precizați unde pot fi localizați neuroni cu formă stelată:",
+        "answers":  [
+                        {
+                            "text":  "ganglionul Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionul Scarpa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scoarța cerebeloasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mucoasa olfactivă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la nervii splanhnici sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "conțin fibre vegetative adrenergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au originea în coarnele medulare laterale T5-T12",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fac sinapsă în ganglionii laterovertebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați din fibre amielinice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se distribuie viscerelor toracelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre fasciculele următoare se încrucișează la nivelul bulbului:",
+        "answers":  [
+                        {
+                            "text":  "rubrospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spinobulbar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piramidal încrucișat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spinotalamic lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spinocerebelos direct",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre nervii cranieni au la nivelul originii aparente raport inferior cu piramida bulbară:",
+        "answers":  [
+                        {
+                            "text":  "hipoglos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trigemen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abducens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glosofaringian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oculomotor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre substanța albă a emisferelor cerebrale este adevărată informația:",
+        "answers":  [
+                        {
+                            "text":  "intră în alcătuirea comisurii albe anterioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "delimitează ventriculul III",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă mielină produsă de celulele Schwann",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează nucleii bazali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește fibre de proiecție, spinotalamice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reprezintă un efect al stimulării sistemului nervos vegetativ simpatic:",
+        "answers":  [
+                        {
+                            "text":  "creșterea secreției exocrine a pancreasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relaxarea sfincterului vezical intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea secreției intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția pupilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția sfincterelor digestive",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele elemente se observă pe fața posterioară a trunchiului cerebral:",
+        "answers":  [
+                        {
+                            "text":  "ventriculul III",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul abducens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lama cvadrigemină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apeductul mezencefalic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vermisul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele reflexe se închid în măduva spinării:",
+        "answers":  [
+                        {
+                            "text":  "reflexul cardioaccelerator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reflexul de deschidere a ochilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexul pupiloconstrictor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexul de deglutiție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexul lacrimal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii nervi cranieni conțin fibre postganglionare:",
+        "answers":  [
+                        {
+                            "text":  "nervul IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul V",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul VI",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul III",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Inervația senzitivă a tegumentului frunții este asigurată de:",
+        "answers":  [
+                        {
+                            "text":  "nervul maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul facial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul oftalmic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul mandibular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reflexele miotatice se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "pot determina extensia gambei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se numesc și reflexe de flexie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au neuronul eferent cu originea în cornul posterior medular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au neuronul aferent localizat în ganglionii laterovertebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt polisinaptice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația adevărată privind ramura ventrală a nervului spinal:",
+        "answers":  [
+                        {
+                            "text":  "se formează prin unirea rădăcinilor anterioară și posterioară ale nervului spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea nervilor splanhnici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre ce intră în rădăcina ventrală a nervului spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are numai fibre somatomotorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre rolurile nevrogliilor se numără următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "fagocitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza de ADN cedat neuronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trofic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteză de mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "susținere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secționarea transversală a jumătății drepte a măduvei spinării la nivel T2 determină:",
+        "answers":  [
+                        {
+                            "text":  "dispariția controlului voluntar al mâinii drepte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pierderea sensibilității tactile fine a policelui stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imposibilitatea rotației spre dreapta a gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dispariția sensibilității termice a policelui drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciunul de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii pot fi considerați efectori ai unor reflexe polisinaptice:",
+        "answers":  [
+                        {
+                            "text":  "parotida",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "m. cvadriceps",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfincterul irisului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sudoripare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce fel de neuroni se găsesc în alcătuirea substanței cenușii a trunchiului cerebral:",
+        "answers":  [
+                        {
+                            "text":  "vegetativi parasimpatici adrenergici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuroni de origine ai fibrelor senzoriale ale nervilor cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuroni ai căror axoni ajung pe scoarța cerebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ai căilor ascendente ale sensibilităților",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciunul de mai sus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se proiectează fasciculul spinotalamic lateral:",
+        "answers":  [
+                        {
+                            "text":  "în aria somestezică primară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în girul postcentral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe fața laterală a emisferei cerebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate de mai sus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciunul de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele parasimpatice ale nervului X inervează:",
+        "answers":  [
+                        {
+                            "text":  "diafragma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mugurii gustativi din treimea posterioară a limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un organ situat atât în epigastru, cât și în hipocondrul stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurii gustativi de la rădăcina limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda submandibulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde pot fi localizați neuronii ovalari:",
+        "answers":  [
+                        {
+                            "text":  "bulbul olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii spinali de pe tractul rădăcinii posterioare a nervului spinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionul Scarpa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coarnele anterioare medulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fibrele simpatice mielinice preganglionare sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "străbat trunchiul nervului spinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fac sinapsă intramural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi axoni ai neuronilor din coarnele laterale medulare care nu fac sinapsă laterovertebrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trec prin ramura anterioară a nervului spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce conține rădăcina anterioară a nervului spinal:",
+        "answers":  [
+                        {
+                            "text":  "neuroni visceromotori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre viscerosenzitive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuroni somatomotori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre somatosenzitive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul extrapiramidal are neuronii localizați astfel:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul coarnelor laterale medulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în substanța cenușie ce acoperă piramidele bulbare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în nucleii motori ai nervilor cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul mezencefalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul căror structuri pot ajunge prelungirile celulifuge ale neuronilor trunchiului cerebral:",
+        "answers":  [
+                        {
+                            "text":  "scoarța cerebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mugurii gustativi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretelui gastric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cine inervează musculatura laringelui:",
+        "answers":  [
+                        {
+                            "text":  "un nerv cu raporturi superioare cu nervul pneumogastric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un nerv cu originea aparentă în șanțul retroolivar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre cu originea în coarnele medulare anterioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre visceromotorii parasimpatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre arcul reflex sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "calea aferentă are un neuron cu formă sferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă fibre celulipete lungi care ajung la receptor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are întotdeauna un neuron de asociație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un mecanism de răspuns la un stimul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fasciculul Gowers sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "străbate puntea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un fascicul ascendent situat la periferia cordonului lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă o aferență a cerebelului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are 2 neuroni pe cale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Măduva prelungită are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "prezintă fasciculul gracilis pe toată lungimea ei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu prezintă pe toată lungimea canalul ependimar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are substanța cenușie organizată sub formă de nuclei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține fibre de proiecție corticale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce au în comun fasciculele spinotalamice:",
+        "answers":  [
+                        {
+                            "text":  "conțin fibre somatice mielinice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conduc sensibilitate exteroceptivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formate de către deutoneuroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se încrucișează la nivel medular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se pot opri fibrele corticonucleare:",
+        "answers":  [
+                        {
+                            "text":  "în nucleul accesor al oculomotorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în nucleii bazali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în nucleul parasimpatic pelvin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în nucleii cerebeloși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sinapsele chimice se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "se pot realiza cu celule cu rol endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt bidirecționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "necesită zone de rezistență electrică minimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt o conexiune morfologică între doi neuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cortul cerebelului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "are superior de el girul occipitotemporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din cele 3 foițe ale meningelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă țesut conjunctiv fibros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "delimitează trunchiul de cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ventriculul IV sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "prezintă 2 orificii de comunicare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este delimitat anterior de 2 etaje ale trunchiului cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat intranevraxial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă orificiile interventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre fornix:",
+        "answers":  [
+                        {
+                            "text":  "realizează legătura între hipocamp și hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se distinge pe fața medială a emisferei cerebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din fibre mielinice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trece superior de talamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii nervi conțin fibre ce traversează orbita:",
+        "answers":  [
+                        {
+                            "text":  "oftalmic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oculomotor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "abducens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maxilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul optic sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "intră în orbită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă perechea I de nervi cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traiectul său ocolește trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un nerv senzorial cu originea reală în celulele multipolare din retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii nervi sunt formați doar din prelungiri celulipete:",
+        "answers":  [
+                        {
+                            "text":  "olfactiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acustico-vestibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oftalmic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fibrele de proiecție ale emisferelor cerebrale sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "includ fibrele fasciculului spinotalamic lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează motilitatea voluntară a mușchilor hemifaciesului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ fornixul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se termină la nivelul ariei motorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele elemente aparțin feței bazale a emisferei cerebrale:",
+        "answers":  [
+                        {
+                            "text":  "șanțul hipocampic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "șanțul Rolando",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șanțul occipito-temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipocampul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neuronii somatosenzitivi sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "se găsesc în ganglionul spinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axonii lor străbat cordonul posterior medular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se distribuie proprioreceptorilor tegumentari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă dendrite lungi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Meningele spinal prezintă:",
+        "answers":  [
+                        {
+                            "text":  "piamater, în contact cu substanța albă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arahnoida, o tunică vasculară profundă față de piamater",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spațiul subdural cu lichid cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duramater ce delimitează canalul ependimar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sensibilitatea interoceptivă sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este o cale polisinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face stație talamică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are deutoneuronul în coarnele laterale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca receptori corpusculii lamelați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pedunculii cerebeloși superiori se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "leagă fața posterioară a trunchiului de cerebel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formați din fibre comisurale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin fibre aferente cerebeloase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin fibre eferente medulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sensibilitățile tactilă fină și simțul poziției:",
+        "answers":  [
+                        {
+                            "text":  "conțin neuronul trei în talamus, de aceeași parte cu partea stimulată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "protoneuronul decusează bulbar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au receptori localizați la nivelul acelorași structuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează singurele fascicule ale cordonului posterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce inervează fibrele parasimpatice ale nervului facial:",
+        "answers":  [
+                        {
+                            "text":  "mugurii gustativi de la nivelul corpului limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul pielos al gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda parotidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa nazală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul vag putem afirma:",
+        "answers":  [
+                        {
+                            "text":  "determină creșterea secreției pancreatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimite fibre de-a lungul curburii mari a stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "străbate mediastinul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă ganglioni în peretele vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile corecte legate de sinapsele electrice:",
+        "answers":  [
+                        {
+                            "text":  "aparțin sistemului nervos periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în miocard",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt bidirecționale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupun existența zonelor de rezistență electrică minimă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Efectele secționării fibrelor vagale pot fi:",
+        "answers":  [
+                        {
+                            "text":  "stimularea secreției pancreatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea secreției acide gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhodilatație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "midriază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce se caracterizează reflexele condiționate:",
+        "answers":  [
+                        {
+                            "text":  "necesită procesiunea excitantului absolut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se pot stinge prin inhibiție corticală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt înnăscute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "implică arii corticale ale analizatorilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul accesor sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "are originea aparentă posterior de oliva bulbară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are două rădăcini motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este singurul nerv cranian care se distribuie la nivelul gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre cu originea în nucleul accesor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile corecte despre cerebel:",
+        "answers":  [
+                        {
+                            "text":  "delimitează anterior ventriculul IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă 3 lobuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește aferențe medulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extirparea lui determină adinamie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre corpusculii senzitivi putem afirma:",
+        "answers":  [
+                        {
+                            "text":  "răspund la stimuli prin variații de potențial gradate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt o componentă a actului reflex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe pluricelulare, cu celule conjunctive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc la nivelul tegumentului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Coarnele posterioare medulare au următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "între ele și cele laterale se găsește substanța reticulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează coloane medulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin toți deutoneuronii sensibilității exteroceptive a trunchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt lungi și subțiri față de cele anterioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fasciculul spinocerebelos dorsal sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "are traiect ascendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are raporturi mediale cu fasciculul corticospinal lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "străbate toate etajele trunchiului cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din deutoneuroni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Deutoneuronii sensibilității termice se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "axonii lor se proiectează în aria somestezică I",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prelungirile lor celulipete formează rădăcina dorsală a nervului spinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în punte, pentru sensibilitatea termică de la nivelul feței",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează un fascicul situat superficial de fasciculul vestibulocerebelos lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neuronii din structura medulosuprarenalei sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "eliberează un antagonist al adrenalinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primesc ca mediator acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primesc fibre preganglionare simpatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primesc axoni care au străbătut ganglionii laterovertebrali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Raporturile de vecinătate ale talamusului sunt următoarele:",
+        "answers":  [
+                        {
+                            "text":  "lateral și superior – nucleii bazali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anterior – epifiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "posterior – cerebelul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior – hipotalamusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii motori medulari pot primi aferențe de la:",
+        "answers":  [
+                        {
+                            "text":  "ariile motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezencefal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii spinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii bazali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul trohlear are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "inervează un mușchi intrinsec al globului ocular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este singurul care are originea în mezencefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un nerv motor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi controlat prin fibre corticonucleare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fasciculul olivospinal putem afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "ajunge la nivelul coarnelor anterioare medulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat la nivelul cordonului lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un fascicul extrapiramidal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coordonează motilitatea voluntară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre nervii pelvieni:",
+        "answers":  [
+                        {
+                            "text":  "fac sinapsă în ganglioni intramurali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt nervi motori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin fibre postganglionare colinergice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au originea în coarnele medulare laterale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

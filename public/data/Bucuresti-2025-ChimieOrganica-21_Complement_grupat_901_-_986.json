@@ -1,0 +1,2152 @@
+﻿[
+    {
+        "question":  "Sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "D-manitolul este folosit la obținerea rășinilor de tip gliptal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "novolacul are o macromoleculă filiformă în care nucleele fenolice sunt unite prin punți metilenice în toate cele trei poziții active (o, o’ și p)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în formarea glucopiranozei prin ciclizarea glucozei sunt implicate gruparea -OH din poziția 4 și gruparea carbonil din poziția 1",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionul tartrat există în reactivul Fehling",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un alcan are formula C\u003csub\u003e3x\u003c/sub\u003eH\u003csub\u003e4x+8\u003c/sub\u003e. Următoarele afirmații despre alcan sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "are 3 izomeri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are formula brută C\u003csub\u003e3\u003c/sub\u003eH\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "raportul masic este C:H = 27:5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are 6 radicali monovalenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "hidrochinona nu poate reacționa cu potasiul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionul bicarbonat HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e este un acid mai slab decât fenolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acidul p-clorobenzoic este mai tare decât acidul p-nitrobenzoic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hexaclorciclohexanul are același conținut de clor ca și 1,1,4,4-tetracloro 2-butena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se obține propanal în transformările:",
+        "answers":  [
+                        {
+                            "text":  "oxidarea propanolului cu soluție acidă de KMnO\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reducerea acroleinei în prezența Ni, urmată de tratare cu soluție acidă de K\u003csub\u003e2\u003c/sub\u003eCr\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e7\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adiția apei la propină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția 1,1,2 tricloropropanului cu soluție apoasă de NaOH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la compusul 3 metil-2,5 heptadien-4-ona sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "se obține prin condensarea crotonică a etanalului cu butanona (2:1), butanona fiind componenta metilenică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se obține prin condensarea crotonică dintre propanal și acetonă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă patru izomeri geometrici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin hidrogenare în prezența Ni formează un compus care prezintă patru stereoizomeri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conțin același număr de atomi de carbon:",
+        "answers":  [
+                        {
+                            "text":  "un mol acid lauric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doi moli de acid citric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doi moli clorură de benzoil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doi moli formiat de amil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmații adevărate despre xantogenatul de celuloză:",
+        "answers":  [
+                        {
+                            "text":  "se obține din celuloză și reactiv Schweitzer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se obține din celuloză, CS\u003csub\u003e2\u003c/sub\u003e și NaOH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se folosește la obținerea celofanului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se folosește la obținerea mătăsii artificiale acetat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reacționează cu iodul:",
+        "answers":  [
+                        {
+                            "text":  "amiloza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amilopectina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celuloza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trioleina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt reacții de hidroliză:",
+        "answers":  [
+                        {
+                            "text":  "acetat de amil + apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maltoză + apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acid propionic + apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fenilacetilenă + apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt roluri ale proteinelor:",
+        "answers":  [
+                        {
+                            "text":  "biocatalizatori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul unor compuși în organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezervă energetică, 1 g proteină furnizează 17,6 J",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rol în imunitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmații adevărate:",
+        "answers":  [
+                        {
+                            "text":  "sărurile de amoniu sunt solubile în apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un mol adrenalină reacționează cu trei moli Na",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "albastru de anilină conține 37 atomi de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "-OCH\u003csub\u003e3\u003c/sub\u003e este grupare auxocromă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se obțin fenoxizi prin tratarea fenolului cu:",
+        "answers":  [
+                        {
+                            "text":  "etanolat de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "NaOH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Na",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "FeCl\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt reacții catalizate de AICl\u003csub\u003e3\u003c/sub\u003e umedă:",
+        "answers":  [
+                        {
+                            "text":  "iodurarea benzenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția Nenițescu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "clorurarea etilbenzenului la catena laterală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "obținerea cumenului din propenă și benzen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin explozia a 2 moli trinitrat de glicerină se formează:",
+        "answers":  [
+                        {
+                            "text":  "5 moli H\u003csub\u003e2\u003c/sub\u003eO",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3 moli N\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "6 moli CO\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "0,5 moli O\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt lichide:",
+        "answers":  [
+                        {
+                            "text":  "n-pentan",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2-butina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alcool polivinilic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trinitrat de glicerină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conțin numai atomi de carbon primari:",
+        "answers":  [
+                        {
+                            "text":  "trimetilamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cadaverina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciclohexan",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Clorura de acetil reacționează cu:",
+        "answers":  [
+                        {
+                            "text":  "Ala-Ser-Gli-Val în raport molar 1:1",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetat de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etanol, într-o reacție reversibilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fenol, în prezența AICl\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "ianona are NE=4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin încălzirea soluției de clorură de benzendiazoniu la 50°C se obține fenol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin hidroliza zaharozei se obține un amestec racemic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin tratarea bromurii de fenil cu amestec nitrant se obține majoritar para-nitro brombenzen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu corespund unor perechi de izomeri de funcțiune:",
+        "answers":  [
+                        {
+                            "text":  "acizii carboxilici cu esterii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcoolii cu eterii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii monoaminici monocarboxilici cu nitroderivații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cicloalchenele cu alcanii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reacționează în raport 1:1 cu KOH:",
+        "answers":  [
+                        {
+                            "text":  "acidul glutamic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul stearic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fenolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etanolul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu dau reacții de eliminare următorii compuși:",
+        "answers":  [
+                        {
+                            "text":  "alcoolul tețbutilic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neopentanolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bromura de sec-butil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pirogalolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se degajă hidrogen din reacțiile:",
+        "answers":  [
+                        {
+                            "text":  "Fe + HCl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etanolat de sodiu + HCl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția Lebedev",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etanol + sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte sunt:",
+        "answers":  [
+                        {
+                            "text":  "nu toți izomerii C\u003csub\u003e3\u003c/sub\u003eH\u003csub\u003e9\u003c/sub\u003eN pot fi acilați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esterificarea este o reacție de acilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alchilarea anilinei cu oxidul de etenă formează celosolvul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clorura de fenil alchilează benzenul cu formarea unui compus cu nesaturarea 8",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false despre acetatul de sodiu sunt:",
+        "answers":  [
+                        {
+                            "text":  "este un amfiion",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este derivat funcțional al acidului acetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reacția cu clorura de acetil formează anhidrida acetică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în reacția cu etanolul formează acetatul de etil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte despre fenol sunt:",
+        "answers":  [
+                        {
+                            "text":  "cuplează cu clorura de benzen diazoniu în mediu acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează p-hidroxi acetofenona în reacție cu clorura de acetil, în absența catalizatorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu dă reacție cu NaHCO\u003csub\u003e3\u003c/sub\u003e, dar dă reacție cu Na\u003csub\u003e2\u003c/sub\u003eCO\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se poate obține din reacția fenoxidului de sodiu cu H\u003csub\u003e2\u003c/sub\u003eS",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot da reacții de condensare în raport de 2 la 1:",
+        "answers":  [
+                        {
+                            "text":  "fenolul și formaldehida, pentru formare novolac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicina si valina, pentru formarea unei tripeptide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "benzaldehida și ciclohexanona",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metanol și acid succinic pentru formare de diester",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte despre următoarele amine: 1) metilamina, 2) dimetilamina, 3) o-toluidina, 4) anilina, 5) N-metil anilina și 6) acidul sulfanilic:",
+        "answers":  [
+                        {
+                            "text":  "pK\u003csub\u003eb\u003c/sub\u003e al aminei 2 este cel mai mic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot participa la reacții de diazotare numai amina 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot participa la reacții de cuplare numai aminele 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "K\u003csub\u003eb\u003c/sub\u003e a aminei 5) \u003c K\u003csub\u003eb \u003c/sub\u003e a aminei 4)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre următorii compuși, nu dau reacție Tollens:",
+        "answers":  [
+                        {
+                            "text":  "zaharoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2-butina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "butanona",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre următorii compuși, dau reacție Tollens de oxido-reducere:",
+        "answers":  [
+                        {
+                            "text":  "1-hexina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trehaloza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta reducătoare din zahărul invertit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acroleina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile incorecte sunt:",
+        "answers":  [
+                        {
+                            "text":  "un mol de Tollens reacționează cu maxim 90 g glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,5 moli glucoză formează 0,5 moli oxid cupros în reacția cu reactivul Fehling",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la oxidarea energică 2,3-dimetil-2-butena consumă mai mult agent oxidant decât 2 butena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un mol de glioxal, prin reacția Tollens, determină depunerea a 432 g argint",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La hidroliza produșilor de reacție, din următoarele reacții, se obțin grupări carboxil:",
+        "answers":  [
+                        {
+                            "text":  "cianură de potasiu plus clorură de fenil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alchilarea benzenului cu cloroform",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amonooxidarea metanului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetonă plus acid cianhidric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile adevărate despre celuloză sunt:",
+        "answers":  [
+                        {
+                            "text":  "este produs de polimerizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură filiformă și formula -(C\u003csub\u003e6\u003c/sub\u003eH\u003csub\u003e10\u003c/sub\u003eO\u003csub\u003e5\u003c/sub\u003e)\u003csub\u003en\u003c/sub\u003e-",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "81 kg de celuloză conțin 500 unități de β-glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are proprietăți hidroscopice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false despre clorura de propanoil sunt:",
+        "answers":  [
+                        {
+                            "text":  "nu poate forma anhidrida propionică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reacția cu benzenul formează propilbenzenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cu amoniacul formează un compus cu caracter neutru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează din acidul acetic și pentaclorura de fosfor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false despre p-toluidină sunt:",
+        "answers":  [
+                        {
+                            "text":  "se oxidează direct la acid p-aminobenzoic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se identifică în reacția cu clorura ferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu dă reacții de cuplare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are caracter bazic mai puternic decât anilina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false despre izopropanol sunt:",
+        "answers":  [
+                        {
+                            "text":  "se deshidratează la propină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se obține prin adiția apei la propină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se oxidează la acetonă, având catalizator cuprul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se obține prin reducerea acetonei în prezența etanolului și a sodiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false despre tripeptida Ile-Ser-Glu sunt:",
+        "answers":  [
+                        {
+                            "text":  "conține 3 legături peptidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un mol tripeptidă consumă 2 moli de agent de acilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripeptida are 4 C asimetrici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "Ser-Glu-Ile este o tripeptidă izomeră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se obțin prin reacții de policondensare:",
+        "answers":  [
+                        {
+                            "text":  "nailon 6",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "polimetacrilatul de metil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "polietilentereftalatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poliacetatul de vinil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se dă schema de reacții: \u003cbr\u003e CH\u003csub\u003e3\u003c/sub\u003e-CH\u003csub\u003e2\u003c/sub\u003e-Br → .......... → A \u003cbr\u003e Știind că substanța A are formula moleculară C\u003csub\u003e4\u003c/sub\u003eH\u003csub\u003e5\u003c/sub\u003eO\u003csub\u003e4\u003c/sub\u003eCl și ca intermediar se obține un dinitril, sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "în sinteza ei sunt 3 reacții de substituție, o reacție de eliminare și una de adiție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține 30% Cl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanța A are 2 stereoizomeri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în sinteza ei sunt 2 reacții de substituție, 2 reacții de eliminare și una de adiție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se poate obține fenol din:",
+        "answers":  [
+                        {
+                            "text":  "din săruri de benzendiazoniu la t°C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produsul de sulfonare al benzenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxidarea cumenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "decarboxilarea acidului salicilic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre olefinele următoare prezintă stereoizomeri:",
+        "answers":  [
+                        {
+                            "text":  "2,5 dimetil 3 hexena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3 metil 1 hexena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3 metil 2 hexena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 cloro 2 butena",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se obțin în mod direct:",
+        "answers":  [
+                        {
+                            "text":  "acid β-naftalinsulfonic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "β-nitronaftalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iodura de metil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "β-cloronaftalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se alchilează catalitic benzenul cu etena în vederea obținerii etilbenzenului. Se obține un amestec lichid ce conține etilbenzen (A), dietilbenzen (B) și benzen (C) nereacționat, ce se caracterizează prin fracțiile molare: X\u003csub\u003eA\u003c/sub\u003e= 0,625, X\u003csub\u003eB\u003c/sub\u003e = 0,25. Este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "raportul molar între produșii de reacție este 5:2:1",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "randamentul de transformare a benzenului este 71,42%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conversia utilă este 62,5%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conversia totală este 87,5%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Purificarea unei alchene de urme de acetilenă se poate face cu:",
+        "answers":  [
+                        {
+                            "text":  "[Ag(NH\u003csub\u003e3\u003c/sub\u003e)\u003csub\u003e2\u003c/sub\u003e]OH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "H\u003csub\u003e2\u003c/sub\u003e/Ni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "Pd/Pb\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "K\u003csub\u003e2\u003c/sub\u003eCr\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e7\u003c/sub\u003e/H\u003csub\u003e2\u003c/sub\u003eSO\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificarea propinei în prezența unei alchene se face prin:",
+        "answers":  [
+                        {
+                            "text":  "reacția cu reactivul Tollens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxidarea cu K\u003csub\u003e2\u003c/sub\u003eCr\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e7\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxidarea cu KMnO\u003csub\u003e4\u003c/sub\u003e și Na\u003csub\u003e2\u003c/sub\u003eCO\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "decolorarea apei de brom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se dă hidrocarbura A care prezintă izomerie geometrică și are NE = 9. Prin adiția unui mol de H\u003csub\u003e2\u003c/sub\u003e se obține compusul B, ce prezintă același număr de stereoizomeri ca și compusul A. Este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "denumirea hidrocarburii A este 1,2-difenil propena",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hibridizările atomilor de carbon din A sunt numai sp\u003csup\u003e2\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "denumirea hidrocarburii A este 1,3-difenil propena",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formula moleculară cea mai simplă este pentru A este C\u003csub\u003e15\u003c/sub\u003eH\u003csub\u003e14\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Etilenglicolul, produs cu largi utilizări practice, se fabrică industrial prin hidroliza oxidului de etenă. Următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "este utilizat pentru obținerea acetatului de vinil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa de etilenglicol ce se obține din 2000 kg oxid de etenă de puritate 99%, conform unui randament de 82% este de 2287,8 kg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "știind că oxidul de etenă s-a obținut cu un randament de 60 %, volumul de etenă utilizat este de 1680 m\u003csup\u003e3\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "legătura C-O din oxidul de etenă se desface ușor sub influența apei, în prezență de FeCl\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se consideră substanțele: (I) acid formic, (II) glucoza, (III) acid succinic, (IV) acetona, (V) ciclobutanol, (VI) aldehida formică. Au caracter reducător:",
+        "answers":  [
+                        {
+                            "text":  "I și VI",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "I, III, V și VI",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "I, II, V și VI",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "I, III, și VI",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hexozele naturale izomere cu formula C\u003csub\u003e6\u003c/sub\u003eH\u003csub\u003e12\u003c/sub\u003eO\u003csub\u003e6\u003c/sub\u003e pot diferi prin:",
+        "answers":  [
+                        {
+                            "text":  "orientarea hidroxilului glicozidic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sensul de rotație a planului luminii polarizate cu același unghi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul de grupări OH secundar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "numărul de atomi de C asimetrici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acidul antranilic (acidul orto-aminobenzoic) sunt adevărate afirmațiile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este o substanță solubilă în apă, solidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are caracter amfoter",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate obține din orto-toluidină prin oxidare cu soluție de K\u003csub\u003e2\u003c/sub\u003eCr\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e7\u003c/sub\u003e și H\u003csub\u003e2\u003c/sub\u003eSO\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este izomer de funcțiune cu p-nitrotoluenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Formarea legăturilor de hidrogen la alcooli explică:",
+        "answers":  [
+                        {
+                            "text":  "solubilitatea în apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "punctul de fierbere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "caracterul acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fermentația alcoolică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Atomul de azot este legat de un atom de C în:",
+        "answers":  [
+                        {
+                            "text":  "produsul rezultat în urma reacției compușilor carbonilici cu DNPH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nitrobenzenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alanină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nitroceluloză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt produși de degradare a organismelor animale:",
+        "answers":  [
+                        {
+                            "text":  "nicotina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "putresceina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimetilamina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cadaverina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trei molecule de acetonă se condensează crotonic după schema: \u003cbr\u003e\nA (cc) + A (cm) + A (cc) \u003cbr\u003e\nunde cc = componenta carbonilică, iar cm = componenta metilenică. Compusul rezultat adiționează 2 moli de brom, apoi este redus cu hidruri complexe în soluție eterică. Este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "compusul are 3 stereoizomeri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se obține un compus cu 3 atomi de C asimetrici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se obține un compus cu 2 atomi de C asimetrici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compusul are 4 stereoizomeri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre produșii obținuți din condensarea crotonică a formaldehidei, acetonei și butanonei (butanona fiind componentă dimetilenică), sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "au NE=2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă 4 izomeri geometrici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt izomeri cu 2-etilidenciclohexanona",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin reducerea lor cu Na și etanol se obțin 8 stereoizomeri (în total)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fenoli sunt adevărate enunțurile:",
+        "answers":  [
+                        {
+                            "text":  "acidul carbolic, crezolii și timolul fac parte din aceeași serie omologă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidrochinona și rezorcina sunt substanțe izomere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "orcina și hidrochinona sunt omologi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timolul, rezorcina și crezolii sunt substanțe dezinfectante",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "10 moli de butan este încălzit într-un recipient închis la 150°C în prezență de AICl\u003csub\u003e3\u003c/sub\u003e umedă. Dacă în amestecul de reacție se află 7,9 moli de izobutan, sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "procentul de butan nereacționat este de 20%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "s-au transformat 9 moli de butan",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "randamentul transformării este 79%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "k\u003csub\u003ec\u003c/sub\u003e este 3,76",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trehaloza și lactoza sunt substanțe izomere deoarece:",
+        "answers":  [
+                        {
+                            "text":  "au o legătură eterică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "provin din condensarea a 2 monozaharide izomere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt dizaharide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au același număr de grupe OH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O substanță A, cu formula C\u003csub\u003e5\u003c/sub\u003eH\u003csub\u003e10\u003c/sub\u003eO reacționează cu DNPH, dar nu reacționează cu reactivul Fehling. Ea adiționează un mol de hidrogen prin hidrogenare catalitică, transformându-se în substanța B, care se trece peste AI\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e3\u003c/sub\u003e la 300-400°C, transformându-se în compusul C. Știind că substanța A are un atom de C terțiar, sunt adevărate enunțurile:",
+        "answers":  [
+                        {
+                            "text":  "compusul C are 2 stereoizomeri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanța B are 2 stereoizomeri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța A este 3-metilbutanona",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța A este 2-metilbutanal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se oxidează benzenul în prezența catalizatorului V\u003csub\u003e2\u003c/sub\u003eO\u003csub\u003e5\u003c/sub\u003e, obținându-se compusul A, care poate elimina apă, transformându-se în compusul B. Compusul A poate să adiționeze HBr, conducând la compusul C, care în prezența soluției apoase de NaOH duce la compusul D. Despre D sunt adevărate enunțurile:",
+        "answers":  [
+                        {
+                            "text":  "este un compus organic cu funcțiune mixtă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un compus achiral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în compoziția vinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacționează cu 2 moli de NaOH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre mătasea artificială cuproxam:",
+        "answers":  [
+                        {
+                            "text":  "este un produs obținut în urma unui procedeu chimic din celuloză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se obține prin tratarea celulozei cu amestec de anhidridă acetică și acid acetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se obține prin intermediul unui compus rezultat din tratarea celulozei cu NaOH și CS\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este obținută în urma unui procedeu fizic, de dizolvare a celulozei în reactivul Schweitzer, urmat de filare și de trecere prin soluție acidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt adevărate enunțurile despre glucide, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "glucoza are un număr dublu de enantiomeri față de fructoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoza cu ciclu 1-4 este de formă furanozică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicerina este o trioză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monozaharidele sunt substanțe lichide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se poate obține fenol din:",
+        "answers":  [
+                        {
+                            "text":  "fenoxid de sodiu + bicarbonat de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxidarea cumenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fenoxid de sodiu + acid acetic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroliza bazică a acetatului de fenil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reacțiile care pot avea loc sunt:",
+        "answers":  [
+                        {
+                            "text":  "clorură de trimetil amoniu + metilamină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alcoxid de sodiu + H\u003csub\u003e2\u003c/sub\u003eS",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "MgCl\u003csub\u003e2\u003c/sub\u003e + acid acetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "benzaldehidă + neopentanal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt reacții de adiție:",
+        "answers":  [
+                        {
+                            "text":  "acetofenonă + nitrometan",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetonă + HCN",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etenă + KMnO\u003csub\u003e4\u003c/sub\u003e (mediu bazic)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "clorură de formil + metanol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt reacții reversibile:",
+        "answers":  [
+                        {
+                            "text":  "naftalină + amestec sulfonitric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidroliza acidă a benzoatului de benzil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "benzen + oleum",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etanol + anhidridă acetică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conțin cel puțin un atom de azot al cărui număr de electroni p neparticipanți este egal cu zero:",
+        "answers":  [
+                        {
+                            "text":  "iodura de tetrametil amoniu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "clorura de benzendiazoniu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esența de Mirban",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "galben de anilină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre peptidul Ala-Ser-Lis este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "la pH=1 are două sarcini electrice pozitive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate reacționa cu 3 moli clorură de acetil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin reacția cu acid propionic generează un compus cu două sarcini electrice negative la pH=12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține numai aminoacizi neesențiali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Necesită AlCl\u003csub\u003e3\u003c/sub\u003e drept catalizator următoarele reacții:",
+        "answers":  [
+                        {
+                            "text":  "obținerea o-toluidinei din anilină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "benzen + CH\u003csub\u003e3\u003c/sub\u003eOH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fenol + 3 Br\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "benzen + I\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Consumă aceeași cantitate de reactiv Tollens:",
+        "answers":  [
+                        {
+                            "text":  "un mol butandial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doi moli acetilenă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un mol mentonă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doi moli cuminol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false sunt:",
+        "answers":  [
+                        {
+                            "text":  "glicoproteinele au glicol ca grupare prostetică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroliza N,N-difenil-bezamidei generează o bază mai slabă decât amoniacul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcoolul polivinilic este instabil și prin tautomerie generează aldehidă acetică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sicativarea grăsimilor este o reacție de adiție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vitamina C este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "se mai numește și vitamina pro-oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limitează oxidarea nitratului la nitrit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "protejează împotriva râncezirii grăsimilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se poate obține din sorbitol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un mol din trizaharidul cu structura: \u003cbr\u003e \u003cdiv  style=\u0027display: inline-block; vertical-align: middle; min-height: 18px;\u0027\u003e\u003csvg class=\u0027svg-class\u0027 xmlns=\"http://www.w3.org/2000/svg\" width=\"611.911\" height=\"158.769\" viewBox=\"0 -105.846 407.941 105.846\"\u003e\u003cpath fill=\"currentColor\" d=\"M4.48-27.353c-1.211-.003-2.17-.392-2.894-1.176C.86-29.318.5-30.333.5-31.59c-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.06-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM16.808-27.503h-1.4v-3.63H11.46v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M4.52-38.008V-49.62\"/\u003e\u003cpath fill=\"currentColor\" d=\"M7.895-63.368h-1.4v-3.63H2.548v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M4.52-49.621v-11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"m30.586-24.965-1.41 1.41L4.52-49.62Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m30.586-24.965-1.41 1.41L4.52-49.62Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M29.84-37.857c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM42.17-38.007h-1.4v-3.63H36.82v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M29.879-24.262v-11.613\"/\u003e\u003cpath fill=\"currentColor\" d=\"M33.256-2.142h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M29.879-24.262v11.758\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\"1.993\" d=\"M29.879-24.262h46.625\"/\u003e\u003cpath fill=\"currentColor\" d=\"M76.465-37.857c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM88.795-38.007h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M76.504-24.262v-11.613\"/\u003e\u003cpath fill=\"currentColor\" d=\"M79.882-2.142h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M76.504-24.262v11.758\"/\u003e\u003cpath fill=\"currentColor\" d=\"m75.984-25.11 1.043 1.7 39.231-25.211Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m75.984-25.11 1.043 1.7 39.231-25.211Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M119.633-62.367h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M116.258-48.621v-11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"M129.942-11.15c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.434-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m116.258-48.621 11.172 26.969M132.535-21.652l11.172-26.97\"/\u003e\u003cpath fill=\"currentColor\" d=\"M147.082-62.367h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M143.707-48.621v-11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"m169.773-23.965-1.41 1.41-24.656-26.066Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m169.773-23.965-1.41 1.41-24.656-26.066Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M169.027-36.857c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM181.357-37.007h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M169.066-23.258v-11.617\"/\u003e\u003cpath fill=\"currentColor\" d=\"M172.444-1.141h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M169.066-23.258v11.754\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\"1.993\" d=\"M169.066-23.258h46.629\"/\u003e\u003cpath fill=\"currentColor\" d=\"M219.069-37.007h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M215.695-23.258v-11.758\"/\u003e\u003cpath fill=\"currentColor\" d=\"M215.652-.991c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM227.983-1.141h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M215.695-23.258v11.613\"/\u003e\u003cpath fill=\"currentColor\" d=\"m215.172-24.11 1.043 1.7 39.234-25.211Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m215.172-24.11 1.043 1.7 39.234-25.211Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M258.822-25.501h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M255.449-47.621v11.758\"/\u003e\u003cpath fill=\"currentColor\" d=\"M269.129-76.418c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.453-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m255.449-47.621 11.168-26.965M271.727-74.586l11.168 26.965\"/\u003e\u003cpath fill=\"currentColor\" d=\"M286.27-25.501h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M282.895-47.621v11.758\"/\u003e\u003cpath fill=\"currentColor\" d=\"m308.961-22.965-1.41 1.41-24.656-26.066Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m308.961-22.965-1.41 1.41-24.656-26.066Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M311.63-.14h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4V-.14Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M308.258-22.258v11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"M308.214-35.856c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.805-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM320.545-36.006h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M308.258-22.258v-11.617\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\"1.993\" d=\"M308.258-22.258h46.625\"/\u003e\u003cpath fill=\"currentColor\" d=\"M358.256-36.006h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M354.883-22.258v-11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"M354.84.01c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM367.17-.14h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4V-.14Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M354.883-22.258v11.613\"/\u003e\u003cpath fill=\"currentColor\" d=\"m354.363-23.11 1.039 1.7 39.235-25.207Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-linejoin=\"bevel\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m354.363-23.11 1.039 1.7 39.235-25.207Z\"/\u003e\u003cpath fill=\"currentColor\" d=\"M394.592-60.215c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM406.922-60.365h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M394.637-46.617v-11.617\"/\u003e\u003cpath fill=\"currentColor\" d=\"M398.008-24.5h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M394.637-46.617v11.754\"/\u003e\u003cpath fill=\"currentColor\" d=\"M369.232-67.644c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m394.637-46.617-19.625-19.63M362.766-71.98h-40.118\"/\u003e\u003cpath fill=\"currentColor\" d=\"M326.022-49.861h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M322.648-71.98v11.753M322.648-71.98v-17.934\"/\u003e\u003cpath fill=\"currentColor\" d=\"M345.8-95.183c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM358.13-95.333h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m322.648-89.914 16.836-6.973M322.648-71.98l-39.753 24.359\"/\u003e\u003cpath fill=\"currentColor\" d=\"M230.044-68.644c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.434-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M255.449-47.621 235.82-67.246M223.574-72.98h-40.113\"/\u003e\u003cpath fill=\"currentColor\" d=\"M186.835-50.862h-1.4v-3.63h-3.948v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M183.461-72.98v11.753M183.461-72.98v-17.934\"/\u003e\u003cpath fill=\"currentColor\" d=\"M206.613-96.184c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.805-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM218.943-96.334h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m183.461-90.914 16.832-6.973M183.461-72.98l-39.754 24.359\"/\u003e\u003cpath fill=\"currentColor\" d=\"M90.857-69.645c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.805-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M116.258-48.621 96.633-68.246M84.387-73.98H44.27M4.52-49.621l39.75-24.36\"/\u003e\u003cpath fill=\"currentColor\" d=\"M47.648-51.863h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M44.27-73.98v11.753M44.27-73.98v-17.934\"/\u003e\u003cpath fill=\"currentColor\" d=\"M67.425-97.185c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM79.756-97.335h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m44.27-91.914 16.835-6.973\"/\u003e\u003cdesc\u003eThis svg is property of GinaMed. Aceast svg este facut de GinaMed. Distribuirea necesita acordul GinaMed.\u003c/desc\u003e\u003c/svg\u003e\u003c/div\u003e \u003cbr\u003e este supus acțiunii unei β-glicozidaze. Despre produșii de reacție este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "sunt nereducători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depun 286 g precipitat roșu-cărămiziu în urma reacției cu reactivul Fehling",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt constituiți dintr-o aldohexoză ciclizată piranozic și un dizaharid monocarbonilic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "supuși mai departe acțiunii unei α-glicozidaze generează α-arabinopiranoza, α-ribopiranoza și α-glucopiranoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oleo-palmito-stearină este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "are densitate mai mare decât apa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este solubilă în tetraclorura de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încălzită în soluție concentrată de KOH formează săpunuri moi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are cifra de iod mai mare decât dioleopalmitina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Compusul cu formula: \u003cbr\u003e\n\u003cdiv  style=\u0027display: inline-block; vertical-align: middle; min-height: 18px;\u0027\u003e\u003csvg class=\u0027svg-class\u0027 xmlns=\"http://www.w3.org/2000/svg\" width=\"288.726\" height=\"168.565\" viewBox=\"0 -112.377 192.484 112.377\"\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M.2-45.477 20.905-33.52M20.906-33.52l20.707-11.957M20.906-35.82l18.715-10.805M41.613-45.477v-23.91M41.613-69.387 62.32-81.344\"/\u003e\u003cpath fill=\"currentColor\" d=\"M86.564-65.201H85.06l-4.004-6.153a2.503 2.503 0 0 1-.25-.485h-.036c.029.178.047.562.047 1.15v5.488h-1.35v-8.372h1.624l3.869 6.007c.158.244.268.42.315.514h.024c-.044-.225-.058-.597-.058-1.126v-5.395h1.324v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m62.32-81.344 14.395 8.313M61.324-79.617l14.395 8.312\"/\u003e\u003cpath fill=\"currentColor\" d=\"M86.564-41.291H85.06l-4.004-6.153a2.503 2.503 0 0 1-.25-.485h-.036c.029.179.047.562.047 1.15v5.488h-1.35v-8.372h1.624l3.869 6.007c.158.244.268.42.315.514h.024c-.044-.225-.058-.597-.058-1.126v-5.395h1.324v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M83.027-63.207v11.555\"/\u003e\u003cpath fill=\"currentColor\" d=\"M77.424-41.291h-1.4v-3.63h-3.949v3.63h-1.4v-8.372h1.4v3.524h3.949v-3.524h1.4v8.372Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m89.34-49.121 14.394-8.309M103.758-57.418v23.91M105.75-56.27v21.61M103.758-33.508l20.707 11.953M124.465-21.555l20.707-11.953M124.465-23.855 143.18-34.66\"/\u003e\u003cpath fill=\"currentColor\" d=\"M165.871-16.977h-1.505l-4.004-6.153a2.504 2.504 0 0 1-.25-.485h-.035c.028.178.046.562.046 1.15v5.488h-1.35v-8.372h1.624l3.869 6.007c.158.244.268.42.315.514h.024c-.044-.225-.058-.597-.058-1.126v-5.395h1.324v8.372ZM170.393-23.125h2.343c.111 0 .287 0 .287-.183s-.176-.183-.287-.183h-2.343v-2.351c0-.112 0-.287-.183-.287s-.183.175-.183.287v2.35h-2.351c-.112 0-.287 0-.287.184 0 .183.175.183.287.183h2.35v2.35c0 .112 0 .288.184.288.183 0 .183-.176.183-.287v-2.35Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m145.172-33.508 11.055 6.383\"/\u003e\u003cpath fill=\"currentColor\" d=\"M187.926-7.748c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m176.227-18.344 5.761 2.387M175.465-16.504l5.762 2.387\"/\u003e\u003cpath fill=\"currentColor\" d=\"M148.93.01c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m159.895-15.566-4.997 4.996\"/\u003e\u003cpath fill=\"currentColor\" d=\"M142.936-6.288c.128 0 .303 0 .303-.183s-.175-.183-.303-.183h-4.566c-.127 0-.303 0-.303.183s.176.183.303.183h4.566Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M145.172-33.508v-23.91M145.172-57.418l-20.707-11.957M143.18-56.27l-18.715-10.804\"/\u003e\u003cpath fill=\"currentColor\" d=\"M128-89.1h-1.506l-4.004-6.153a2.503 2.503 0 0 1-.25-.485h-.035c.028.178.046.562.046 1.15v5.488h-1.35v-8.372h1.624l3.869 6.007c.158.244.269.42.315.514h.024c-.044-.225-.058-.597-.058-1.127v-5.394h1.324v8.372ZM132.522-95.247h2.343c.111 0 .287 0 .287-.183s-.176-.183-.287-.183h-2.343v-2.35c0-.112 0-.288-.183-.288s-.183.176-.183.287v2.35h-2.351c-.112 0-.287 0-.287.184 0 .183.175.183.287.183h2.35v2.35c0 .112 0 .288.184.288.183 0 .183-.176.183-.287v-2.35Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"M124.465-69.375v-17.73\"/\u003e\u003cpath fill=\"currentColor\" d=\"M104.037-101.442c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.805-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.004-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m117.66-96.285-7.887-4.832M118.699-97.984l-7.883-4.832\"/\u003e\u003cpath fill=\"currentColor\" d=\"M148.352-103.073c-1.21-.003-2.168-.392-2.893-1.176-.726-.789-1.086-1.804-1.086-3.06-.007-1.355.369-2.427 1.107-3.23.735-.805 1.74-1.206 3.006-1.206 1.169-.006 2.118.39 2.834 1.17.714.778 1.075 1.8 1.075 3.06 0 1.367-.367 2.452-1.101 3.248-.735.79-1.715 1.194-2.942 1.194Zm.061-7.453c-.766-.006-1.39.287-1.87.861-.484.568-.72 1.33-.72 2.268-.004.931.233 1.685.7 2.255.463.57 1.077.856 1.832.856.8-.006 1.433-.272 1.896-.815.457-.543.695-1.302.695-2.279-.005-1.005-.225-1.779-.674-2.326-.456-.552-1.07-.82-1.859-.82ZM158.479-109.37c.128 0 .303 0 .303-.184 0-.183-.175-.183-.303-.183h-4.566c-.127 0-.303 0-.303.183s.176.183.303.183h4.566Z\"/\u003e\u003cpath fill=\"none\" stroke=\"currentColor\" stroke-miterlimit=\"10\" stroke-width=\".399\" d=\"m137.746-97.422 6.184-4.492M124.465-69.375l-20.707 11.957M41.613-69.387 20.906-81.344M39.621-68.234 20.906-79.043M20.906-81.344.2-69.387M.2-69.387v23.91M2.191-68.234v21.609\"/\u003e\u003cdesc\u003eThis svg is property of GinaMed. Aceast svg este facut de GinaMed. Distribuirea necesita acordul GinaMed.\u003c/desc\u003e\u003c/svg\u003e\u003c/div\u003e",
+        "answers":  [
+                        {
+                            "text":  "este un colorant azoic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin nitrare conduce la obținerea a doi izomeri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este rezultatul reacției dintre benzencarbaldehidă și acid picric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține două grupări NO\u003csub\u003e2\u003c/sub\u003e solubilizante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată este:",
+        "answers":  [
+                        {
+                            "text":  "benzenul este un compus cancerigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anomerul β al glucozei este cristalizat din apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toxicitatea metanolului se explică prin transformarea acestuia în acid formic în prezența cuprului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcool oxidaza este o enzimă care contribuie la oțetirea vinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația falsă este:",
+        "answers":  [
+                        {
+                            "text":  "diazotarea N,N-dimetil-anilinei conduce la obținerea unui intermediar în sinteza colorantului metiloranj",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "obținerea izoprenului din izopentan necesită prezența oxidului de crom (III)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "β-naftol orange se obține din β-naftol și α-amino-naftalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sulfonarea anilinei conduce la sulfat acid de fenilamoniu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre peptidul Glu-Lis-Glu este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "poate reacționa cu 3 moli de clorură de propionil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate reacționa cu 2 moli etanol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are 3 sarcini negative la pH=12",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are 2 sarcini pozitive la pH=1",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Au caracter amfoter:",
+        "answers":  [
+                        {
+                            "text":  "acidul lactobionic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul sulfanilic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alanina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conține o grupare OH fenolică:",
+        "answers":  [
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "efedrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Proteinele se pot denatura cu:",
+        "answers":  [
+                        {
+                            "text":  "H\u003csub\u003e2\u003c/sub\u003eSO\u003csub\u003e4\u003c/sub\u003e 98%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Cu metalic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "PbSO\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "NaOH 80%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este o scleroproteină:",
+        "answers":  [
+                        {
+                            "text":  "hemoglobina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zeina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caseina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibroina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se obțin colorații albastre din:",
+        "answers":  [
+                        {
+                            "text":  "reacția orto-crezolului cu clorura ferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacția hidrochinonei cu clorura ferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacția glucozei cu reactivul Fehling la cald",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția iodului cu amidonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fenoxidul de sodiu se poate obține prin:",
+        "answers":  [
+                        {
+                            "text":  "reacția fenolului cu etoxid de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacția fenolului cu sulfura de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția fenolului cu hidroxid de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroliza bazică a acetatului de fenil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată este:",
+        "answers":  [
+                        {
+                            "text":  "celobioza este hidrolizată de invertază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reactivul Schweitzer conține Cu(I)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilopectina este solubilă în apă caldă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celuloidul se obține din colodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt derivați halogenați cu reactivitate micșorată:",
+        "answers":  [
+                        {
+                            "text":  "clorura de benzoil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clorura de benzil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clorura de vinil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "clorura de alil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre N,N-dimetil-anilină este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "este folosită la obținerea metiloranjului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este obținută din anilină și metanoat de metil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate să fie acetilată în prezența AICl\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate să reacționeze cu clorura de metil atât în prezența cât și în absența clorurii de aluminiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

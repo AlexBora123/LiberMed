@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Nu este rol al proteinelor plasmatice:",
+        "answers":  [
+                        {
+                            "text":  "în coagularea sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea tensiunii arteriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sursă energetică principală a organismului și combustibil preferențial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul unor hormoni sterolici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imunitatea umorală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre anionii plasmatici are o importanță fiziologică deosebită:",
+        "answers":  [
+                        {
+                            "text":  "bicarbonat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sulfat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația adevărată despre vitamina K:",
+        "answers":  [
+                        {
+                            "text":  "deține un rol important în hemostază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește vitamina sterilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sintetizată de către flora microbiană de la nivelul ficatului, alături de alți factori de coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în concentrație mare în ouă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în procesele de oxidoreducere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mediul intern al organismului nu este format din:",
+        "answers":  [
+                        {
+                            "text":  "aerul alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LCR",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid interstițial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Arătați care sunt cauzele anemiei hemolitice:",
+        "answers":  [
+                        {
+                            "text":  "o hemoragie masivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regimul alimentar hipoproteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o reacție imună antigen-anticorp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carența de fier în alimentație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poliglobulia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană care are în sânge hematii ce prezintă pe suprafața lor antigenul D, poate primi sânge de la:",
+        "answers":  [
+                        {
+                            "text":  "grup B III și Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grup AB IV și Rh negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grup A II și Rh pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grup A II și Rh negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grup O și Rh negativ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt cele mai mici celule ale sângelui:",
+        "answers":  [
+                        {
+                            "text":  "eozinofilele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trombocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematiile",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Specificați care este cel de-al treilea strat străbătut de CO\u003csub\u003e2\u003c/sub\u003e în schimbul alveolar:",
+        "answers":  [
+                        {
+                            "text":  "interstițiul pulmonar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "surfactantul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretele capilarului nutritiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretele capilarului funcțional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul alveolar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Indicați care este organul ce intervine în stimularea formării hematiilor:",
+        "answers":  [
+                        {
+                            "text":  "rinichiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creierul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inima",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul unui efort fizic puternic și îndelungat, datoria de oxigen este realizată:",
+        "answers":  [
+                        {
+                            "text":  "cu o rată constantă în timpul efortului fizic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în primul rând după terminarea efortului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "chiar la începutul efortului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înainte de începerea efortului fizic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când oxidarea în ciclul Krebs a substanțelor energetice generează energie insuficientă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Printr-o singură inspirație de repaus se înlocuiește cu aer atmosferic:",
+        "answers":  [
+                        {
+                            "text":  "circa 1/4 din aerul alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai mult de 1/2 din aerul alveolar, deoarece o mică parte din aerul inspirat rămâne în căile respiratorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 1/10 din aerul alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1/6 din aerul alveolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "întreg aerul alveolar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele nevroglice:",
+        "answers":  [
+                        {
+                            "text":  "au rol trofic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de susținere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se interpun între neuroni și vasele de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nimic din cele de mai sus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate cele de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Când razele luminoase focalizează înapoia retinei, ochiul este:",
+        "answers":  [
+                        {
+                            "text":  "presbit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipermetrop și presbit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "emetrop",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipermetrop",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Inaniția determină:",
+        "answers":  [
+                        {
+                            "text":  "un mai mare procentaj din energia totală este derivat din proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea secreției de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un mai mare procentaj din energia totală este derivat din lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este stimulată secreția de catecolamine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate cele de mai sus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Inervația plămânilor provine din:",
+        "answers":  [
+                        {
+                            "text":  "ramurile nervului frenic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramurile nervului vag, frenic și nervii intercostali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii intercostali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramurile nervului vag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nicio variantă corectă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare referitoare la canalul toracic nu este adevărată:",
+        "answers":  [
+                        {
+                            "text":  "este cel mai mare colector limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe printr-o porțiune dilatată, cisterna chili, care este situată la limita dintre coloana toracală și cea lombară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat anterior de coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se varsă în unghiul venos format prin unirea venei jugulare interne din stânga cu vena subclaviculară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "drenează limfa de la nivelul jumătății inferioare a trunchiului și pătrimea superioară stângă a corpului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Corticosuprarenala nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "zona fasciculată are o grosime egală cu cea glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona reticulată este organizată în cordoane celulare anastomozate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o capsulă conjunctivă formată dintr-un țesut conjunctiv cu celule conjunctive fuziforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona fasciculată este organizată în cordoane celulare paralele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona glomerulară este organizată în cordoane celulare anastomozate și glomeruli",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Diabetul zaharat nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "hipoglicemie severă ce afectează sistemul nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicozurie, poliurie, polidipsie, polifagie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiperglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o boală metabolică complexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteză de corpi cetonici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reticulul endoplasmic neted este foarte bine dezvoltat în fibra musculară deoarece:",
+        "answers":  [
+                        {
+                            "text":  "eliberează energie în citoplasma fibrei musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unda de depolarizare se transmite de la nivelul sarcolemei până la miofibrile prin intermediul lui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este reprezentat de saci de stocare a calciului care sunt situați în apropierea miofibrilelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează proteine specifice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ribozomii se găsesc liberi în citoplasmă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre manifestările oboselii musculare se enumeră:",
+        "answers":  [
+                        {
+                            "text":  "scăderea excitabilității",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea excitabilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scurtarea perioadei de relaxare a contracțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relaxarea fiziologică prin dispariția contracției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea forței musculare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri nu participă direct la schimburile gazoase pulmonare:",
+        "answers":  [
+                        {
+                            "text":  "canalele alveolare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bronhiolele terminale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traheea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "laringele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În alcătuirea lobulului pulmonar intră:",
+        "answers":  [
+                        {
+                            "text":  "scizuri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai multe bronhiole respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mai multe bronhiole terminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alveole pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Buletinul de analiză al unei femei de 46 de ani, 58 kg și 167 cm înălțime arată: 5.000.000 eritrocite/mm\u003csup\u003e3\u003c/sup\u003e, 41% elemente figurate, 12.000 leucocite/mm\u003csup\u003e3\u003c/sup\u003e cu o creștere a populației de neutrofile, 280.000 trombocite/mm\u003csup\u003e3\u003c/sup\u003e. Ce concluzii se pot trage:",
+        "answers":  [
+                        {
+                            "text":  "o tulburare de coagulare a sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o posibilă infecție bacteriană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele este mai concentrat decât în mod normal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "recoltarea de sânge s-a făcut postprandial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La recoltarea sângelui fără anticoagulant, se obține în eprubetă:",
+        "answers":  [
+                        {
+                            "text":  "plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cheag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ser",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "masă de elemente figurate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum poate fi modificată respirația:",
+        "answers":  [
+                        {
+                            "text":  "prin creșterea amplitudinii inspirației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin scăderea pH-ului tisular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin poliglobulie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin creșterea frecvenței respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfocitele au rol deosebit în procesele de apărare, deoarece:",
+        "answers":  [
+                        {
+                            "text":  "proliferează și sintetizează anticorpi specifici, după ce sunt activate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se pierd în lumenul intestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt elemente în tranzit de la organele leucoformatoare la diferite țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin în fagocitoză și pinocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Într-un experiment se pun pe lamă 2 picături după cum urmează. Alegeți reacțiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "ser 0 I + sânge A II = aglutinează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sânge A II + ser AB IV = nu aglutinează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sânge 0 I + ser B III = nu aglutinează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ser A + ser AB IV = aglutinează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt condițiile pentru creșterea numărului de hematii în sângele circulant:",
+        "answers":  [
+                        {
+                            "text":  "respirația unui aer îmbogățit în oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un proces tumoral care blochează parțial căile respiratorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "respirația unui aer încărcat cu CO",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "într-un proces infecțios bacterian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Precizați care este locul de producere al anticorpilor:",
+        "answers":  [
+                        {
+                            "text":  "mediastin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în axilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în pulpa albă a splinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se consideră fibre de asociație în trunchiul cerebral:",
+        "answers":  [
+                        {
+                            "text":  "fibre nervoase între centrii respiratori și cardiovasomotori din formațiunea reticulată bulbopontină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre nervoase între coliculii superiori și nucleii motori III și IV",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre nervoase dintre centrii respiratori și hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre nervoase între nucleii senzitivi și motori ai nervilor cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La începutul suptului, când glanda mamară este plină cu lapte:",
+        "answers":  [
+                        {
+                            "text":  "prolactina este crescută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactina este scăzută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina este crescută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina este scăzută",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trombocitele au următoarele proprietăți:",
+        "answers":  [
+                        {
+                            "text":  "aglutinează și formează dopul plachetar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aderă la suprafețele rugoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează un trombus plachetar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după aderare eliberează factorii trombocitari ai coagulării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană a cărei plasmă conține aglutinine beta nu poate dona sânge unui individ cu grup sanguin:",
+        "answers":  [
+                        {
+                            "text":  "O I",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B III",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "A II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "AB IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ciclul cardiac:",
+        "answers":  [
+                        {
+                            "text":  "se manifestă prin două zgomote: sistolic și diastolic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o durată de 0,8 secunde, indiferent de componenta țesutului nodal care generează impulsul nervos contractil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "50% din durata lui reprezintă starea de repaus mecanic a inimii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din 2 sistole și două diastole",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Canalul deferent:",
+        "answers":  [
+                        {
+                            "text":  "străbate prostata și se deschide în uretra prostatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea din bursa scrotală are un traseu ondulat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la baza prostatei, unde se unește cu canalul veziculei seminale, prezintă o dilatație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la intrarea în cavitatea pelvină traseul este rectiliniu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasele care irigă organele din micul bazin la femeie au următoarele origini:",
+        "answers":  [
+                        {
+                            "text":  "artera mezenterică inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta descendentă abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena renală stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera iliacă internă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele renale:",
+        "answers":  [
+                        {
+                            "text":  "capilarele glomerulare formează împreună cu foița internă a capsulei Bowman membrana glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele peritubulare provin din arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se interpun între arteriola aferentă și arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "provin din arteriola aferentă și se numesc glomerulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Precizați care sunt structurile endocrine care nu sunt controlate de hipotalamus:",
+        "answers":  [
+                        {
+                            "text":  "tiroida",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corticosuprarenala",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele B din insulele Langerhans",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "paratiroidele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu raporturile anatomice ale pancreasului nu se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "trunchiul brahiocefalic se găsește posterior de corpul pancreasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul pancreasului vine în raport anatomic cu canalele hepatice drept și stâng, care se găsesc în hilul hepatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flexura duodenojejunală se găsește inferior de corpul pancreasului și la stânga arterei mezenterice superioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul coledoc are traseu posterior de duoden și apoi anterior de capul pancreasului și se găsește la dreapta venei cave inferioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Foliculii tiroidieni:",
+        "answers":  [
+                        {
+                            "text":  "în structura lor se găsesc și celule parafoliculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați dintr-un epiteliu simplu cubic format din celule foliculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au formă rotundă sau ovală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin în centru un material vâscos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervul VIII are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "se întinde între ganglionul Scarpa și nucleii vestibulari bulbari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "originea lui aparentă se găsește superior de originea aparentă a nervului IX",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează prima parte a căii vestibulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proiectează în aria vestibulară din lobul temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scurtarea fibrei musculare striate este:",
+        "answers":  [
+                        {
+                            "text":  "consecința apropierii membranelor Z, datorită scurtării discurilor clare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consecința diminuării discului întunecat, ca urmare a alunecării filamentelor de actină printre cele de miozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "consecința diminuării grosimii discului întunecat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "consecința diminuării atât a discului clar, cât și a discului întunecat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În traseul lor către ficat, sărurile biliare nu trec prin:",
+        "answers":  [
+                        {
+                            "text":  "vena splenică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena cavă inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venele colice stângi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena centrolobulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul sfenoid are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "este un os al viscerocraniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are la nivelul lui șaua turcească ce găzduiește glanda hipofiză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu osul etmoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează împreună cu alte oase baza craniului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osificarea encondrală (de cartilaj):",
+        "answers":  [
+                        {
+                            "text":  "formează oasele de la baza craniului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrele de osificare primară apar în epifize",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se face pe model de cartilaj fibros (de exemplu discurile intervertebrale)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe după naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul tibial anterior:",
+        "answers":  [
+                        {
+                            "text":  "realizează extensia degetelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mușchi flexor al plantei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face parte din grupul anterior al gambei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face extensia plantei în raport cu gamba",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fosa poplitee se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "are formă de romb",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este delimitată inferior de mușchii gastrocnemieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este delimitată superior și lateral de m. biceps femural",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este traversată de artera și vena poplitee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ansa Henle:",
+        "answers":  [
+                        {
+                            "text":  "este înconjurată de capilare sanguine provenite din arteriola aferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mai lungă la glomerulii situați în zona internă a corticalei rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în structura ei un epiteliu simplu pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mai scurtă la glomerulii situați în zona externă a corticalei rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Marginea convexă a rinichiului:",
+        "answers":  [
+                        {
+                            "text":  "corespunde zonei corticale a rinichiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este dispusă lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este locul pe unde pătrund vasele limfatice aferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este orientată spre coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Piramidele renale:",
+        "answers":  [
+                        {
+                            "text":  "se deschid în pelvisul renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt înconjurate de ansele Henle ale nefronilor juxtamedulari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au baza situată spre zona corticală renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la formarea lobului renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana bazilară:",
+        "answers":  [
+                        {
+                            "text":  "participă împreună cu lama spirală la împărțirea melcului osos în două rampe: superioară (vestibulară) și inferioară (timpanică)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o structură strict fibroasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de la vârful melcului intră în rezonanță la sunetele cu frecvență joasă de 20–500",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este comprimată dinspre rampa timpanică de către endolimfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele care intră în structura organului Corti au formă:",
+        "answers":  [
+                        {
+                            "text":  "pavimentoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poligonală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cilindrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piriformă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Specializarea zonală în transmiterea sunetelor de-a lungul căii acustice are următoarele caracteristici, mai puțin:",
+        "answers":  [
+                        {
+                            "text":  "hiperpolarizarea celulelor senzoriale reduce frecvența potențialelor de acțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunetele de o anumită frecvență activează anumiți neuroni cohleari, coliculari și metatalamici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare neuron din gg. spiral Corti transmite impulsuri de la o anumită zonă a membranei bazilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitațiile sonore, separate în frecvențele componente la nivelul membranei bazilare, se transmit prin „fire izolate” spre neuronii corticali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vitamina antirahitică:",
+        "answers":  [
+                        {
+                            "text":  "are rol în metabolismul calciului și fosforului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este considerată vitamina sterilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția ei este controlată de parathormon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipovitaminoza D determină spasmofilia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Funcționalitatea epiteliilor de acoperire este controlată de:",
+        "answers":  [
+                        {
+                            "text":  "vitamina antixeroftalmică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piridoxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cobalamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filochinona",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Energia necesară pentru contracția musculară provine din:",
+        "answers":  [
+                        {
+                            "text":  "arderea sub influența enzimelor oxidoreducătoare a diferitelor substraturi energetice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidroliza ATP-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroliza fosfocreatinei (PC)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în urma glicolizei aerobe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Foliculul matur de Graaf:",
+        "answers":  [
+                        {
+                            "text":  "este cel mai mare folicul ovarian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovocitul din structura lui este înconjurat de zona pellucida și corona radiata",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un folicul cavitar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în zona cea mai externă a corticalei ovariene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu structura și raporturile anatomice ale ovarului se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "zona corticală conține foliculi ovarieni de diferite dimensiuni, corp galben și corp alb",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în zona medulară pătrund vase cu traseu spiralizat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hilul ovarului se găsește medial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foliculi ovarieni pot fi evidențiați și în zona medulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din endoderm se formează:",
+        "answers":  [
+                        {
+                            "text":  "CSR",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traheea și bronhiile principale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemul locomotor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cea mai mare celulă pe linia spermatogenezei este:",
+        "answers":  [
+                        {
+                            "text":  "spermatocitul primar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatidele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatogoniile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celula rezultată prin diviziune mitotică din spermatogonii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

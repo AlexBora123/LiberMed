@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Sunt organe anexe ale sistemului digestiv următoarele structuri, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "glanda sublinguală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda parotidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda submaxilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul endocrin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați următoarele organe digestive cu funcția acestora: \u003cbr\u003e\n1. pancreasul\u003cbr\u003e\n2. duodenul\u003cbr\u003e\n3. glandele salivare\u003cbr\u003e\n4. cavitatea orală\u003cbr\u003e\na. au celule seroase care produc o enzimă numită amilază\u003cbr\u003e\nb. conține glande mucoase a căror secreție neutralizează aciditatea chimului gastric\u003cbr\u003e\nc. are secrețiile controlate de colecistochinină\u003cbr\u003e\nd. are funcție gustativă",
+        "answers":  [
+                        {
+                            "text":  "1c, 2a, 3b, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2b, 3a, 4d",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1d, 2b, 3a, 4c",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2b, 3d, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a, 2b, 3c, 4d",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mucoasa tractului gastrointestinal:",
+        "answers":  [
+                        {
+                            "text":  "este compusă dintr-un endoteliu ce acoperă un țesut conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține glande ce secretă enzime necesare protecției țesuturilor tractului gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține cantități mari de mușchi neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține glande ce secretă mucus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă stratul mijlociu al peretelui tractului gastrointestinal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un al treilea strat de mușchi netezi, cu dispoziție oblică, este întâlnit în structura:",
+        "answers":  [
+                        {
+                            "text":  "jejunului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ileonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intestinului gros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stomacului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre pereții tractului gastrointestinal putem afirma următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "submucoasa conține vase limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica internă este denumită mucoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "seroasa secretă un lichid care umectează suprafața externă a organelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica externă este denumită stratul seros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peritoneul parietal se continuă cu cel visceral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre submucoasa tractului gastrointestinal sunt adevărate următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este situată între membrana mucoasă și cele două straturi de mușchi neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține vase limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul său intern este format din mușchi netezi dispuși circular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține nervi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține vase de sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "molarii sunt folosiți pentru mărunțire",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "incisivii taie alimentele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "premolarii au formă conică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dinții deciduali sunt în număr de 20",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caninii sfâșie alimentele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limba:",
+        "answers":  [
+                        {
+                            "text":  "are rol în lubrifierea alimentelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține pe suprafața sa dorsală mugurii gustativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol în digestia mecanică a alimentelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este compusă dintr-un mușchi neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este conectată de planșeul oral printr-o seroasă numită frâul limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați răspunsurile corecte:\u003cbr\u003e\n1. coroana dintelui\u003cbr\u003e\n2. smalțul\u003cbr\u003e\n3. pulpa dentară\u003cbr\u003e\n4. dentina\u003cbr\u003e\na. conține țesuturile conjunctive ale dintelui\u003cbr\u003e\nb. este acoperită de smalț\u003cbr\u003e\nc. formează cea mai mare parte a dintelui\u003cbr\u003e\nd. este alcătuită în principal din săruri de calciu",
+        "answers":  [
+                        {
+                            "text":  "1a, 2b, 3c, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2a, 3b, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1b, 2d, 3a, 4c",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1b, 2d, 3c, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a, 2d, 3c, 4b",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glandele salivare mari sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "glanda parotidă este drenată de către ductul parotidian pe partea internă a limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele sublinguale sunt situate în fața glandelor submaxilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glanda parotidă este situată în vecinătatea urechilor, în țesuturile superficiale din regiunea feței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda sublinguală este localizată în planșeul oral, dedesubtul urechii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda submaxilară este cea mai mare glandă salivară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se extinde în jos de la palatul moale:",
+        "answers":  [
+                        {
+                            "text":  "uvula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limba",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "palatul dur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdala linguală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda parotidă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre esofag sunt adevărate următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "traversează diafragma către stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în treimea sa inferioară, tunica musculară este alcătuită exclusiv din fibre musculare netede",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o lungime de 25 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în treimea sa superioară, tunica musculară este alcătuită din fibre musculare striate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o structură tubulară dreaptă, inextensibilă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În procesul de înghițire:",
+        "answers":  [
+                        {
+                            "text":  "mușchii faringieni se contractă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu participă palatul moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bolul alimentar trece de epiglotă și pătrunde în laringe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limba coboară și comprimă bolul alimentar de palatul dur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii esofagului se relaxează",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați răspunsurile corecte: \u003cbr\u003e\n1. prima etapă a deglutiției\u003cbr\u003e\n2. sfincterul esofagian inferior\u003cbr\u003e\n3. peristaltism\u003cbr\u003e\n4. mușchii faringieni se contractă\u003cbr\u003e\na. extremitatea superioară a stomacului\u003cbr\u003e\nb. etapa involuntară a deglutiției\u003cbr\u003e\nc. favorizează progresia alimentelor de-a lungul tractului gastrointestinal\u003cbr\u003e\nd. sub control voluntar",
+        "answers":  [
+                        {
+                            "text":  "1a, 2b, 3a, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1d, 2a, 3c, 4b",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1d, 2a, 3b, 4c",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1d, 2b, 3c, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2d, 3a, 4b",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se extinde de la ficat la mica curbură:",
+        "answers":  [
+                        {
+                            "text":  "ductul pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "micul epiplon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "papila duodenală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "marele epiplon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul falciform",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "rugae sunt evidente atunci când stomacul este micșorat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "marea curbură a stomacului este suprafața sa laterală, concavă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "micul epiplon se extinde deasupra organelor abdominale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa stomacului formează cripte superficiale în care se varsă secrețiile glandelor gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagul are trei straturi musculare netede",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați fiecare componentă cu funcția sa: \u003cbr\u003e\r\n1. acidul clorhidric\u003cbr\u003e\r\n2. factorul intrinsec\u003cbr\u003e\r\n3. mucus\u003cbr\u003e\r\n4. labfermentul\u003cbr\u003e\r\na. facilitează digestia laptelui\u003cbr\u003e\r\nb. activează enzime proteolitice\u003cbr\u003e\r\nc. necesar absorbției vitaminei B\u003csub\u003e12\u003c/sub\u003e\u003cbr\u003e\r\nd. protejează stomacul de autodigestie",
+        "answers":  [
+                        {
+                            "text":  "1b, 2c, 3a, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1b, 2c, 3d, 4a",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1a, 2b, 3c, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2b, 3d, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1b, 2a, 3c, 4d",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă despre gastrină:",
+        "answers":  [
+                        {
+                            "text":  "controlează secreția de acid clorhidric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în eliberarea bilei în duoden",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretată de celule din mucoasa stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează secreția de pepsinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de celule enteroendocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sărurile biliare sunt secretate de:",
+        "answers":  [
+                        {
+                            "text":  "duoden",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreas",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ileon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezica biliară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lipidele emulsionate sunt descompuse de:",
+        "answers":  [
+                        {
+                            "text":  "lactază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilaza pancreatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipaza pancreatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleaze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peptidaze",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "glandele Brunner sunt glande submucoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "submucoasa duodenului conține aglomerări de țesut limfoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzimele pătrund în lumenul duodenului prin ductele criptelor Lieberkühn",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ileonul poate atinge și 400 cm lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul își varsă enzimele în duoden prin intermediul ampulei hepatopancreatice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Miceliile:",
+        "answers":  [
+                        {
+                            "text":  "sunt picături de lipide mici emulsionate de către produsul de secreție al hepatocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt implicate în absorbția aminoacizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trec în chiliferul central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vin în contact cu membranele celulelor care tapetează vilozitățile coriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt forme de transport ale acizilor grași și digliceridelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Una dintre următoarele afirmații despre vilozitățile jejunului și ileonului este corectă:",
+        "answers":  [
+                        {
+                            "text":  "prezintă un vas capilar central numit chilifer central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prelungiri ale mucoasei de dimensiuni electronomicroscopice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în număr de câteva sute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de a crește suprafața de contact cu enzimele sucului pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în interiorul lor se găsesc o serie de capilare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați răspunsurile corecte: \u003cbr\u003e\n1. haustrații\u003cbr\u003e\n2. colon sigmoid\u003cbr\u003e\n3. colon transvers\u003cbr\u003e\n4. rect\u003cbr\u003e\na. se găsește în apropierea splinei\u003cbr\u003e\nb. ultimii 18–20 centimetri ai tractului gastrointestinal\u003cbr\u003e\nc. se continuă cu rectul\u003cbr\u003e\nd. dilatații cu aspect de mici buzunare",
+        "answers":  [
+                        {
+                            "text":  "1d, 2c, 3a, 4b",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1a, 2b, 3c, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1b, 2c, 3a, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1d, 2c, 3b, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1d, 2a, 3c, 4b",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "sângele arterial care părăsește ficatul reintră în circulație prin vena hepatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena portă se ramifică la nivel hepatic și formează o a doua rețea de capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în ficat sunt distruse prin fagocitoză globulele roșii și albe tinere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobulii hepatici sunt subîmpărțiți în lobi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bacteriile intestinale acționează asupra principalului pigment biliar, urobilinogenul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele organe aparțin tractului gastrointestinal, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "stomacul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cavitatea bucală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intestinul gros",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "tunica mucoasă a tractului gastrointestinal conține vase limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între submucoasă și stratul circular al stomacului se află un strat de mușchi netezi cu dispoziție longitudinală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția mușchilor netezi dispuși circular, care înconjoară tractul gastrointestinal, crește diametrul acestuia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica cea mai profundă a tractului gastrointestinal conține mici cantități de mușchi neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peritoneul visceral căptușește cavitatea abdominală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre dinți se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "dinții deciduali se pierd, de obicei, până la vârsta de 10 ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "premolarii și incisivii sunt dinți plați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caninii se folosesc la apucarea alimentelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "incisivii sunt folosiți pentru tăierea alimentelor de dimensiuni mici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia mecanică a alimentelor este produsă exclusiv de către dinți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "coroana dintelui este acoperită de smalț",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dentina este mai moale decât smalțul și este alcătuită în principal din săruri de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rădăcina dintelui este acoperită de cement",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "smalțul este cea mai dură substanță din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulpa dentară conține vase de sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pancreasul:",
+        "answers":  [
+                        {
+                            "text":  "secretă enzime digestive cu rol în descompunerea proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depozitează glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sintetizează proteinele din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă lichide acide cu rol de tampon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absoarbe apa din alimentele nedigerate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Molarul terțiar erupe în jurul vârstei de:",
+        "answers":  [
+                        {
+                            "text":  "17-21 ani",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "10-12 ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "11-12 ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6-7 ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "12-13 ani",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glanda parotidă:",
+        "answers":  [
+                        {
+                            "text":  "este situată dedesubtul urechilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată în apropierea suprafeței interne a mandibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este drenată de către ductul parotidian spre partea externă a obrazului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este drenată de către mai multe ducte parotidiene în cavitatea bucală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată în planșeul bucal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structurile limfatice ale organismului intră:",
+        "answers":  [
+                        {
+                            "text":  "palatul moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda submaxilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda sublinguală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vegetațiile adenoide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Factorul intrinsec:",
+        "answers":  [
+                        {
+                            "text":  "este secretat de glandele submucoase gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este necesar pentru absorbția vitaminei B\u003csub\u003e12\u003c/sub\u003e, în stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produs de celulele parietale gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat de celulele caliciforme gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o enzimă proteolitică din sucul gastric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în treimea inferioară a esofagului, tunica musculară este alcătuită din fibre musculare striate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagul este o structură pliabilă, situată în porțiunea superioară stângă a abdomenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prima etapă a deglutiției se află sub control involuntar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deglutiția este procesul de înghițire a alimentelor și are o etapă voluntară și una involuntară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în treimea superioară a esofagului, tunica musculară este alcătuită din fibre musculare netede",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Peristaltismul esofagian:",
+        "answers":  [
+                        {
+                            "text":  "este un proces controlat de nervii sistemului nervos vegetativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă în formarea unor unde de contracție ale stratului muscular striat al esofagului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un proces independent de nervii sistemului nervos autonom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă inițial în contracția musculaturii longitudinale, ulterior a celei circulare esofagiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "constă inițial în contracția musculaturii circulare, ulterior a celei longitudinale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stomacul are următoarele părți componente, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "antrul piloric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rugae",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cardia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fundul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fornixul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "labfermentul are rol în digestia laptelui și este produs atât în stomacul sugarilor cât și în cel al adulților",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mucusul gastric protejează peretele stomacului de autodigestie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul clorhidric din sucul gastric este necesar pentru activarea enzimelor proteolitice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "criptele gastrice se formează prin invaginarea mucoasei stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stomacul prezintă trei straturi musculare netede",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele enteroendocrine din mucoasa gastrică secretă:",
+        "answers":  [
+                        {
+                            "text":  "acid clorhidric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factor intrinsec",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labferment",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsinogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se pot absorbi în mucoasa gastrică următoarele substanțe, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcool",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ioni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ficatul are următoarele funcții, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "sintetizează protrombină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce bilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stochează vitamina C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alterează structura chimică a aldosteronului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Bila crește absorbția următoarelor elemente, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "vitamina K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina A",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "celulele intestinului subțire produc maltoză care descompune maltază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberarea bilei în duoden este controlată de secretină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "submucoasa duodenului conține aglomerări de țesut limfoid cu dispoziție circulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele Brunner se găsesc în mucoasa duodenală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plăcile Peyer se găsesc în ileon",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Acționează asupra proteinelor următoarele enzime, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "dipeptidaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pepsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carboxipeptidaza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "principalul ion absorbit în intestinul gros este ionul de potasiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuziunea reprezintă principalul mecanism de absorbție pentru lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "chiliferul central primește produșii de descompunere ai lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apendicele vermiform este un organ vestigial care se poate inflama",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de sodiu sunt absorbiți în capilarele sangvine împreună cu moleculele de glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În compoziția bilei intră următoarele componente, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "bilirubină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urobilinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "săruri biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lecitină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "lobulii hepatici conțin celule Kupffer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula biliară este drenată și umplută prin ductul cistic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistochinina controlează secreția pancreatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amiloza pancreatică digeră glucidele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apoferitina se combină cu ionii de fier și formează feritina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele proteine plasmatice sunt sintetizate de ficat, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "globulina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "albumina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protrombina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrinogenul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În materiile fecale nu se regăsesc:",
+        "answers":  [
+                        {
+                            "text":  "bacterii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule epiteliale desprinse din tractul gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "materiale digerate compactate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "săruri anorganice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ficatul este capabil să descompună acizii grași în molecule mici, cum ar fi:",
+        "answers":  [
+                        {
+                            "text":  "albumină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uree",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "feritină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetil coenzima A",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

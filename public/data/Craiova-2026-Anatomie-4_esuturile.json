@@ -1,0 +1,3758 @@
+﻿[
+    {
+        "question":  "Identificați enunțul incorect referitor la țesuturile epiteliale:",
+        "answers":  [
+                        {
+                            "text":  "spre deosebire de țesuturile conjunctive, sunt adaptate la funcția de suport și protecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acoperă suprafața corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează diverse secreții",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea membranelor seroase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele sunt adaptate pentru absorbția de nutrimente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Joncțiunile strânse:",
+        "answers":  {
+
+                    }
+    },
+    {
+        "question":  "Despre membrana bazală sunt corecte următoarele variante:",
+        "answers":  [
+                        {
+                            "text":  "conține o rețea de fibre de colagen, ce aparțin țesutului epitelial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul epidermului, ea reprezintă o barieră mecanică pentru protecția structurilor subiacente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "constituie musculara mucoasei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din materiale celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține lipoproteine secretate de celulele conjunctive",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la substanța fundamentală a țesutului osos, nu putem spune că:",
+        "answers":  [
+                        {
+                            "text":  "este mineralizată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este densă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de osteoclaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjoară celulele din matrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este inflexibilă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul epitelial:",
+        "answers":  [
+                        {
+                            "text":  "secretă glicoproteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primește substanțe nutritive de la nivelul țesutului conjunctiv supraiacent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule ce se divid prin meioză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este vascularizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o matrice fibroasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Indicați enunțul incorect referitor la colagen:",
+        "answers":  [
+                        {
+                            "text":  "constituie fibre flexibile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește la nivelul hipodermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o proteină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea aponevrozelor, sub formă de fibre aranjate în fascicule paralele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează fibrele groase de reticulină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele variante nu caracterizează celulele epiteliale?",
+        "answers":  [
+                        {
+                            "text":  "pot fi aplatizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă componente ale membranei bazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă toate vasele de sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează mișcarea moleculelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot prezenta microvilozități",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv fluid:",
+        "answers":  [
+                        {
+                            "text":  "nu conține substanță fundamentală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un lichid produs de celulele sangvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă substanțe chimice cu rol reglator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o matrice fibroasă permanentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este suplimentat cu lipide sintetizate în principal în ficat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fibrele țesutului muscular se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "constituie corionul membranelor mucoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coordonează activitățile conștiente și inconștiente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă striații macroscopice în cazul mușchilor voluntari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt acoperite de țesut conjunctiv dens neordonat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin un singur nucleu periferic în cazul mușchilor involuntari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Joncțiunile comunicante:",
+        "answers":  [
+                        {
+                            "text":  "sunt frecvente în cazul mușchilor erectori ai firelor de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt joncțiuni aderențiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întâlnesc în țesutul muscular neted, cardiac, precum și în țesutul epitelial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu permit trecerea ionilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permit propagarea impulsului electric între celule",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul pavimentos simplu:",
+        "answers":  [
+                        {
+                            "text":  "are în principal funcție de secreție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare în părțile terminale ale sistemului respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căptușește vasele de sânge și limfatice, unde formează mezoteliul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit dintr-un singur strat de celule cu înălțimi diferite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește tubii renali în totalitate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cheratina:",
+        "answers":  [
+                        {
+                            "text":  "constituie fibrile intercelulare, ce ancorează glicoproteine transmembranare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul desmozomilor este dispusă în filamente, ancorate de membrana celulară îngroșată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este sintetizată în cantitate mare de către cheratinocite la nivelul stratului spinos al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o substanță lipidică, ce previne pierderile de apă în exces",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un precursor al cheratohialinului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lamina propria:",
+        "answers":  [
+                        {
+                            "text":  "este bogată în vase de sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este stratul superficial al membranelor mucoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este țesutul subcutanat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă musculara mucoasei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi un epiteliu simplu sau stratificat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dintre glandele pluricelulare simple fac parte:",
+        "answers":  [
+                        {
+                            "text":  "glande al căror canal de excreție este ramificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele tubulo-acinoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele salivare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele caliciforme care secretă mucus la nivelul tractului digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glande acinoase ramificate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul retinei nu se află:",
+        "answers":  [
+                        {
+                            "text":  "țesut epitelial simplu cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut adipos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut epitelial pigmentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut nervos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele apocrine:",
+        "answers":  [
+                        {
+                            "text":  "conțin celule care se dezintegrează pentru eliberarea secreției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ glandele sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își elimină secreția prin exocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt uniform răspândite pe toată suprafața corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă unul dintre cele trei tipuri de glande exocrine, clasificate după structură",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul stratificat cilindric:",
+        "answers":  [
+                        {
+                            "text":  "căptușește peretele traheei și bronhiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește parțial o structură tubulară cu funcție mixtă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol de secreție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit din mai multe straturi de celule aplatizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este frecvent întâlnit în organism",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțul corect referitor la epiteliul senzorial:",
+        "answers":  [
+                        {
+                            "text":  "unele dintre celulele sale pot prezenta microvilozități",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un epiteliu tranzițional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține întotdeauna celule ciliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include fotoreceptorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în urechea internă, unde conține neuroni senzoriali bipolari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv lax:",
+        "answers":  [
+                        {
+                            "text":  "prezintă fibre groase de reticulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibroblaste, cu granule de histamină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un țesut dens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea fasciei superficiale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține fibre de colagen cu mare rezistență la rupere și inflexibile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hidroxiapatita:",
+        "answers":  [
+                        {
+                            "text":  "este răspunzătoare de flexibilitatea osului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este componenta principală a substanței fundamentale a osului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată în cea mai mare parte din carbonat de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este înglobată într-o matrice de elastină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o substanță organică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă referitoare la cartilajul elastic:",
+        "answers":  [
+                        {
+                            "text":  "conține fibre elastice ramificate, ca și cel hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai răspândit țesut cartilaginos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o mare rezistență la tensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în corzile vocale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în structura laringelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la substanța fundamentală, se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "în funcție de consistența ei, țesutul conjunctiv se poate clasifica în cinci tipuri fundamentale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este abundentă la nivelul cartilajului fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mucopolizaharide secretate de către fibroblaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuită din proteoglicani (molecule proteice asociate cu molecule lipidice)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din trei tipuri de fibre proteice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aponevrozele:",
+        "answers":  [
+                        {
+                            "text":  "se află în continuarea gasterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt ligamente late",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin fibre de colagen grupate în fascicule cu traiecte aleatorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constituie capsulele unor organe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alcătuite din țesut conjunctiv dens neordonat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul incorect referitor la fibrele de reticulină:",
+        "answers":  [
+                        {
+                            "text":  "se găsesc în ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol de suport pentru fibre nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "susțin limfocitele B și T ale nodulului limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în organele limfoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează o rețea intracelulară, numită reticul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cartilaje este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "conțin celule active, numite condrocite, situate în lacune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin numeroase vase de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "există patru tipuri principale de cartilaj",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în substanța fundamentală conțin proteoglicani",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înlocuiesc treptat țesutul osos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre țesutul adipos putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se găsește întotdeauna în cantitate mare la suprafața fasciei musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține numeroase fibre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "picăturile de grăsime împing citoplasma celulelor adipoase la periferie, într-o bandă groasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele adipoase au formă de inel, cu nucleul central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezent, împreună cu țesutul areolar, sub derm",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Membranele mucoase:",
+        "answers":  [
+                        {
+                            "text":  "sunt umectate de un fluid seros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin mici cantități de mușchi striat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează tunica externă a tractului gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot conține glande ce secretă enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formate din epiteliu și țesutul conjunctiv supraiacent",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre epiteliul tranzițional este corectă următoarea variantă:",
+        "answers":  [
+                        {
+                            "text":  "tapetează tubii renali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principala funcție a sa este excreția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când asupra vezicii urinare acționează sistemul nervos simpatic, celulele acestui țesut se aplatizează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sale își modifică forma ca reacție la distensie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă 6-7 straturi de celule înalte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din punct de vedere al tipului de activitate:",
+        "answers":  [
+                        {
+                            "text":  "glandele cu secreție seroasă produc o secreție vâscoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "există un tip de glande merocrine în care secreția este eliminată prin exocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele apocrine conțin celule care se dezintegrează pentru eliberarea secreției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele salivare sunt seromucoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele holocrine rămân intacte în urma secreției",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele caliciforme:",
+        "answers":  [
+                        {
+                            "text":  "sunt localizate în epiteliul simplu cubic al tractului digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt singurele glande care produc mucus la nivelul tractului digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc un material proteic apos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă o glicoproteină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o secreție vâscoasă, bogată în enzime",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Participă la procesele de apărare împotriva infecțiilor:",
+        "answers":  [
+                        {
+                            "text":  "substanța fundamentală a țesutului conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sebumul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "macrofagele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "microgliile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "melanina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În pereții tractului respirator putem întâlni:",
+        "answers":  [
+                        {
+                            "text":  "epiteliu simplu cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inele cartilaginoase hialine, sub forma literei „O”, care înconjoară traheea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut muscular neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut pseudostratificat cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut conjunctiv elastic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul uretrei masculine se găsește:",
+        "answers":  [
+                        {
+                            "text":  "epiteliu pseudostratificat cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu stratificat pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uroteliu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrană mucoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu stratificat cilindric",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule aplatizate se pot întâlni la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "epiteliului vezicii urinare, în stare de distensie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratului granulos al epidermului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalelor mici din majoritatea glandelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezoteliului care căptușește vasele de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutului muscular scheletic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Traveele osului spongios:",
+        "answers":  [
+                        {
+                            "text":  "se găsesc în interiorul oaselor late",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjoară osul compact",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă o rețea de lamele osoase groase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "delimitează spații în care are loc eritropoieza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează prin osificare endocondrală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul neted este singurul tip de mușchi care:",
+        "answers":  [
+                        {
+                            "text":  "nu prezintă sarcomere la nivelul fibrelor sale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă joncțiuni „gap”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu prezintă striații în citoplasma celulelor sale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu necesită control nervos voluntar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea viscerelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Joncțiunile aderențiale:",
+        "answers":  [
+                        {
+                            "text":  "sunt joncțiuni punctiforme",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă glicoproteine transmembranare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se prezintă sub forma unor pori care străbat spațiul intercelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuplează strâns între ele cheratinocitele stratului cornos al epidermului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin filamente de cheratină intercelulare, ancorate de membrana îngroșată",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Colagenul se găsește:",
+        "answers":  [
+                        {
+                            "text":  "în membrana bazală, împreună cu alte materiale celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cantitate mare în celulele adipoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în fascicule paralele în capsulele unor organe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sub forma unor fascicule subțiri în zona de atașare a ligamentelor de oase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "într-o rețea de fibre subțiri în ficat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Osteocitele:",
+        "answers":  [
+                        {
+                            "text":  "sunt captive în lacune izolate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hrănesc osul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi stimulate mecanic de activitatea fizică pentru a forma țesut osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "îndepărtează produșii reziduali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt celule resorbante, ce remodelează osul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte referitoare la celulele nevroglice:",
+        "answers":  [
+                        {
+                            "text":  "unele dintre ele sunt specializate în sinteza mielinei și conducerea impulsului nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă unul dintre cele trei tipuri principale de celule ale țesutului nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente atât în substanța albă, cât și în cea cenușie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt lipsite de prelungiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule de suport",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele musculare cardiace:",
+        "answers":  [
+                        {
+                            "text":  "prezintă sistem tubular T, cu două tuburi T la fiecare sarcomer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt singurele celule musculare cu nucleul situat central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt unite în partea centrală prin grupări specializate de joncțiuni comunicante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt stimulate prin impulsuri simpatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt ramificate, formând o rețea cu celulele învecinate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii intercalari:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă un centru de procesare a informațiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsesc la nivelul encefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conectează neuronii motori cu cei senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt amielinici, fiind situați în partea superficială a măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizați în sistemul nervos central",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre articulația genunchiului putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "include discuri cartilaginoase semilunare fibroase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o diartroză sferoidală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține un os neregulat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite micșorarea unghiului dintre oase, în cadrul unui act reflex tipic, inițiat prin percutarea ligamentului patelar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suprafețele articulare osoase sunt acoperite de cartilaj hialin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Canalul excretor poate lipsi în cazul unor glande exocrine, de exemplu:",
+        "answers":  [
+                        {
+                            "text":  "glande gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande sudoripare eccrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glande unicelulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande intestinale tubulare simple",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande uterine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prezintă o flexibilitate crescută:",
+        "answers":  [
+                        {
+                            "text":  "fibrele de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "discurile intervertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricea cartilajului elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța fundamentală a țesutului osos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutul adipos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Amortizează șocurile:",
+        "answers":  [
+                        {
+                            "text":  "țesutul adipos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fascia superficială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "microgliile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intervertebrale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Secretă hormoni:",
+        "answers":  [
+                        {
+                            "text":  "majoritatea celulelor pancreasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule neurosecretoare ale nucleului paraventricular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neurohipofiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele caliciforme",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cazul joncțiunilor aderențiale, spațiul intercelular:",
+        "answers":  [
+                        {
+                            "text":  "este mărginit de zone de membrană îngroșată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține fibre de cheratină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătut de glicoproteine transmembranare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o dimensiune normală, de aproximativ 2 mm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dispare în zonele în care membranele celulare sunt lipite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prezintă microvilozități următoarele celule:",
+        "answers":  [
+                        {
+                            "text":  "celulele mucoasei intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele olfactive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele gustative",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele auditive ale organului Corti",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pereții tubului contort proximal al nefronului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În peretele unui vas de sânge se pot întâlni unul sau mai multe dintre următoarele tipuri de țesuturi:",
+        "answers":  [
+                        {
+                            "text":  "țesut epitelial stratificat pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv propriu-zis elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut muscular neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut conjunctiv semidur elastic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut epitelial simplu pavimentos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glandele sebacee este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "adenomerul glandei este asociat bulbului firului de păr",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o unitate secretorie sub forma unui săculeț",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin secreția lor previn pierderile de apă în exces",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt glande alveolare simple ramificate, cu secreție apocrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o secreție endocrină cu proprietăți antibacteriene, care este excretată de obicei printr-un duct la suprafața pielii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cerumenul:",
+        "answers":  [
+                        {
+                            "text":  "se găsește de aceeași parte a timpanului ca și incus-ul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este încadrat în ceruri, care sunt macromolecule proteice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un steroid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține acizi grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face parte din aceeași categorie de substanțe ca și cutina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele sudoripare:",
+        "answers":  [
+                        {
+                            "text":  "își transportă secreția la suprafață printr-un duct ramificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un rol excretor major",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt tubulare încolăcite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi eccrine, de dimensiuni mari, localizate mai ales în zona inghinală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin epiteliu cubic stratificat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Se pot întâlni celule cu nucleul dispus central:",
+        "answers":  [
+                        {
+                            "text":  "în musculara mucoasei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în stratul lucid al pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe fața anterioară a cristalinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la suprafața ovarului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mușchii erectori ai firului de păr",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Joncțiunile de tip „gap\" sunt prezente în număr mai redus:",
+        "answers":  [
+                        {
+                            "text":  "în tunica medie a arterelor mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în țesuturile epiteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mușchii atașați foliculului pilos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mușchii netezi unitari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mușchiul cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spre deosebire de cartilajul elastic, cel hialin:",
+        "answers":  [
+                        {
+                            "text":  "acoperă extremitățile oaselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește la nivelul urechii externe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are funcție de suport",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mai puțin rezistent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are fibrele ramificate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Melatonina:",
+        "answers":  [
+                        {
+                            "text":  "reglează secreția unor hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervine în reglarea ritmului nictemeral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un pigment de culoare închisă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi găsită în componența retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o secreție a unor celule din stratul bazal al pielii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Macrofagele:",
+        "answers":  [
+                        {
+                            "text":  "se transformă în monocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajung prin diapedeză din sânge în țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inițiază răspunsul imun prin fagocitarea microorganismelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente în dermul papilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezente în țesutul conjunctiv areolar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte referitoare la glicoproteine:",
+        "answers":  [
+                        {
+                            "text":  "în cazul joncțiunilor strânse, membranele adiacente sunt alipite prin intermediul glicoproteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi secretate de celulele epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi receptori pentru hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicoproteinele din structura membranei plasmatice permit recunoașterea unor molecule intracelulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unii hormoni sunt, din punct de vedere chimic, glicoproteine, de exemplu: ADH, oxitocina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se divid prin mitoză:",
+        "answers":  [
+                        {
+                            "text":  "spermatocitele primare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cheratinocitele stratului cornos al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele procariote",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule ale țesutului nervos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați caracteristicile funcționale comune țesuturilor epiteliale și conjunctive:",
+        "answers":  [
+                        {
+                            "text":  "pot avea rol de suport",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt vascularizate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot avea rol de protecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o matrice fibroasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alcătuite din celule nucleate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Endoteliul:",
+        "answers":  [
+                        {
+                            "text":  "este format dintr-un tip de epiteliu care poate fi întâlnit și în porțiunile terminale ale sistemului respirator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se continuă cu endocardul, care căptușește valvele cardiace și acoperă inima",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezent și la nivelul vaselor limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căptușește arterele și venele, formând tunica externă a acestora, cu rol de protecție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține un singur strat de celule înalte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt celule epiteliale specializate în recepția senzorială:",
+        "answers":  [
+                        {
+                            "text":  "chemoreceptorii din bulbii olfactivi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "chemoreceptorii din mugurii gustativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele fotoreceptoare ale retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din ampulele canalelor semicirculare, la locul de joncțiune al acestora cu sacula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ciliate din organul Corti",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la exocitoză sunt corecte următoarele variante:",
+        "answers":  [
+                        {
+                            "text":  "este modalitatea prin care acetilcolina este eliberată la nivelul joncțiunii neuromusculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite recuperarea unor neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "veziculele se desprind din membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este întâlnită în cazul secreției de cerumen în canalul auditiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un proces utilizat în secreția endocrină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul pseudostratificat cilindric:",
+        "answers":  [
+                        {
+                            "text":  "conține celule care își modifică forma ca reacție la distensie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate prezenta celule ciliate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit dintr-un singur strat de celule înalte, dintre care doar unele vin în contact cu membrana bazală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește tractul gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are în structura sa celule cu înălțimi diferite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Două sau mai multe straturi celulare se găsesc la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "uroteliului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratului intern al retinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratului germinativ al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endoteliului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "muscularei mucoasei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Din punct de vedere structural, cartilajul fibros:",
+        "answers":  [
+                        {
+                            "text":  "are o cantitate limitată de substanță fundamentală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are celule inactive, dispuse printre fibrele de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține fibre de colagen dispuse în fascicule groase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la atașarea ligamentelor de oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oferă suport și protecție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte referitoare la lamelele osoase:",
+        "answers":  [
+                        {
+                            "text":  "inelele osteonului sunt formate din lamele osoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trabeculele constituie o rețea de lamele osoase groase, dispuse în epifize",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoanele complete sunt formate din lamele interstițiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lamelele osoase interconectează canalele centrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteocitele se găsesc în lacune, aflate în lamelele osoase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la structura traheei, putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conține țesut muscular neted (doar între inelele adiacente)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o cale de intrare și de ieșire a aerului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule ciliate, dispuse într-un singur strat pe membrana bazală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține țesut hialin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tub care leagă faringele de arborele bronșic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din punct de vedere funcțional, cilii:",
+        "answers":  [
+                        {
+                            "text":  "participă la detecția moleculelor dizolvate în salivă, la nivelul mugurilor gustativi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt mai scurți și mai numeroși decât flagelii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrează aerul la nivelul traheei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la menținerea echilibrului static și dinamic, la nivelul urechii interne",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt atașați corpusculilor bazali de sub membrana unor celule epiteliale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tractului gastro-intestinal se identifică:",
+        "answers":  [
+                        {
+                            "text":  "celule ciliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu stratificat pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu simplu cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu pseudostratificat cilindric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule caliciforme",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mastocitele:",
+        "answers":  [
+                        {
+                            "text":  "conțin granule cu histamină, situate în membrana plasmatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule fagocitare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol în reacțiile alergice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt înconjurate de fibre ale matricei conjunctive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează mucopolizaharide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul unui mușchi scheletic se pot identifica:",
+        "answers":  [
+                        {
+                            "text":  "fibre de colagen dispuse în fascicule aleatorii, care formează tendoanele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule musculare alungite, cilindrice, cu capete ascuțite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv dens neordonat, ce acoperă gasterul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule adipoase în stratul intern al fasciei, mai ales la persoanele obeze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "striații microscopice în sarcoplasma celulelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Osteonul:",
+        "answers":  [
+                        {
+                            "text":  "este unitatea funcțională a osului compact",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o serie de inele concentrice, macroscopice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține în centru un canal perforant, înconjurat de lamele osoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătut de nervi și capilare sangvine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține o matrice, în care se află lacune cu osteocite, interconectate prin canalicule",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hidroxiapatită putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este principala componentă a substanței fundamentale a țesutului osos, care este cea mai dură substanță din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o substanță minerală, alcătuită din fosfat de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intră în alcătuirea smalțului, care formează cea mai mare parte a dintelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conferă osului o oarecare flexibilitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se prezintă sub forma unor cristale, înglobate într-o matrice de colagen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre țesutul nervos este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "conține trei tipuri principale de celule: celule de suport, celule gliale și neuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar neuronii prezintă prelungiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul celular al neuronului poate fi localizat în sistemul nervos central sau periferic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpii Nissl reprezintă sediul sintezei proteice neuronale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mielina este componenta principală a axolemei în cazul fibrelor cu viteză de conducere mare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele sublinguale:",
+        "answers":  [
+                        {
+                            "text":  "sunt situate în planșeul oral, în spatele glandelor submandibulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt tubulo-acinoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o secreție seromucoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mai sunt denumite și glande submaxilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt glande merocrine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul stratificat cubic:",
+        "answers":  [
+                        {
+                            "text":  "este prezent la nivelul gonadelor masculine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca funcție principală secreția",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește canalele glandelor sudoripare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căptușește o parte a uretrei masculine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule înalte, cu nucleul situat central",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre membranele seroase putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "au o foiță viscerală, care învelește un organ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o foiță parietală, care căptușește pereții cavităților",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt alcătuite din două foițe, între care se află o cantitate mare de lichid lubrifiant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tapetează căile de acces către exteriorul organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în cavitatea ventrală a corpului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Desmozomii:",
+        "answers":  [
+                        {
+                            "text":  "lipsesc în țesuturile epiteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuplează strâns celulele între ele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conferă un aspect spinos cheratinocitelor din stratul imediat superior celui bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt prezenți în discurile intercalare, care leagă capetele celulelor cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unesc cheratinocitele stratului cornos al epidermului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați variantele corecte referitoare la celulele stratul spinos al epidermului:",
+        "answers":  [
+                        {
+                            "text":  "sunt conectate prin joncțiuni comunicante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin o substanță transparentă, numită eleidină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuse în mai multe straturi, comparativ cu stratul granulos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au formă cubică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc multă cheratină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glandele gastrice putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conțin celule principale, parietale și mucoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt glande pluricelulare compuse, ca și glandele intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate în submucoasa gastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unitatea lor secretorie are formă ramificată, acinoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul excretor poate lipsi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mucusul:",
+        "answers":  [
+                        {
+                            "text":  "este secretat de glandele bulbo-uretrale, având rol lubrifiant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează un strat alcalin la suprafața peretelui gastric, fiind secretat de celulele principale ale glandelor gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un lichid gros, care leagă particulele alimentare, fiind produs de celulele seroase ale glandelor salivare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o secreție vâscoasă, compusă din polizaharide și lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă prin combinarea mucinei secretate de celulele caliciforme cu apa",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unitatea secretorie are formă de săculeț în cazul glandelor:",
+        "answers":  [
+                        {
+                            "text":  "intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sudoripare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sebacee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "submandibulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți răspunsurile corecte referitoare la organele retroperitoneale:",
+        "answers":  [
+                        {
+                            "text":  "includ rinichii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ gonadele feminine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt acoperite de o membrană seroasă doar pe fața anterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt învelite de o membrană mucoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt învelite de foița viscerală a peritoneului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre pancreas este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "este o glandă pluricelulară simplă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are funcție majoritar exocrină, dar și endocrină (secretă hormoni non-steroizi)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul excretor al insulelor Langerhans este ramificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unitatea secretorie este tubulo-acinoasă, la fel ca și în cazul glandelor salivare din planșeul bucal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat în spatele peritoneului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor renali se identifică:",
+        "answers":  [
+                        {
+                            "text":  "un epiteliu de tranziție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule cubice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule ciliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule turtite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "milioane de microvilozități",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele elastice ramificate sunt prezente:",
+        "answers":  [
+                        {
+                            "text":  "în ligamentele dintre vertebre",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în pereții arterelor mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cartilajul hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în țesutul adipos, în număr mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în trompa lui Eustachio",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele de colagen ale cartilajului fibros:",
+        "answers":  [
+                        {
+                            "text":  "sunt produse de condrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă singurele componente care conferă cartilajului rezistență la tensiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înglobează celule inactive, numite condroblaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuse în fascicule subțiri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au printre ele condrocite, dând un aspect fibros granulos cartilajului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glandele sudoripare este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "sunt tubulare încolăcite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au unitatea secretorie situată mai profund comparativ cu adenomerul glandei sebacee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul lor este ramificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt pluricelulare compuse acinoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul lor străbate toate straturile pielii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte referitoare la epiteliul tranzițional:",
+        "answers":  [
+                        {
+                            "text":  "când vezica urinară conține 0,5 litri de urină, celulele sale adoptă o formă rotundă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate prezenta 6-7 straturi de celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tapetează structuri anexe ale sistemului urinar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca funcție principală reabsorbția apei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după micțiune, celulele sale se aplatizează",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul simplu cubic:",
+        "answers":  [
+                        {
+                            "text":  "vine în contact cu umoarea apoasă a globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este prezent la suprafața gonadelor feminine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat atât în porțiunea secretoare, cât și în ductele unor glande",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căptușește tubii renali în totalitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule cu nucleul situat în partea bazală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La fel ca și la nivelul traheei, în uretra masculină se pot identifica:",
+        "answers":  [
+                        {
+                            "text":  "celule cilindrice dispuse într-un singur strat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule ciliate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o membrană mucoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule cilindrice dispuse în mai multe straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre musculare netede",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliile glandulare pot secreta:",
+        "answers":  [
+                        {
+                            "text":  "hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sudoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gameți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sindromul Marfan putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este asociat întotdeauna cu simptome ce pun viața în pericol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este însoțit de limitarea mișcărilor la nivelul încheieturilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o afecțiune genetică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se caracterizează prin incapacitatea de a sintetiza proteine esențiale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "afectează rezistența țesutului epitelial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțurile corecte privind epiteliul stratificat pavimentos:",
+        "answers":  [
+                        {
+                            "text":  "tapetează toate deschiderile organismului către exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are în egală măsură funcție de protecție, secreție și absorbție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține celule cubice la suprafață",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezent la nivelul peretelui esofagian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "straturile sale superficiale sunt întotdeauna îmbibate cu cheratină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Poziția nucleilor este periferică în cazul:",
+        "answers":  [
+                        {
+                            "text":  "celulelor epiteliului simplu cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulelor adipoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrelor mușchilor extrinseci ai globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrelor mușchilor corpului ciliar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cartilajul hialin este localizat la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "zonei de atașare a ligamentelor pe oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "simfizei pubiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurilor intervertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scheletului fetal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre țesutul conjunctiv elastic putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "permite destinderea arterelor când inima se relaxează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre care se întind și revin lent la forma inițială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căptușește lumenul vascular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se asociază cu un strat gros de țesut muscular neted pentru a forma tunica medie a arterelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin revenirea la forma inițială, împinge sângele înainte prin artere",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la țesutul muscular neted din pereții vaselor sanguine este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "intrarea sângelui în patul capilar este reglată de fibre musculare netede dispuse circular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pereții capilarelor nu conțin celule musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite reglarea fluxului sangvin în artere, în amonte de locul contracției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe măsură ce arteriolele scad în dimensiuni, cantitatea de țesut muscular neted crește",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin contracție, sub acțiunea nervului vag, se micșorează lumenul arterial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele pot fi:",
+        "answers":  [
+                        {
+                            "text":  "fără canal (glande endocrine)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cu secreție hormonală (glande holocrine)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apocrine (glandele mamare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pluricelulare (glande caliciforme)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubulare (glande intestinale)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Menționați care dintre următoarele structuri conțin fibre musculare netede:",
+        "answers":  [
+                        {
+                            "text":  "prostata",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sfincterul esofagian inferior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tunica medie a tuturor vaselor de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corionul membranelor mucoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretele căilor aeriene, cu excepția bronhiolelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mezoteliul ligamentului larg al uterului:",
+        "answers":  [
+                        {
+                            "text":  "are raport cu pereții laterali ai cavității pelviene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține celule aplatizate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit dintr-un singur strat de celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este bine vascularizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află în continuarea perimetrului uterin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul ce tapetează ampula trompelor uterine:",
+        "answers":  [
+                        {
+                            "text":  "este cilindric simplu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține celule cu microvilozități",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă cili, ca și endometrul uterin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă invaginații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este stratificat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fibrele elastice putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "sunt prezente în stratul intern al vaselor ce transportă sânge de la inimă la arteriole",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează sfincterul precapilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întâlnesc în peretele venulelor, care este mai gros decât al arteriolelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea tunicii medii a arterelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc în tunica externă a vaselor ce transportă sânge la presiune ridicată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre contracțiile peristaltice ale fibrelor musculare netede putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "transportă aproximativ 5 ml de urină pe minut dinspre vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă bolul alimentar în treimea superioară a esofagului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă ovulul de-a lungul trompelor uterine, dinspre istm spre ampulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt controlate de sistemul nervos autonom",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deplasează sperma în timpul ejaculării",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la epiteliile specializate în procesele de absorbție și reabsorbție este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "asigură transportul unor molecule către capilarele sangvine sau limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate conțin prelungiri în formă de deget",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt, de obicei, stratificate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot prezenta microvilozități electronomicroscopice, situate la suprafața celulelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă formațiuni asemănătoare firelor de păr, care măresc suprafața de contact",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la țesutul adipos, putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "formează o zonă proeminentă, situată anterior de simfiza pubiană la femei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la persoanele obeze este prezent în cantități importante în stratul intern al fasciei musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă, de obicei, epicardul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la susținerea rinichilor în poziție, rinichiul drept fiind într-un plan superior celui stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în jurul lobilor glandelor mamare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glicoproteinele pot fi secreții celulare ale epiteliului glandular:",
+        "answers":  [
+                        {
+                            "text":  "unicelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pluricelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neurohipofizar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre capilarele sangvine este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "se găsesc în număr mare la nivelul țesutului cartilaginos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt precedate de mușchi netezi dispuși circular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pereții lor semipermeabili permit trecerea cu ușurință a proteinelor din fluidul interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele din pereții lor sunt conectate prin joncțiuni de tip „gap\"",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un endoteliu subțire, format din țesut conjunctiv lax",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul pavimentos simplu:",
+        "answers":  [
+                        {
+                            "text":  "favorizează filtrarea glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține celule legate strâns prin desmozomi în stratul spinos al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din celule receptoare ciliate în mucoasa olfactivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "favorizează schimburile gazoase la nivelul traheei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în peretele esofagian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la celulele țesutului conjunctiv putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "microgliile au capacitate de fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adipocitele stochează energie sub formă de glicogen în citoplasma lor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele B derivă din plasmocite și produc anticorpi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibroblastele sintetizează componente ale matricei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mastocitele eliberează histamină în reacțiile alergice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cheratina:",
+        "answers":  [
+                        {
+                            "text":  "face parte din matricea țesutului conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de tipul predominant de celule din epiderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este prezentă la nivelul unghiilor, părului și dermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este precursorul unei substanțe transparente din piele, numită eleidină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ancorează lipoproteinele transmembranare în joncțiunile aderențiale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul de tranziție prezintă următoarele proprietăți:",
+        "answers":  [
+                        {
+                            "text":  "este cheratinizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sale sunt rotunjite, când vezica urinară este relaxată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește exclusiv la nivelul vezicii urinare și al uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grosimea și forma celulelor sale se modifică în funcție de gradul de umplere a organului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un epiteliu simplu, adaptat funcției de secreție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din punct de vedere structural, fibrele țesutului muscular cardiac, spre deosebire de cele scheletice:",
+        "answers":  [
+                        {
+                            "text":  "au o durată mai mare a contracției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alungite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt ramificate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă un tub T în fiecare sarcomer, în dreptul joncțiunii dintre banda A și banda I",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt interconectate prin joncțiuni comunicante",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la țesutul nervos putem spune că:",
+        "answers":  [
+                        {
+                            "text":  "neuronii au prelungiri dendritice ramificate, care realizează sinapse cu receptorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este capabil să transmită și să interpreteze impulsuri electrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii sunt singurele celule la nivelul cărora se pot genera potențiale de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde celule mobile, capabile de fagocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține neuroni, al căror corp celular conține nucleul și toate organitele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unele celule ale țesutului epitelial prezintă microvilozități, care:",
+        "answers":  [
+                        {
+                            "text":  "pot participa la detecția unor molecule chimice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mișcă sincron, propulsând fluidele pe suprafața membranei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prelungiri ale membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitează reabsorbția apei și a sărurilor la nivelul corpusculului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi observate la microscopul optic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conțin cili la polul apical:",
+        "answers":  [
+                        {
+                            "text":  "celulele receptoare din macula utriculară și saculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele epiteliului cilindric stratificat din mucoasa traheei și a bronhiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele epiteliale senzoriale din ampula canalelor semicirculare din urechea internă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele receptoare epiteliale olfactive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele epiteliale pavimentoase din mucoasa trompelor uterine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Canalul excretor:",
+        "answers":  [
+                        {
+                            "text":  "este ramificat la glandele endometriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu este prezent la glandele paratiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este ramificat în cazul glandelor sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este absent în cazul glandelor intestinale pluricelulare simple tubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate lipsi în cazul glandelor gastrice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Peretele stomacului include:",
+        "answers":  [
+                        {
+                            "text":  "celule enteroendocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o mucoasă ce prezintă invaginări profunde, sub forma unor rugae",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glande gastrice, ale căror celule parietale secretă enzime proteolitice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un epiteliu cilindric simplu cu vilozități",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule mucoase, către suprafața criptelor gastrice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul haversian:",
+        "answers":  [
+                        {
+                            "text":  "cuprinde un canal central, cu nervi și capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține osteocite inactive, situate în lacune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este unitatea structurală de bază a osului dens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un ansamblu de celule și canale interconectate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă inele concentrice, străbătute de canale perforante",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Se găsesc fibre elastice în:",
+        "answers":  [
+                        {
+                            "text":  "ligamentele dintre vertebre",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în peretele capilarelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în toate tunicile peretelui aortei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în trompa lui Eustachio",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în corzile vocale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibre musculare netede, care acționează independent una față de cealaltă și prezintă joncțiuni de tip „gap\" rare, se află la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "mușchilor erectorii ai firelor de păr",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiului cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterelor mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tuturor viscerelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "căilor respiratorii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prezintă extensii scurte, atașate corpusculilor bazali de sub membrana plasmatică, celulele epiteliale de la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "tractului gastro-intestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endometrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampulei trompelor lui Falloppio",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasei nazale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri referitoare la structura diferitelor țesuturi sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "după numărul de straturi celulare, există patru tipuri fundamentale de țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt grupări de celule cu caracteristici similare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trei tipuri de joncțiuni pot fi întâlnite între celulele din țesuturile umane",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin celule cu funcții asemănătoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în toate țesuturile celulele sunt legate între ele prin joncțiuni punctiforme",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Traheea conțin țesut:",
+        "answers":  [
+                        {
+                            "text":  "pseudostratificat cilindric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "muscular neted",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conjunctiv propriu-zis elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cartilaginos hialin, în inele deschise anterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pavimentos simplu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele țesutului gras:",
+        "answers":  [
+                        {
+                            "text":  "au formă de inel, datorită grăsimii acumulate în periferie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc în spatele globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află în număr redus în stratul bazal al epidermului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt înconjurate de un număr mare de fibre conjunctive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi prezente pe suprafața inimii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele epiteliale senzoriale:",
+        "answers":  [
+                        {
+                            "text":  "sunt celule receptoare specializate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacționează la presiune, căldură, atingere sau lumină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea chemoreceptorilor gustativi și olfactivi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi proprioreceptori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot iniția o activitate nervoasă când sunt stimulate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibre musculare striate sub control voluntar sunt prezente la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "miometrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tractului gastro-intestinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "miocardului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "globului ocular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragmei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Funcția de secreție:",
+        "answers":  [
+                        {
+                            "text":  "intervine în reglarea homeostaziei organismului prin mecanisme de feed-back negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca rezultat sinteza unor molecule proteice sau lipidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o proprietate generală a celulelor epiteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce substanțe chimice care acționează întotdeauna la distanță față de celulele care le secretă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezentă la nivelul membranelor sinoviale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În țesuturile epiteliale putem întâlni:",
+        "answers":  [
+                        {
+                            "text":  "terminații nervoase libere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vase limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilare sangvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule adipoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiuni comunicante",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Menționați care dintre următoarele tipuri de epitelii nu se regăsește în structura glandelor:",
+        "answers":  [
+                        {
+                            "text":  "simplu cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratificat cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tranzițional",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "simplu pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simplu cilindric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele holocrine:",
+        "answers":  [
+                        {
+                            "text":  "sunt seromucoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își elimină secreția prin exocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă un adenomer situat în derm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rămân intacte în timpul secreției",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt pluricelulare compuse",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La funcția de apărare a pielii împotriva microorganismelor participă:",
+        "answers":  [
+                        {
+                            "text":  "nodulii limfatici din derm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția glandelor sebacee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "macrofage din țesutul conjunctiv subiacent epidermului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule dendritice din stratul bazal al epiteliului pavimentos stratificat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bariera fizică reprezentată de suprafața pielii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre joncțiunile strânse putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se formează între celulele epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permit trecerea ionilor și a altor molecule printre celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mărimea spațiului intercelular este normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "benzi de proteine izolează porțiuni ale membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicoproteinele se cuplează între ele în spațiul intercelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cartilajul fibros:",
+        "answers":  [
+                        {
+                            "text":  "prezintă la examinarea microscopică lacune, cu condrocite active",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezent în zona de atașare a ligamentelor de oase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cel mai răspândit cartilaj din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre dense de colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține o substanță fundamentală fermă, în cantitate mare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sânge sunt corecte următoarele variante:",
+        "answers":  [
+                        {
+                            "text":  "poate prezenta temporar o matrice de fibrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un tip de țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța fundamentală este produsă de celulele sangvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanța fundamentală este lichidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța fundamentală este suplimentată cu proteine produse în principal de hematii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul dens:",
+        "answers":  [
+                        {
+                            "text":  "este alcătuit dintr-o rețea de travee subțiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are ca unitate structurală de bază, la adult, osteonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat în interiorul oaselor late",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține măduvă osoasă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înconjoară la exterior osul spongios",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul ochiului se găsesc următoarele tipuri de țesut:",
+        "answers":  [
+                        {
+                            "text":  "cubic simplu, pe fața posterioară a cristalinului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conjunctiv pigmentar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epitelial senzorial, ce conține celule fotoreceptoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervos, în stratul intern al retinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "muscular neted, la nivelul irisului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la țesutul conjunctiv reticulat putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "se găsește printre hepatocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oferă suport pentru fibre nervoase și musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține o rețea de fibre groase, numită reticul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele sale sunt sintetizate de celulele reticulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este alcătuit din fibre de colagen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Substanța fundamentală a diferitelor tipuri de țesut conjunctiv:",
+        "answers":  [
+                        {
+                            "text":  "poate conține o substanță organică, numită hidroxiapatită, ce conferă duritate osului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate conține proteine și proteoglicani",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjoară celulele din matrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află într-o cantitate limitată la nivelul fibrocartilajelor intervertebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă o barieră împotriva răspândirii microbilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul pavimentos stratificat:",
+        "answers":  [
+                        {
+                            "text":  "tapetează deschiderile organismului către exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are un strat intermediar cu celule plate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține întotdeauna celule cheratinizate în straturile superficiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are drept funcție principală protecția",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă celule cubice la suprafață",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celule înalte, cu nucleul în partea bazală se găsesc în:",
+        "answers":  [
+                        {
+                            "text":  "uretra masculină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliul tranzițional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul care căptușește tractul gastro-intestinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endoteliul vascular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa uterului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana bazală:",
+        "answers":  [
+                        {
+                            "text":  "este alcătuită din materiale ce nu intră în componența celulelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ancorează țesutul epitelial de cel conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură transferul substanțelor nutritive provenite din vasele sangvine epiteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține molecule proteice, cuplate cu molecule glucidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează corionul membranelor mucoase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la membranele corpului, putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "lichidul seros pleural este secretat de o membrană sinovială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membranele mucoase căptușesc cavități deschise spre exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentul larg al uterului este un pliu al unei membrane seroase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membranele seroase sunt formate din mezoteliu și țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutul conjunctiv subiacent epiteliului membranelor mucoase constituie lamina propria",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți variantele corecte referitoare la țesutul osos:",
+        "answers":  [
+                        {
+                            "text":  "lacunele conțin osteocite și comunică prin canalicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un țesut avascular, la fel ca și cel cartilaginos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidroxidul de calciu este principalul component al hidroxiapatitei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele formatoare de os furnizează calciu și fosfat pentru metabolismul celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are o matrice care înglobează cristale de hidroxiapatită",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cartilajul hialin se deosebește de alte tipuri de cartilaj prin faptul că:",
+        "answers":  [
+                        {
+                            "text":  "se găsește în discurile intervertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre elastice ramificate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acoperă suprafețele articulare ale oaselor lungi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține condrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai abundent tip de cartilaj din corp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot fi prezente în țesutul conjunctiv propriu-zis următoarele tipuri de celule:",
+        "answers":  [
+                        {
+                            "text":  "mastocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "macrofage",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "condrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibroblaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adipocite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele exocrine:",
+        "answers":  [
+                        {
+                            "text":  "pot avea o structură tubuloacinoasă, precum pancreasul și glandele paratiroide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își elimină secreția direct în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ celulele interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în majoritatea cazurilor produsii lor de secreție ajung în ducte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi unicelulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul pavimentos simplu este localizat în:",
+        "answers":  [
+                        {
+                            "text":  "alveolele pulmonare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endoteliul capilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa intestinală, unde prezintă microvilozități",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiderm",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la structura țesutului epitelial este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "intervine în excreția produșilor reziduali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează mișcarea moleculelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de obicei are o suprafață apicală liberă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se sprijină pe o membrană bazală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate conține celule caliciforme",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

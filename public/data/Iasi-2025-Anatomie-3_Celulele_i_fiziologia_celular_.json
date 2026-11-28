@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Reabsorbția sărurilor la nivelul tubilor renali se realizează prin următorul mecanism:",
+        "answers":  [
+                        {
+                            "text":  "exocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziune facilitată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transport activ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "rata transportului activ este limitată de numărul proteinelor transportoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în pinocitoză, celula preia în interiorul ei substanțe chimice dizolvate în apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "într-un mediu hiperton, concentrația mai mare de solvit se află în interiorul celulei iar apa iese din celulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "într-un mediu hipoton, apa pătrunde în celulă producând umflarea și liza acesteia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osmoza nu se produce atunci când celulele sunt plasate în soluție izotonă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la mitocondrii sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în interiorul lor, aminoacizii se combină chimic pentru a forma proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă sediul degradării glucidelor, lipidelor și proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fără oxigen, ele produc insuficient ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai sunt numite „generatoarele celulei”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în interiorul lor, respirația celulară este completă atunci când oxigenul se combină cu hidrogen și electroni ca să formeze apa",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesele de digestie ale celulei sunt realizate de către:",
+        "answers":  [
+                        {
+                            "text":  "lizozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparatul Golgi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reticulul endoplasmic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citoschelet",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Microtubulii sunt alcătuiți din:",
+        "answers":  [
+                        {
+                            "text":  "molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "subunități proteice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "subunități glucidice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ARN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pătrunderea glucozei în hematii se realizează prin următorul mecanism:",
+        "answers":  [
+                        {
+                            "text":  "exocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziune facilitată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transport activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pinocitoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "celulele procariote nu au organite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capătul nepolarizat al fosfolipidelor membranare respinge moleculele de apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana plasmatică conține cantități mari de colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele transmembranare servesc drept canale pentru transportul membranar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capătul polarizat al fosfolipidelor membranare este hidrofob",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Reticulul endoplasmic neted are rol în:",
+        "answers":  [
+                        {
+                            "text":  "procesele de digestie celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împachetarea în vezicule a proteinelor și lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depozitarea calciului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea energiei pentru a forma molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcarea unor celule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la citoschelet sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "servește drept structură de suport a celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componentele sale sunt alcătuite din lipide și glucide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține microtubuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține filamente intermediare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o rețea interconectată de filamente, fibre și molecule îmbinate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Segmentele funcționale ale cromozomilor se numesc:",
+        "answers":  [
+                        {
+                            "text":  "gene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleoli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "histone",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt enzime următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "amilaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "kinaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peptidaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidrolaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "riboza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre molecula de ATP se pot afirma următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "servește drept sursă de energie pentru toate celulele organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține un inel dublu de atomi de carbon și azot numit adenină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucida din compoziția sa se numește riboză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține trei unități fosfat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când este folosită pentru a furniza energie, gruparea terminală este eliberată sub formă de adenină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre citokineză se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "nu permite organismului să crească prin formare de noi celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe prin formarea unui șanț de clivare la nivelul plăcii ecuatoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este procesul prin care nucleul se divide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă o formă de transport transmembranar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este procesul prin care citoplasma se divide și formează o singură celulă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "flagelii reprezintă suport pentru celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrozomul conține enzime pentru digestia intracelulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "microtubulii conțin substanțe transportate în celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cilii și flagelii alcătuiesc citoscheletul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleolul conține materiale necesare formării ribozomilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "pentru a începe o reacție chimică este nevoie de energie de activare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția chimică în care se eliberează energie se numește reacție exergonică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în reacția endergonică, produșii de reacție conțin mai puțină energie decât reactanții",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "energia de activare poate fi chimică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "energia de activare poate fi termică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la enzime este falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "enzimele sunt catalizatori biologici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidrolaza este enzima care degradează apa oxigenată în apă și oxigen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "enzimele sunt proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona activă a unei enzime interacționează cu substratul pentru a forma produși finali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excesul de căldură poate denatura enzimele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "replicarea ADN-ului are loc în timpul mitozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul celular este împărțit în două faze: interfaza și mitoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interfaza este perioada în care se desfășoară toate activitățile specifice unei celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mitoză, ADN-ul nuclear este împărțit în două celule fiice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diviziunea efectivă a celulei se numește citokineză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fazele mitozei sunt următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "anafaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interfaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "telofaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profaza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "ARNm conține mai multe secvențe intercalate, necodate numite exoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin îndepărtarea exonilor și păstrarea intronilor, celula modifică mesajul primit de la ADN și controlează expresia genică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exonii alcătuiesc 50% din totalul materialului genetic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intronii dețin informații genetice legate de sinteza proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exonii sunt regiunile funcționale din structura genelor folosite pentru codificarea proteinelor unei celule",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă:",
+        "answers":  [
+                        {
+                            "text":  "aparat Golgi - enzime pentru digestia intracelulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleol - inițiază formarea cililor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromatină - informația genetică pentru sinteza proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înveliș nuclear - menține forma celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondrie - controlul pasajului substanțelor în și din celulă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă:",
+        "answers":  [
+                        {
+                            "text":  "endocitoză - eliberarea neurotransmițătorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exocitoză - ingestia bacteriilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "exocitoză - eliberare de conținut în afara celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuziune facilitată - difuziunea oxigenului din plămâni în capilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuziune - reabsorbția apei la nivelul tubilor renali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hemoliza are loc dacă hematiile sunt introduse într-o soluție de NaCl având concentrația de:",
+        "answers":  [
+                        {
+                            "text":  "4%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "14%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,4%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1,4%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă:",
+        "answers":  [
+                        {
+                            "text":  "anafază - cromatidele se deplasează către cei doi poli",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "telofază - nucleul și nucleolul dispar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profază - centromerii se aliniază în placa ecuatorială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profază - centromerii se clivează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafază - despiralizarea cromozomilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă cu privire la fazele ciclului celular:",
+        "answers":  [
+                        {
+                            "text":  "S - cromatina începe să se condenseze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "G\u003csub\u003e2\u003c/sub\u003e - sinteză ADN",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "G\u003csub\u003e2\u003c/sub\u003e - fusul de diviziune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "G\u003csub\u003e1\u003c/sub\u003e - sinteza centriolilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "G\u003csub\u003e2\u003c/sub\u003e - sinteza centriolilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul mitozei au loc următoarele evenimente, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "materialul nuclear devine vizibil sub formă de 46 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromatidele se separă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cromozomii se organizează în centrul celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul plăcii ecuatoriale se aliniază 46 de cromatide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cele 46 de cromatide se deplasează spre fiecare celulă nouă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despiralizarea cromozomilor are loc în timpul:",
+        "answers":  [
+                        {
+                            "text":  "profazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "telofazei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "interfazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anafazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafazei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Centromerii se aliniază în placa ecuatorială în timpul:",
+        "answers":  [
+                        {
+                            "text":  "anafazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interfazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafazei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "telofazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profazei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Centromerii se clivează în timpul:",
+        "answers":  [
+                        {
+                            "text":  "telofazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interfazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anafazei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Tipurile de ARN sunt următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "ARN mesager",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ARN de condensare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ARN de reglare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ARN ribozomal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ARN de transfer",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul translației au loc următoarele evenimente, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "ARNt transportă aminoacizii specifici la ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "catena de ARNm se formează conform secvenței de baze complementare dintr-o catenă de ADN",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele de ARNm se atașează la ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "moleculele de ARNt se atașează de aminoacizi specifici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticodonii din moleculele de ARNt se împerechează cu bazele din codonul complementar",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

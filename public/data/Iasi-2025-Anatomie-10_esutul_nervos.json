@@ -1,0 +1,1752 @@
+﻿[
+    {
+        "question":  "Ce mecanism contribuie la transmiterea impulsurilor nervoase în axonii mielinizați?",
+        "answers":  [
+                        {
+                            "text":  "activitatea intensă a pompei sodiu-potasiu pentru fiecare segment mielinizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depolarizarea simultană a tuturor segmentelor axonale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conducerea saltatorie, care permite săritura impulsurilor de la un nod Ranvier la altul, crescând astfel viteza de transmisie și reducând energia consumată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuzia neurotransmițătorilor de-a lungul axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "generarea continuă de potențiale de acțiune pe toată lungimea axonului pentru a asigura transmiterea semnalului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă despre bariera hemato-encefalică:",
+        "answers":  [
+                        {
+                            "text":  "permite trecerea selectivă a substanțelor toxice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce mielină pentru neuronii din creier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată de astrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitează difuzia neurotransmițătorilor în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează activitatea sinapselor prin echilibrarea ionilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce semnificație au nodurile Ranvier?",
+        "answers":  [
+                        {
+                            "text":  "îmbunătățesc producerea neurotransmițătorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează fluxul de calciu în neuron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează ca puncte de repolarizare în timpul depolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permit regenerarea axonilor deteriorați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează conducerea saltatorie a impulsurilor nervoase",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția receptorilor postsinaptici?",
+        "answers":  [
+                        {
+                            "text":  "activează pompa sodiu-potasiu în neuronul postsinaptic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "descompun neurotransmițătorii pentru a preveni supraactivarea sinapselor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se leagă de neurotransmițători și determină modificări ale potențialului membranei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează fluxul ionilor prin sinapsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previn depolarizarea în exces a membranei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "De ce este importantă polarizarea membranei neuronale?",
+        "answers":  [
+                        {
+                            "text":  "controlează fluxul lichidului cefalorahidian între neuroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "previne activitatea spontană a neuronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creează o diferență de potențial esențială pentru inițierea potențialelor de acțiune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neutralizează efectele depolarizării excesive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru acumularea ionilor de calciu necesari sinapselor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum influențează mielinizarea viteza impulsurilor nervoase?",
+        "answers":  [
+                        {
+                            "text":  "asigură regenerarea rapidă a axonilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împiedică depolarizarea completă a membranelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite conducerea saltatorie a impulsurilor între nodurile Ranvier",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește densitatea ionilor de sodiu în axon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează difuzia neurotransmițătorilor prin axon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este unitatea structurală principală a sistemului nervos?",
+        "answers":  [
+                        {
+                            "text":  "neuronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axolema",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendrita",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibra musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celula glială",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce celule sunt responsabile pentru formarea mielinei în sistemul nervos central (SNC)?",
+        "answers":  [
+                        {
+                            "text":  "astrocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oligodendrocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele ependimare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Schwann",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "microglia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este scopul tecii de mielină?",
+        "answers":  [
+                        {
+                            "text":  "furnizarea de nutrienți neuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conectarea directă a neuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regenerarea axonilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "detectarea stimulilor senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea vitezei potențialelor de acțiune",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția nodurilor Ranvier?",
+        "answers":  [
+                        {
+                            "text":  "menținerea homeostaziei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depozitarea ionilor pentru potențialul de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea neurotransmițătorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prevenirea depolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite conducerea saltatorie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se produce lichidul cefalorahidian (LCR)?",
+        "answers":  [
+                        {
+                            "text":  "fanta sinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrociți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele ependimare din ventricule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "substanța cenușie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendrite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de neuron are un axon și o dendrită?",
+        "answers":  [
+                        {
+                            "text":  "bipolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "multipolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pseudounipolar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interneuron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unipolar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum se numește citoplasma axonului?",
+        "answers":  [
+                        {
+                            "text":  "axolemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuroplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neurilemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endoplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axoplasmă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură detectează stimulii dureroși într-un arc reflex?",
+        "answers":  [
+                        {
+                            "text":  "terminal axonal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuron motor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neurotransmițător",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interneuron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptor senzorial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de conexiune există între doi neuroni într-o sinapsă?",
+        "answers":  [
+                        {
+                            "text":  "desmozom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiune strânsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "joncțiune adezivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fanta sinaptică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "joncțiune gap",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce declanșează depolarizarea în cadrul unui potențial de acțiune?",
+        "answers":  [
+                        {
+                            "text":  "activitatea pompei sodiu-potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stabilizarea potențialului de repaus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "închiderea canalelor de potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mielinizarea axonală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschiderea canalelor de sodiu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este potențialul de repaus al majorității neuronilor?",
+        "answers":  [
+                        {
+                            "text":  "+70 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "-55 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "+30 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "-70 mV",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce definește principiul „totul sau nimic” al potențialului de acțiune?",
+        "answers":  [
+                        {
+                            "text":  "doar stimulii mari generează un potențial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalele de sodiu se închid prematur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "potențialele de acțiune variază în funcție de mielinizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toți stimulii produc rezultate egale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intensitatea stimulului determină frecvența, nu dimensiunea",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul astrociților în SNC?",
+        "answers":  [
+                        {
+                            "text":  "menținerea barierei hemato-encefalice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul neurotransmițătorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mielinizarea neuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "generarea potențialului de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fagocitoza resturilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce parte a neuronului primește semnalele de intrare?",
+        "answers":  [
+                        {
+                            "text":  "colina axonală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminalul sinaptic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendrita",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "soma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce neurotransmițător este eliberat la joncțiunile neuromusculare?",
+        "answers":  [
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glutamatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce parte a neuronului leagă soma de axon?",
+        "answers":  [
+                        {
+                            "text":  "colina axonală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "axoplasma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodul Ranvier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendrita",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinapsa",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul celulelor microgliale?",
+        "answers":  [
+                        {
+                            "text":  "producerea lichidului cefalorahidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea barierei hemato-encefalice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sprijin structural al neuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fagocitarea agenților patogeni și a resturilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "generarea potențialelor de acțiune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția pompei sodiu-potasiu?",
+        "answers":  [
+                        {
+                            "text":  "transportul ionilor pasiv prin membrană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "generarea directă a potențialelor de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "restaurarea echilibrului ionic în timpul repolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea potențialului de repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitarea eliberării neurotransmițătorilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este principalul neurotransmițător inhibitor din SNC?",
+        "answers":  [
+                        {
+                            "text":  "glutamatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GABA",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce conectează neuronii senzoriali și motorii într-un arc reflex?",
+        "answers":  [
+                        {
+                            "text":  "ganglionul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interneuronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neurotransmițătorul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrociții",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminalul axonal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a pompei sodiu-potasiu în menținerea activității neuronale?",
+        "answers":  [
+                        {
+                            "text":  "utilizează energie sub formă de ATP pentru a transporta activ ionii de sodiu în afara celulei și ionii de potasiu în interiorul celulei, restabilind astfel potențialul de repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "previne acumularea de neurotransmițători la nivelul sinapselor prin degradarea lor enzimatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite difuzia ionilor de calciu necesari pentru exocitoza neurotransmițătorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează conducerea potențialului de acțiune prin axon prin deschiderea canalelor ionice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă pasiv ionii prin membrană și echilibrează concentrațiile intracelulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie celulele microgliale la menținerea homeostaziei în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "transmit semnale electrice între diferite regiuni ale creierului pentru coordonarea răspunsurilor motorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc mielină pentru a accelera conducerea impulsurilor nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc lichid cefalorahidian în ventriculele creierului pentru a amortiza șocurile mecanice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la fagocitoza resturilor celulare și a agenților patogeni, precum și la răspunsul inflamator în urma leziunilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură nutrienți esențiali neuronilor prin crearea unei bariere de protecție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce proces biologic permite impulsurilor electrice să traverseze rapid axonii mielinizați?",
+        "answers":  [
+                        {
+                            "text":  "difuzia neurotransmițătorilor de-a lungul axonului pentru a iniția potențiale de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conducerea saltatorie, în care potențialele de acțiune „sar” de la un nod Ranvier la altul, crescând astfel viteza transmiterii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea activității canalelor de calciu în axon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "generarea continuă de potențiale de acțiune la fiecare milimetru al axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depolarizarea uniformă a membranei pe întreaga lungime a axonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de celule produce mielină în sistemul nervos periferic (SNP)?",
+        "answers":  [
+                        {
+                            "text":  "celule microgliale, care protejează împotriva agenților patogeni prin fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule Schwann, care învelesc individual axonii din SNP și facilitează regenerarea acestora în cazul leziunilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oligodendrocite, care învelesc mai mulți axoni simultan în SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule ependimare, care secretă lichid cefalorahidian în ventricule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrocite, care mențin bariera hemato-encefalică și produc mielină pentru neuroni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce factor contribuie la repolarizarea membranei neuronale după un potențial de acțiune?",
+        "answers":  [
+                        {
+                            "text":  "deschiderea canalelor de potasiu, care permite ieșirea ionilor de potasiu din celulă, restabilind astfel polaritatea membranei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuzia pasivă a ionilor de sodiu în celulă pentru a neutraliza depolarizarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "închiderea canalelor de sodiu pentru a preveni hiperpolarizarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea intensificată a pompei sodiu-potasiu în timpul repolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea concentrației de ioni de calciu în spațiul extracelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce caracteristică permite unui neuron să răspundă la un stimul mai intens prin generarea unui număr mai mare de potențiale de acțiune?",
+        "answers":  [
+                        {
+                            "text":  "creșterea amplitudinii potențialului de acțiune la fiecare stimul intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea perioadei refractare absolute pentru fiecare potențial de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea activității canalelor de calciu pentru a elibera mai mulți neurotransmițători",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extinderea duratei depolarizării membranare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea frecvenței potențialelor de acțiune generate într-un anumit interval de timp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este principalul rol al neurotransmițătorului GABA în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "stimulează contracția mușchilor prin creșterea activității receptorilor postsinaptici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "îmbunătățește procesele de memorie și învățare prin amplificarea potențialului sinaptic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează eliberarea de neurotransmițători excitatori la nivelul sinapsei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește viteza de transmitere a semnalului între sinapsele electrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă activitatea neuronală prin hiperpolarizarea membranei postsinaptice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "De ce este esențială conducerea saltatorie pentru funcționarea eficientă a sistemului nervos?",
+        "answers":  [
+                        {
+                            "text":  "facilitează regenerarea mai rapidă a axonilor deteriorați în SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează depolarizarea uniformă a membranei neuronale pe întreaga lungime a axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite eliberarea de neurotransmițători direct în axon, accelerând astfel răspunsurile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite generarea simultană a potențialelor de acțiune în toți neuronii dintr-o rețea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reduce timpul necesar pentru transmiterea impulsurilor nervoase prin saltul potențialelor de acțiune de la un nod Ranvier la altul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a neuronilor?",
+        "answers":  [
+                        {
+                            "text":  "transmiterea informației prin semnale electrice și chimice între diferite părți ale corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea de lichid cefalorahidian în ventriculii cerebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea presiunii intracraniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza proteinelor în axon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea homeostaziei corpului prin eliberarea hormonilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol are mielina în sistemul nervos?",
+        "answers":  [
+                        {
+                            "text":  "produce neurotransmițători în nodurile Ranvier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește viteza de transmitere a impulsurilor nervoase prin izolarea axonilor și facilitarea conducerii saltatorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "previne depolarizarea membranei neuronale în timpul repausului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oferă suport structural neuronilor și reglează activitatea sinapselor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează fluxul ionic la nivelul dendritelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum contribuie celulele gliale la funcționarea neuronilor?",
+        "answers":  [
+                        {
+                            "text":  "prin controlul contracțiilor musculare involuntare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin transportul impulsurilor nervoase între diferite regiuni ale creierului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin sinteza neurotransmițătorilor necesari la nivelul sinapselor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin sprijinirea neuronilor, reglarea concentrației ionice și eliminarea resturilor celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin conducerea impulsurilor nervoase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum ajută astrocitele la menținerea homeostaziei în sistemul nervos central?",
+        "answers":  [
+                        {
+                            "text":  "formează bariera hemato-encefalică, oferind protecție împotriva toxinelor și agenților patogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitează contracțiile musculare prin transmiterea semnalelor motorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc teci de mielină pentru axonii din SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se asociază cu neuronii pentru a genera impulsuri electrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglează fluxul de lichid cefalorahidian în ventricule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce determină polarizarea membranei neuronale?",
+        "answers":  [
+                        {
+                            "text":  "creșterea concentrației de neurotransmițători în fanta sinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuzia uniformă a ionilor de sodiu și potasiu prin membrană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea pompei sodiu-potasiu, care transportă activ ionii de sodiu în afara celulei și ionii de potasiu în interior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibarea fluxului de calciu în neuron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depolarizarea spontană a nodurilor Ranvier",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce rol au nodurile Ranvier în propagarea impulsurilor nervoase?",
+        "answers":  [
+                        {
+                            "text":  "controlează activitatea pompei sodiu-potasiu în timpul depolarizării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permit conducerea saltatorie a impulsurilor, crescând viteza transmiterii semnalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "previn pierderea semnalului prin izolarea completă a axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc mielină pentru a sprijini neuronii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "generează neurotransmițătorii necesari pentru transmiterea semnalului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum sunt clasificați neuronii pe baza funcției lor?",
+        "answers":  [
+                        {
+                            "text":  "cu și fără mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "senzoriali, motori și de asociere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibitori și excitatori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonici și dendritici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "multipolari, bipolari și unipolari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce este bariera hemato-encefalică și ce rol are?",
+        "answers":  [
+                        {
+                            "text":  "o rețea de celule care controlează fluxul de sânge în creier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o membrană care facilitează schimbul de lichid cefalorahidian între ventricule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un strat protector care permite trecerea selectivă a substanțelor esențiale, precum glucoza și oxigenul, și împiedică accesul toxinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o zonă care produce mielină pentru protecția axonilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o barieră care transportă impulsuri electrice între sistemul nervos central și periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este funcția principală a sistemului nervos simpatic?",
+        "answers":  [
+                        {
+                            "text":  "controlul reflexelor voluntare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea de neurotransmițători inhibitori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea homeostaziei în timpul repausului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pregătirea organismului pentru răspunsuri rapide, precum „luptă sau fugă”",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "facilitarea contracțiilor musculare scheletice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ce mod mediatorul ajunge în fanta sinaptică?",
+        "answers":  [
+                        {
+                            "text":  "exocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "difuziune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate variantele sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la acetilcolină, menționați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "transmite semnale în sistemul vegetativ parasimpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excită mușchii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "influențează ritmul circadian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încetinește ritmul cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu inhibă diverși neuroni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele celule reprezintă tipuri de nevroglii, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "astrocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulelor gliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "microgliilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oligodendrocitelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul nervos central este constituit din:",
+        "answers":  [
+                        {
+                            "text":  "măduva spinării și nervii spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii spinali și receptorii senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "encefalul și nervii cranieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "encefalul și măduva spinării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii cranieni și receptorii senzoriali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În constituția sistemului nervos periferic intră unele dintre următoarele structuri anatomice:",
+        "answers":  [
+                        {
+                            "text":  "măduva spinării și nervii senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduva spinării și nervii motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "31 perechi de nervi cranieni și 12 perechi de nervi spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii senzoriali (eferenți) și nervii motori (aferenți)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervii senzoriali și nervii parasimpatici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În constituția sistemului nervos periferic se găsesc următoarele structuri anatomice, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "nervilor motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervilor simpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervilor parasimpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorilor senzoriali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bulbului rahidian",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația corectă referitoare la celulele Schwann:",
+        "answers":  [
+                        {
+                            "text":  "sunt localizate în astrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc la nivelul neuronilor motori din encefal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt implicate în transmiterea impulsului nervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol în fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la izolarea țesutului nervos lezat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "corpul celular neuronal reprezintă procentul cel mai mare din volumul total al celulei și conține corpii Nissl formați din reticul endoplasmatic neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile nervoase sunt transmise către corpul neuronului prin intermediul axonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "afectarea oligodendrocitelor poate determina apariția sclerozei multiple",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii pseudounipolari se găsesc în urechea internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonii terminali sunt localizați la nivelul conului de emergență al axonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "teaca de mielină de la nivelul nodurilor Ranvier favorizează conducerea impulsului nervos către corpul neuronal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendrita și corpul celular al interneuronilor se găsesc într-un organ de simț",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Schwann sunt implicate în conducerea saltatorie în SNC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neurilema are rol în regenerarea neuronilor lezați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul este învelit la exterior de perinerv, care solidarizează fasciculele nervoase între ele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "interneuronii sunt localizați în măduva spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea unei sarcini electrice pozitive în exteriorul celulei neuronale se realizează prin numărul de ioni de potasiu mai mare comparativ cu cel de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depolarizarea membranei neuronale presupune intrarea ionilor de sodiu în celulă ca urmare a generării unui potențial de acțiune în urma aplicării unui stimul chimic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul mare de ioni negativi din interiorul celulei nervoase este pus pe seama moleculelor proteice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pompa de sodiu-potasiu participă la realizarea potențialului de repaus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structura anatomică care servește drept centru de procesare și conduce impulsul nervos de la neuronul senzorial la cel motor este:",
+        "answers":  [
+                        {
+                            "text":  "interneuronul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronul senzorial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronul motor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectorul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Noradrenalina este eliberată de neuroni la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "corpilor Nissl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conului de emergență al dendritelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conului de emergență al axonilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "butonilor terminali ai axonilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mitocondriilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Una dintre următoarele substanțe nu este un neurotransmițător:",
+        "answers":  [
+                        {
+                            "text":  "colinesteraza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul gama-amino-butiric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Joncțiunea neuromusculară presupune acțiunea următorului neurotransmițător la nivelul său:",
+        "answers":  [
+                        {
+                            "text":  "epinefrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul encefalului se găsesc următorii neurotransmițători, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "dopamina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "serotonina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "După utilizarea acetilcolinei la nivelul unei sinapse, aceasta va suferi unul dintre următoarele procese:",
+        "answers":  [
+                        {
+                            "text":  "este lăsată să-și continue acțiunea neatinsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este convertită în adrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este recuperată prin endocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este transformată în colinesterază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este descompusă de colinesterază",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mielină nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "are rol în regenerarea neuronilor lezați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este răspunzătoare pentru culoarea substanței albe din cerebel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este implicată în apariția sclerozei multiple",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră și în componența nervilor periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezentă la nivelul nodurilor Ranvier",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "în reflexul rotulian nu este implicat neuronul motor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mielina este bogată în lipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în reflexul de retragere nu este implicat neuronul senzorial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "percutarea ligamentului patelar determină flexia gambei pe coapsă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un reflex ia naștere când un neuron motor recepționează un stimul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Activitatea sinaptică nu presupune:",
+        "answers":  [
+                        {
+                            "text":  "implicarea ionilor de calciu în eliberarea neurotransmițătorilor din veziculele sinaptice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberarea neurotransmițătorilor din veziculele sinaptice prin endocitoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "generarea unui potențial de acțiune în neuronul postsinaptic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "legarea neurotransmițătorilor de receptorii de pe membrana postsinaptică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traversarea fantei sinaptice de către neurotransmițători",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre un neuron în repaus se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este polarizat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este depolarizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are în interiorul celulei doar sarcini pozitive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are teacă de mielină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are dendrite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre unda de depolarizare nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă potențialul de acțiune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "călătorește de-a lungul neuronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă impulsul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împiedică conducerea saltatorie la nivelul nodurilor Ranvier",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se propagă ca o reacție în lanț",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre placa motorie nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este implicată în declanșarea relaxării musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o sinapsă neuromusculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are ca neurotransmițător acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o sinapsă dintre un neuron și o celulă musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune existența unui spațiu numit fantă sinaptică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte: \u003cbr\u003e 1. teaca de mielină sintetizată de către celulele Schwann în SNC permite o transmitere rapidă a influxului nervos; 2. reacțiile reflexe necesită neuroni amielinici; 3. deschiderea canalelor de potasiu este implicată în repolarizarea membranei neuronale; 4. în stare polarizată, neuronul este refractar; 5. proteinele sunt sintetizate în neuron de către corpii Nissl",
+        "answers":  [
+                        {
+                            "text":  "1, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false: \u003cbr\u003e 1. neuronii senzoriali se mai numesc și aferenți; 2. neuronii motori se mai numesc și eferenți; 3. porțiunea externă a tecii de mielină se mai numește neurilemă; 4. neuronii multipolari au o singură dendrită și un axon; 5. sistemul nervos central are o componentă vegetativă (autonomă).",
+        "answers":  [
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele care contribuie la formarea barierei hematoencefalice sunt:",
+        "answers":  [
+                        {
+                            "text":  "celulele Schwann",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "microgliile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oligodendrocitele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre un neuron în stare depolarizată se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "are citoplasma din interior electronegativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are suprafața externă a membranei celulare încărcată pozitiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este polarizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este refractar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are un echilibru între sarcinile electrice aflate de o parte și de alta a membranei celulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți toate afirmațiile corecte cu privire la serotonină: \u003cbr\u003e 1. se găsește în măduva spinării; 2. se găsește în encefal; 3. este implicată în ritmul circadian; 4. este localizată la nivelul plăcii motorii; 5. excită mușchii; 6. încetinește ritmul cardiac",
+        "answers":  [
+                        {
+                            "text":  "4, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4, 5, 6",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

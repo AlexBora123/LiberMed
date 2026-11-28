@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Următoarele afirmații sunt false, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "cisterna chili este situată în fața vertebrei L2 și urcă anterior de coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupa 0 negativ este primitor universal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele atrioventriculare sunt închise și deschise pe parcursul diastolei generale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din reziduul uscat al plasmei, substanțele anorganice reprezintă 1%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forța de contracție este invers proporțională cu grosimea pereților inimii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "artera subclaviculară se continuă cu artera brahială, vascularizând brațul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "debitul cardiac de repaus, pentru o persoană cu debitul sangvin renal de 1000 ml/min, este 5 L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "însumarea biocurenților de depolarizare și repolarizare reprezintă electrocardiograma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreția de B12 are ca și consecință anemia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măsurarea tensiunii arteriale se realizează indirect, prin măsurarea contrapresiunii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații nu sunt adevărate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "pentru o persoană cu 12 g de hemoglobină/dL sânge, sângele arterial poate transporta aproximativ maximum 1,6 dL O\u003csub\u003e2\u003c/sub\u003e/L sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trombina desface din fibrinogen niște polimeri de fibrină, care se polimerizează spontan",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocitele au rol în transportul de O\u003csub\u003e2\u003c/sub\u003e și CO",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aglutininele anti-Rh se pot genera prin transfuzii repetate de sânge Rh- la persoanele Rh+",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agregarea și metamorfoza trombocitelor determină oprirea și coagularea sângelui în 2–4 minute",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la funcția de apărare a sângelui este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "antigenul este o substanță micromoleculară proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii sunt proteine plasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antigenul este o substanță macromoleculară lipidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii sunt substanțe macromoleculare lipidice din clasa gamma-globulinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii sunt substanțe macromoleculare glucidice din clasa gamma-globulinelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată cu privire la rolul de apărare pe care îl exercită sângele este:",
+        "answers":  [
+                        {
+                            "text":  "fagocitoza este un mecanism umoral care face parte din apărarea nespecifică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele substanțe preformate pot participa la apărarea specifică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofilele reprezintă prima linie de apărare nespecifică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antigenul este o substanță macromoleculară monozaharidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele B și T au rolul de a media răspunsurile imune specifice cu ajutorul unor mecanisme independente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În legătură cu transfuzia sângelui este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "grupa AB negativ este primitor universal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "grupa sanguină 2 prezintă pe suprafața hematiilor un singur aglutinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regula transfuziei interzice întâlnirea dintre aglutininele din plasma donatorului cu aglutinogenele din plasma primitorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "85% din populația globală mai posedă în plasmă și o aglutinină D sau Rh",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul în care o persoană Rh+ primește o transfuzie de sânge Rh-, are loc producerea hemolizei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată despre coagularea sângelui este:",
+        "answers":  [
+                        {
+                            "text":  "trombina desface din fibrinogen niște monomeri de fibrină, care se depolimerizează spontan",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea trombinei este faza cea mai laborioasă și durează 4–8 minute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coagularea se poate realiza fără leziune endotelială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea fibrinei durează 10 secunde",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemostaza fiziologică reprezintă mecanismele care intervin în oprirea sângerării la nivelul vaselor mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată cu privire la sistemul aortic este:",
+        "answers":  [
+                        {
+                            "text":  "arterele carotide comune se bifurcă la nivelul marginii laterale a cartilajului tiroidian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aorta ascendentă se continuă cu aorta descendentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cea mai mare suprafață de tensiune este aorta, 2,5 cm\u003csup\u003e2\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ramurile arcului aortic dinspre stânga spre dreapta și sunt: artera carotidă comună stângă, artera subclaviculară stângă și trunchiul brahiocefalic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul marginii superioare a cartilajului tiroidian există o mică dilatație, sinusul carotidian, săracă în receptori",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la circulația limfatică este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "circulația limfatică are rol antiedem",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele sanguine sunt diferite față de cele limfatice, formând rețele terminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglionii limfatici sunt înveliți într-o capsulă de natură elastică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din volumul filtrat la nivelul capilarelor arteriale, o mică parte se reabsoarbe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa splinei poate fi între 190–200 mg",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre inimă, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "în mod normal, funcționează doar nodulul sinoatrial, care imprimă inimii un ritm sinusal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea sistemului nervos parasimpatic, umoral, determină scăderea frecvenței cardiace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea este proprietatea inimii de a se autoexcita",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endocardul este tapetat de epiteliu simplu pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timpul sistolei, cordul se află în perioadă refractară relativă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația corectă cu privire la presiunea arterială este:",
+        "answers":  [
+                        {
+                            "text":  "presiunea sângelui prin sistemul arterial depinde de presiunea de ejecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "variația volemiei este direct proporțională cu LEC",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezistența periferică este invers proporțională cu presiunea arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "curgerea continuă a sângelui prin artere se datorează contractilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul sistolei ventriculare, presiunea sângelui în artere este de 120 mmHg",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre circulația venoasă este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "circulația venoasă are rol de a prelua produși de catabolism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorul principal care favorizează întoarcerea sângelui la inimă este pompa musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea sângelui în venele cave este cu 10 mmHg mai mare decât în venule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "viteza sângelui în artere este de 500 mm/s, iar în capilare este de 0,5 mm/s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diferența de presiune dintre aortă și atriul drept este de 120 mmHg",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la circulația sângelui, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "vena cavă superioară adună sângele venos de la membre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele iliace comune, la nivelul articulației sacro-ileală, se împart în arterele iliace interne și externe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele carotide interne sunt implicate în formarea poligonului lui Willis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena cavă inferioară urcă la stânga coloanei vertebrale, străbătând diafragmul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera tibială posterioară se termină prin arterele digitale dorsale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la funcția de apărare a sângelui, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "apărarea specifică poate fi dobândită natural pasiv, prin producerea de gamma-globuline",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "răspunsul imun secundar se bazează pe seama leucocitelor cu memorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele T sunt implicate primar în imunitatea umorală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofilele au capacitate de apărare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele B și T au rolul de a induce răspunsurile imune specifice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre circulația arterială și venoasă este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "artera carotidă externă irigă regiunile occipitală și parietală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venele subcutanate poartă aceeași denumire cu arterele care le însoțesc",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin unirea venei jugulare interne cu vena jugulară externă iau naștere venele brahiocefalice stângă și dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aorta ascendentă, după 5–6 cm, se curbează formând arcul aortic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta descendentă se bifurcă în dreptul vertebrei L1 în cele două iliace comune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre manifestările ce însoțesc ciclul cardiac, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "însumarea biocurenților de depolarizare și repolarizare reprezintă electrocardiograma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele sistemului port prezintă discontinuitatea endoteliului și a membranei bazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zgomotul 1 este determinat de închiderea valvelor sigmoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șocul apexian este dat de o expansiune sistolică la nivelul spațiului 4 intercostal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulsul atrial reprezintă o expansiune sistolică a peretelui arterei datorită creșterii bruște a presiunii sângelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația adevărată în ceea ce privește circulația sângelui este:",
+        "answers":  [
+                        {
+                            "text":  "energia elastică a pereților arteriali este mai mare decât energia sistolică, iar ca urmare, unda de șoc sistolic este amortizată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în artere este pompat un volum de 75 ml de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cele mai numeroase capilare sunt cele cu continuitatea endoteliului și a membranei bazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractilitatea reprezintă proprietatea arterelor de a reveni la calibrul inițial când presiunea din interior scade",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "marea și mica circulație sunt dispuse în paralel",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cord este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "există un asincronism între sistola atriilor și cea a ventriculelor datorită întârzierii propagării stimulului prin fasciculul His",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proprietatea miocardului de a propaga excitația la toate fibrele sale se numește contractilitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "geneza tensiunii și viteza de scurtare sunt manifestările fundamentale ale conductibilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul sinoatrial imprimă un ritm nodal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "între miocardiocite se stabilesc joncțiuni formate din conexoni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Debitul cardiac de repaus pentru o persoană cu debitul sanguin renal de 1200 ml/min este:",
+        "answers":  [
+                        {
+                            "text":  "6 L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "5,6 L",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 L",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5 L",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns nu este corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Volumul bătaie al inimii este:",
+        "answers":  [
+                        {
+                            "text":  "80 ml/bătaie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "70 ml/bătaie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "75 ml/bătaie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "100 ml/bătaie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nicio variantă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul azygos strânge sângele din:",
+        "answers":  [
+                        {
+                            "text":  "esofag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bronhii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spațiile intercostale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Artera carotidă irigă:",
+        "answers":  [
+                        {
+                            "text":  "gâtul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regiunea occipitală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pereții axilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regiunea temporală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Substanțele anorganice din plasma sanguină sunt:",
+        "answers":  [
+                        {
+                            "text":  "Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Cl\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Mg\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tonusul musculaturii netede a pereților arterelor depinde de:",
+        "answers":  [
+                        {
+                            "text":  "activitatea unor mediatori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația locală a unor metaboliți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activitatea nervilor parasimpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea arterială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În vena cavă inferioară se varsă:",
+        "answers":  [
+                        {
+                            "text":  "venele iliace comune",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena mezenterică inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venele lombare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "venele ovariene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele valori nu sunt false, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "presiunea osmotică a plasmei este 300 Osm/L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colesterolul total este de 200 mg/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hematocritul la bărbați este de 41–51%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "natriemia este de 135–146 mmol/L",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Valorile adevărate sunt:",
+        "answers":  [
+                        {
+                            "text":  "presiunea arterială sistolică efectivă este de 80 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocite: 4.500-5.000/cm\u003csup\u003e3\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "volumul de sânge pompat de inimă în repaus este de 5 L",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plachete sanguine: 150–300/cm\u003csup\u003e3\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Volumul sanguin este influențat de:",
+        "answers":  [
+                        {
+                            "text":  "vasopresină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adenocorticotrop",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Principalele organe afectate de hipertensiune sunt:",
+        "answers":  [
+                        {
+                            "text":  "rinichiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ochiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cordul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate:",
+        "answers":  [
+                        {
+                            "text":  "formarea trombinei este faza cea mai laborioasă și durează 4–8 minute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin unirea venei jugulare interne cu vena jugulară externă iau naștere venele brahiocefalice stângă și dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera tibială posterioară se termină prin arterele digitale dorsale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "antigenul este o substanță macromoleculară monozaharidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Colectoarele limfatice mari sunt:",
+        "answers":  [
+                        {
+                            "text":  "vena limfatică dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii limfatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cisterna chili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele valori sunt greșite:",
+        "answers":  [
+                        {
+                            "text":  "acizi grași liberi: 0,19–0,9 mEq/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "potasemie: 3,5–5,3 mol/L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "leucocite: 5000–10000/mm\u003csup\u003e2\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "natriemie: 135-146 mol/L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "ganglionii antero-cervicali se află în apropierea venei jugulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul toracic este prevăzut cu valve în interior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pereții vaselor limfatice sunt mai subțiri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capilarele sanguine au aceeași structură cu cele limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Artera axilară vascularizează:",
+        "answers":  [
+                        {
+                            "text":  "peretele lateral al toracelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creierul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pereții axilei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ochiul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prima reacție a hemostazei primare este produsă de mecanisme:",
+        "answers":  [
+                        {
+                            "text":  "interdependente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reflexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "umorale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Proteinograma este reprezentată de:",
+        "answers":  [
+                        {
+                            "text":  "globuline: 2,5–3,5 g/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "albumine: 3,5–5 g/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "35–65 mg/100 ml plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteine totale în plasmă: 6–8,5 g/dL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile adevărate sunt următoarele:",
+        "answers":  [
+                        {
+                            "text":  "marea și mica circulație sunt dispuse în paralel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulsul atrial reprezintă o expansiune sistolică a peretelui arterei datorită creșterii bruște a presiunii sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șocul apexian este dat de o expansiune diastolică a vârfului inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zgomotul 2 este determinat de închiderea valvelor atrioventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot participa la coagulare:",
+        "answers":  [
+                        {
+                            "text":  "fosfolipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorii plachetari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorii plasmatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorii tisulari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Venele prezintă:",
+        "answers":  [
+                        {
+                            "text":  "contractilitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elasticitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "distensibilitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tonicitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false sunt:",
+        "answers":  [
+                        {
+                            "text":  "în artere este pompat un volum de 75 ml sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conform legii inimii, cordul sănătos pompează atât sângele, cât și primește prin reflux venos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele intercostale anterioare sunt ramuri din artera toracică internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excitabilitatea este proprietatea inimii de a se autoexcita",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Factorii determinanți ai presiunii arteriale sunt:",
+        "answers":  [
+                        {
+                            "text":  "volemia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezistența periferică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "debitul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elasticitatea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Valorile incorecte sunt:",
+        "answers":  [
+                        {
+                            "text":  "bazofilele reprezintă 1% din leucocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hemoglobina la femei: 12–15,8 g/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul sanguin: 7,38–7,42",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemoglobina la bărbați: 13,6–17,2 g/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin palparea pulsului putem obține informații cu privire la:",
+        "answers":  [
+                        {
+                            "text":  "volumul-bătaie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ritmul cordului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "debitul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "volemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false:",
+        "answers":  [
+                        {
+                            "text":  "ganglionii limfatici sunt înveliți într-o capsulă de natură elastică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta ascendentă se continuă cu aorta descendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele carotide comune se bifurcă la nivelul marginii laterale a cartilajului tiroidian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasele limfatice se formează prin confluența capilarelor limfatice, care prezintă la interior valve semilunare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Splina:",
+        "answers":  [
+                        {
+                            "text":  "produce limfocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervine în metabolismul fierului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate depozita până la 300–400 ml sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "distruge hematiile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații false sunt:",
+        "answers":  [
+                        {
+                            "text":  "aorta ascendentă, după 4–6 cm, se curbează formând arcul aortic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "viteza sângelui în artere este de 500 mm/s, iar în capilare este de 0,5 mm/s",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proprietatea miocardului de a propaga excitația la toate fibrele sale se numește contractilitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractilitatea reprezintă proprietatea arterelor de a reveni la calibrul inițial când presiunea din interior scade",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ganglionii limfatici produc și formează:",
+        "answers":  [
+                        {
+                            "text":  "antigene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anticorpi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Artera mezenterică inferioară vascularizează:",
+        "answers":  [
+                        {
+                            "text":  "colonul sigmoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colonul descendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colonul transvers",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la frecvența descărcărilor, următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "nodul atrioventricular: 40–50",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "viteza de conducere este de 10 ori mai mare prin rețeaua Purkinje",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculul His: 20–30",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodul sinoatrial: 70–90",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele valori sunt greșite:",
+        "answers":  [
+                        {
+                            "text":  "diastola atrială: 0,6 secunde",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistola ventriculară: 0,1 secunde",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistola atrială durează 0,3 secunde",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diastola generală durează 0,5 secunde",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ramurile trunchiului celiac sunt:",
+        "answers":  [
+                        {
+                            "text":  "artera hepatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera testiculară/ovariană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera gastrică dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera splenică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile adevărate sunt:",
+        "answers":  [
+                        {
+                            "text":  "răspunsul imun specific primar se bazează pe seama limfocitelor cu memorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anticorpii, pătrunși în mediul intern, declanșează producerea unor substanțe specifice, numite antigene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agregarea și metamorfoza trombocitelor determină oprirea și coagularea sângelui în 2–4 minute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din 10% reziduul uscat al plasmei, substanțele organice reprezintă 9%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ochiurile rețelei de fibrină se pot afla:",
+        "answers":  [
+                        {
+                            "text":  "albumine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plachete sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bazofile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aorta descendentă toracală dă următoarele ramuri parietale:",
+        "answers":  [
+                        {
+                            "text":  "arterele esofagiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele pericardice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trunchiul celiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterele bronșice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile false sunt:",
+        "answers":  [
+                        {
+                            "text":  "activitatea sistemului nervos simpatic determină creșterea volumului-bătaie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele sigmoide previn refluxul sanguin în vene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera iliacă internă are ramuri parietale pentru organele din interiorul bazinului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera subclaviculară se continuă cu artera brahială, vascularizând brațul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele valori corecte sunt:",
+        "answers":  [
+                        {
+                            "text":  "volemia reprezintă 8% din greutatea corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele reprezintă 1–3% din leucocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinograma reprezintă 6–8,5 g/dL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monocitele reprezintă 25–33% din leucocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Valorile granulocitelor sunt:",
+        "answers":  [
+                        {
+                            "text":  "neutrofile: 52–62%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eozinofile: 1–3%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monocite: 3–9%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bazofile: \u0026lt;1%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false:",
+        "answers":  [
+                        {
+                            "text":  "marea și mica circulație se desfășoară în paralel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele T sunt implicate primar în imunitatea umorală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele intercostale anterioare sunt ramuri din artera toracică internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "energia elastică a pereților arteriali este mai mare decât energia sistolică, iar ca urmare, unda de șoc sistolic este amortizată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "curgerea continuă a sângelui prin artere se datorează contractilității",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "masa splinei poate fi între 190–200 mg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conform legii inimii, cordul sănătos pompează atât sânge cât și primește prin reflux venos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasele limfatice se formează prin confluența capilarelor limfatice, care prezintă la interior valve semilunare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele valori nu sunt greșite, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "potasemie: 3,5–5,3 mmol/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "natriemie: 135–146 mmol/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicemie: 65–110 g/dL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calcemie: 8,5–10,3 mg/L",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

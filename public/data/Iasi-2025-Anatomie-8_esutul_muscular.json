@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "question":  "Următoarele afirmații despre mușchiul striat scheletic sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "prezintă striații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "forma fibrelor musculare este alungită, cilindrică cu capete rotunjite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă nuclei periferici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au viteză de contracție rapidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tipul de control este involuntar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea afirmație despre mușchiul neted este corectă:",
+        "answers":  [
+                        {
+                            "text":  "asigură contracția cea mai rapidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu prezintă striații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "localizarea este pe peretele inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mai mulți nuclei pe fibră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capacitatea de a rămâne contractat este cea mai mică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul cardiac are fibre alungite, cilindrice, cu capete rotunjite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul striat scheletic are un singur nucleu situat central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul neted se găsește în peretele vaselor sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul cardiac are control voluntar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul neted prezintă striații",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre mușchiul striat scheletic sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "gaster este porțiunea mușchiului care conține fibre musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare se contractă printr-un mecanism pasiv și se relaxează printr-un mecanism activ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracția apare doar în urma unei stimulări",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are capacitatea de a exercita forță asupra oaselor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endomisium învelește fiecare fibră musculară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "fascia superficială conține o cantitate mică de țesut adipos la persoanele obeze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondriile nu furnizează ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibra musculară scheletică conține puține mitocondrii în sarcoplasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "distribuția repetitivă a sarcomerelor îi conferă aspectul striat fibrei musculare scheletice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epimisium și fascia învelesc fiecare fibră musculară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "linia Z împarte în două jumătăți banda I",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filamentele subțiri sunt ancorate la nivelul liniei Z",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona H conține filamente de miozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "banda A este împărțită în două jumătăți egale de zona H",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filamentele groase sunt alcătuite din actină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre mușchiul cardiac sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "conține un nucleu pe fibra musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele musculare prezintă striații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are control nervos voluntar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitatea de a rămâne contractat este intermediară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibrele musculare sunt alungite, cilindrice, ramificate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "capacitatea cea mai mare de a rămâne contractat o are mușchiul neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul neted se găsește în peretele intestinelor și vaselor de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare cardiace prezintă conexiuni speciale prin joncțiunile de tip gap de la nivelul discurilor intercalare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare fibră musculară scheletică conține 4-20 miofibrile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perimisiumul învelește întregul mușchi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "zona în care filamentele de actină din două sarcomere adiacente se întrepătrund se numește linia Z",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filamentele groase sunt alcătuite din actină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miofibrilele reprezintă unitatea funcțională a mușchiului striat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miofibrilele sunt organizate de-a lungul axului lor transversal în sarcomere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "banda A este împărțită în două jumătăți de zona I",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "capetele filamentelor de actină conțin ATP-ază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în glicoliza anaerobă glucoza este convertită în acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezervele de ATP din fibra musculară sunt limitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "una din sursele de regenerare a ATP-ului este creatin fosfatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "energia necesară contracției provine din ATP",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "reacțiile respirației celulare au loc numai la nivelul ficatului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "efectul datoriei de oxigen poate fi constatat prin ușurința de a respira după un efort intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe măsura acumulării acidului piruvic se instalează datoria de oxigen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o mică parte din acidul lactic produs în celulele musculare ajunge la ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul lactic se produce ca urmare a unei respirații anaerobe prelungite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă cu privire la banda A:",
+        "answers":  [
+                        {
+                            "text":  "este formată prin suprapunerea filamentelor subțiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată prin suprapunerea filamentelor de actină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o bandă largă și clară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este împărțită de linia Z în două",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o bandă largă și densă din mijlocul sarcomerului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Endomisiumul:",
+        "answers":  [
+                        {
+                            "text":  "atașează mușchiul de os",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "învelește un pachet de fascicule musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "învelește întreg mușchiul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se mai numește gaster",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "învelește fiecare fibră musculară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "mușchii care acționează unul împotriva celuilalt se numesc mușchi antagoniști",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul contracției musculare, filamentele opuse de actină sunt trase de-a lungul filamentelor de miozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endomisium, perimisium, epimisium și fascia formează tendonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gamba este extinsă posterior de către mușchii flexori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul scheletic se contractă numai când este stimulat de un impuls nervos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "acidul lactic nu determină modificări ale pH-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezervele de ATP din fibra musculară sunt limitate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfocreatina este un depozit de energie celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când mușchiul se contractă intens pentru câteva minute energia este furnizată de glicoliza anaerobă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după epuizarea rezervelor de ATP și creatin fosfat, metabolismul glucidic devine sursă de energie pentru celula musculară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "mușchii netezi sunt inervați de sistemul nervos autonom și au cea mai mare capacitate de a rămâne contractați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul striat are viteza de contracție cea mai mare, dar capacitatea de a rămâne contractat este cea mai mică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sistemului muscular neted sunt unite între ele prin intermediul fibrelor de colagen și, uneori, prin joncțiuni de tip „gap”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele musculare cardiace sunt legate prin sinapse electrice de tip „gap junctions”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibra musculară netedă prezintă sarcomere",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură din mușchiul cardiac permite transmiterea rapidă a semnalelor electrice între celulele adiacente?",
+        "answers":  [
+                        {
+                            "text":  "joncțiunile de tip gap",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana sarcoplasmatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reticulul endoplasmatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intercalare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciile musculare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce structură a țesutului muscular striat scheletic conține o cantitate mare de țesut adipos la persoanele obeze?",
+        "answers":  [
+                        {
+                            "text":  "fascia superficială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endomisium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gasterul mușchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perimisium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epimisium",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tip de filamente sunt ancorate la nivelul liniei Z din sarcomer?",
+        "answers":  [
+                        {
+                            "text":  "filamentele de miozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filamentele de actină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filamentele de tropomiozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filamentele de tubulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filamentele de colagen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă:",
+        "answers":  [
+                        {
+                            "text":  "fascia superficială învelește fiecare fascicul de fibre musculare și conține celule musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare fibră musculară este învelită de endomisium, care o separă de alte fibre musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "perimisiumul învelește mușchiul în întregime, iar endomisiumul învelește fasciculele de fibre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tendonul este acoperit de endomisium pentru a-l izola de restul mușchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epimisiumul învelește fiecare fibră musculară în mod individual",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "linia Z separă două sarcomere adiacente și reprezintă locul unde sunt ancorate filamentele subțiri de actină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "banda I conține filamente groase de miozină și este situată în mijlocul sarcomerului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zona H conține doar filamente de actină, fără miozină, și se află în centrul sarcomerului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "banda I este formată exclusiv din filamente groase de miozină și se află la marginea sarcomerului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "banda A conține doar filamente de actină și se află la marginea sarcomerului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele descrieri se aplică zonei H din sarcomer?",
+        "answers":  [
+                        {
+                            "text":  "este formată din filamente de actină, fără filamente de miozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este zona în care filamentele de actină din două sarcomere adiacente se întrepătrund",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține doar filamente de miozină, fără filamente de actină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată la marginea sarcomerului și separă unitățile funcționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată în mijlocul sarcomerului și reprezintă zona de suprapunere a filamentelor de miozină și actină în condiții de repaus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații este corectă:",
+        "answers":  [
+                        {
+                            "text":  "miofibrilele sunt organizate în unități numite fascicule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sarcomerele sunt structuri independente care nu conțin miofibrile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sarcomerele sunt formate doar din filamente de actină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "repetiția benzilor A și I determină aspectul striat din miofibrilele mușchilor striați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "miofibrilele subțiri sunt formate din miozină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul mioglobinei în fibrele musculare roșii?",
+        "answers":  [
+                        {
+                            "text":  "stochează oxigenul, permițând fibrelor musculare roșii să se contracte repetat și reducând necesitatea unui aport continuu de oxigen în timpul contracției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este responsabilă de oboseala musculară rapidă în fibrele musculare albe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la acumularea de acid lactic în fibrele musculare roșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stochează glicogenul, care este folosit pentru obținerea de ATP în timpul contracției musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "furnizează ATP-ul pentru procesul de contracție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "în relaxarea fibrei musculare, ionii de calciu sunt transportați pasiv în interiorul tubilor T și al reticulului sarcoplasmic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mușchiul glicolitic, ATP-ul este utilizat rapid, dar nu poate fi înlocuit la fel de rapid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mușchiul relaxat, tropomiozina împiedică legarea capetelor miozinei de actină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când acetilcolina se leagă de receptorii de pe sarcolemă, ionul de sodiu pătrunde în interiorul celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubii T înconjoară miofibrilele la nivelul liniilor Z și permit calciului să pătrundă din spațiul extracelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "energia eliberată prin descompunerea ATP-ului activează capul miozinic în poziția armată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "molecula de ATP se leagă de receptorul enzimatic aflat pe capul actinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "molecula de ATP este descompusă, și atât ADP-ul, cât și fosfatul rămân legate de capătul actinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când o nouă moleculă de ATP se leagă de receptorul miozinic, actina este eliberată și ciclul se repetă chiar dacă stimulul neuronal nu persistă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capul miozinic se leagă puternic de actină înainte de a elibera ADP-ul și fosfatul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "mușchii albi utilizează oxigenul stocat în mioglobină pentru respirația celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii roșii au o cantitate mare de glicogen, iar mușchii albi au o cantitate mare de mioglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii roșii au o cantitate mare de mioglobină, ceea ce le permite să genereze ATP rapid și să reziste oboselii musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul roșu prezintă rapid oboseală musculară cu acumulare de acid lactic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchii roșii au o cantitate mare de oxigen stocat sub formă de glicogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "troponina se leagă numai de moleculele de tropomiozină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul roșu utilizează ATP într-un ritm lent și poate rezista oboselii musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cazul în care nu mai există ATP disponibil pentru aprovizionarea cu energie, mușchiul rămâne contractat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul alb prezintă rapid oboseală musculară cu acumulare de acid lactic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul contracției musculare, filamentele de actină sunt trase de-a lungul filamentelor de miozină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum se numește contracția musculară maximală și susținută?",
+        "answers":  [
+                        {
+                            "text":  "sumație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relaxare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tetanus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tonus muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secusă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "exercițiul fizic scade tonusul mușchilor utilizați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronul senzitiv, împreună cu fibrele musculare pe care le stimulează, constituie o unitate motorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un mușchi are mai multe unități motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul, ca întreg, se supune legii „tot sau nimic”",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția unei singure fibre musculare este numită tetanus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt corecte: \u003cbr\u003e\n1. capetele filamentelor de miozină conțin o enzimă numită ATP-ază\u003cbr\u003e\n2. când un mușchi este extrem de activ, rezervele de ATP și de fosfocreatină se pot epuiza\u003cbr\u003e\n3. în timpul glicolizei anaerobe, moleculele de glucoză sunt convertite în acid piruvic\u003cbr\u003e\n4. dacă rezerva de oxigen a celulei este epuizată, acidul piruvic este convertit în acid lactic",
+        "answers":  [
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt false: \u003cbr\u003e\n1. în cazul în care un număr mare de neuroni conduc impulsuri la un mușchi, mai multe fibre musculare se vor contracta\u003cbr\u003e\n2. calciul, eliberat din cisternele terminale adiacente tubilor T, se combină cu moleculele de troponină\u003cbr\u003e\n3. colinesteraza determină descompunerea acetilcolinei\u003cbr\u003e\n4. ATP-ul este consumat numai în timpul contracției, nu și în relaxare",
+        "answers":  [
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este rolul ATP-azei din capetele filamentelor de miozină?",
+        "answers":  [
+                        {
+                            "text":  "sintetizează ATP din ADP și fosfați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează energie prin descompunerea ATP-ului în ADP și grupări fosfat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează nivelul acidului lactic în mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă oxigenul în mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "descompune fosfocreatina în ATP",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este efectul acumulării de acid lactic în celulele musculare?",
+        "answers":  [
+                        {
+                            "text":  "scăderea cantității de miozină din mușchi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea nivelului de ATP disponibil pentru contracție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea pH-ului, care face ca fibrele musculare să răspundă mai slab la stimulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea pH-ului din mușchi, ceea ce favorizează contracția musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimularea sintezei de mioglobină pentru a transporta oxigenul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "fără stimulare nervoasă, sarcomerele din fibra musculară se relaxează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "energia eliberată prin descompunerea ATP-ului activează capul miozinic în poziție armată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în contracția musculară, sarcomerele se scurtează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzimele desfac molecula de adenozin trifosfat în adenozin difosfat și un grup fosfat organic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ATP-ul se leagă de receptorul enzimatic aflat pe capul miozinei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum este transportat acidul lactic din celulele musculare după un efort intens?",
+        "answers":  [
+                        {
+                            "text":  "se depozitează în mitocondrii pentru a fi folosit ulterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "difuzează în afara celulelor și este transportat prin sânge către ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se transformă într-o sursă de energie pentru respirația celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este transformat direct în ATP în celulele musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este convertit în glicogen în celulele musculare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Metabolismul glucidic, prin respirație celulară, implică următoarele procese cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "chemiosmoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciclul Krebs",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematemeza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul transportor de electroni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "datoria de oxigen presupune suplimentarea nevoilor de oxigen pentru a preveni formarea de acid lactic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul lactic determină modificări ale pH-ului, iar fibrele musculare vor răspunde astfel mai slab la stimulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă rezerva de oxigen a celulei este epuizată, acidul piruvic este convertit în acid lactic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul glicolizei anaerobe, moleculele de glucoză sunt convertite în acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe măsura reducerii acidului lactic, se instalează oboseala musculară extremă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul neted, următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "există reticul sarcoplasmic intracelular, iar rolul calciului este asemănător cu cel din mușchiul scheletic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "citoplasma fibrei musculare netede prezintă multe filamente de actină ale căror capete sunt inserate pe suprafața internă a membranei plasmatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din celule subțiri, alungite, fusiforme, fără striații și cu un singur nucleu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se contractă mult mai lent decât fibra scheletică, dar poate menține contracția o perioadă mult mai lungă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se află sub control voluntar, ceea ce îi permite reacții proprii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibra musculară netedă:",
+        "answers":  [
+                        {
+                            "text":  "prezintă sarcomere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are raportul dintre filamentele de miozină și de actină de 1:16",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu este reactivă la anumiți hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are reticul sarcoplasmic intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află sub control voluntar",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

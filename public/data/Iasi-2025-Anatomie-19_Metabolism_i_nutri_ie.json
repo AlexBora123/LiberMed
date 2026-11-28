@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Despre procesul de catabolism se poate afirma faptul că:\u003cbr\u003e\n1. degradează molecule mari\u003cbr\u003e\n2. necesită energie\u003cbr\u003e\n3. este mediat de enzime\u003cbr\u003e\n4. sintetizează molecule mari",
+        "answers":  [
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesul de metabolism este corect faptul că:\u003cbr\u003e\n1. reacțiile metabolice se desfășoară, în general, de-a lungul unei căi metabolice\u003cbr\u003e\n2. anabolismul realizează sinteza moleculelor complexe\u003cbr\u003e\n3. reacția de oxidare este reacția în care substratul cedează electroni și devine oxidat\u003cbr\u003e\n4. reacția de reducere este reacția în care substratul cedează electroni și devine redus",
+        "answers":  [
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doar 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fiziologia metabolismului glucozei este corect faptul că:\u003cbr\u003e\n1. glucoza, fructoza și galactoza sunt transportate la ficat prin vena portă\u003cbr\u003e\n2. glicerolul și acidul lactic pot fi transformate în glucoză\u003cbr\u003e\n3. când nivelul glicemiei este ridicat, moleculele de glucoză sunt stocate în ficat sub formă de glicogen\u003cbr\u003e\n4. procesul de formare a glicogenului se numește glicogenoliză",
+        "answers":  [
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Chilomicronii sunt:",
+        "answers":  [
+                        {
+                            "text":  "formați în mucoasa gastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "compuși care intră mai întâi în capilarele sanguine și în cele din urmă în circulația limfatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "picături macroscopice de materie grăsoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în majoritatea lor, captați din ficat și țesutul adipos de către sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în majoritatea lor, captați din sânge de către ficat și țesutul adipos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre lipoproteine sunt corecte:\u003cbr\u003e\n1. LDL transportă colesterolul de la celule la ficat\u003cbr\u003e\n2. HDL transportă colesterolul de la ficat la țesuturi\u003cbr\u003e\n3. HDL conțin aproximativ 20% colesterol și circa 60% proteine\u003cbr\u003e\n4. VLDL conțin aproximativ 60% trigliceride și 15% colesterol",
+        "answers":  [
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre catabolismul lipidelor, următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "DHAP este un compus final în procesul glicolizei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicerolul este convertit în DHAP printr-o reacție enzimatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel mitocondrial celular sunt metabolizați acizii grași",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele descompuse la nivel celular reprezintă o importantă sursă de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul corpilor cetonici care rezultă din acest proces este scăzut",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un catabolism lipidic accelerat poate duce la:\u003cbr\u003e\n1. formarea unei cantități mari de corpi cetonici\u003cbr\u003e\n2. creșterea alcalinității corpului\u003cbr\u003e\n3. cetoacidoză\u003cbr\u003e\n4. lipsa modificării glicemiei",
+        "answers":  [
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul anabolismului lipidic se petrec următoarele procese:\u003cbr\u003e\n1. sinteza lipidelor se produce din moleculele de acetil-CoA\u003cbr\u003e\n2. acizii grași saturați: linolenic, linoleic și arahidonic, nu pot fi sintetizați de organism\u003cbr\u003e\n3. lipogeneza este formarea de trigliceride din glucide și aminoacizi\u003cbr\u003e\n4. enzimele hepatice sunt incapabile să transforme lipidele în trigliceride",
+        "answers":  [
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre metabolismul proteinelor sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "aminoacizii esențiali pot fi sintetizați și de către organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transaminarea constă în transformarea unui aminoacid din trigliceride",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolismul proteic este stimulat de testosteron și estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organismul nu poate utiliza aminoacizi ca surse de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul de creștere inhibă transportul activ al aminoacizilor în celule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre compușii anorganici importanți pentru organism sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "potasiul este cel mai des întâlnit anion intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sodiul este cel mai des întâlnit cation din fluidele intracelulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă aproximativ 50% din greutatea corporală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în producția de hemoglobină și melanină este utilizat cuprul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteronul și estrogenii stimulează anabolismul proteic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cobaltul este un component al vitaminei:",
+        "answers":  [
+                        {
+                            "text":  "B\u003csub\u003e1\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "B\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B\u003csub\u003e6\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația corectă referitor la reglarea temperaturii corporale este:",
+        "answers":  [
+                        {
+                            "text":  "depinde în mare parte de centrul termoreglator din talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii termici centrali sunt situați la nivelul pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul talamusului se află receptorii termici centrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii din metatalamus funcționează ca un termostat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii termici centrali identifică și modificări ale temperaturii sângelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre substanțele pirogene sunt adevărate: 1. acționează asupra hipotalamusului; 2. setează termostatul la temperaturi mai înalte; 3. sunt substanțe care produc febra; 4. febra nu dispare chiar dacă acestea nu își mai exercită efectul",
+        "answers":  [
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este afirmația corectă referitoare la rata metabolismului bazal:",
+        "answers":  [
+                        {
+                            "text":  "este invers proporțională cu dimensiunea corporală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mai scăzută la copii față de adulți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă consumul de energie pe unitate de timp și pe kilogram corp în condiții de efort fizic intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este ușor mai crescută la femei față de bărbați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este invers proporțională cu temperatura corporală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "un mineral folosit în formarea dinților și a oaselor este și fosforul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizii care trebuie obținuți din dietă se numesc esențiali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atunci când valoarea energetică a alimentelor ingerate este mai mare decât energia cheltuită în decursul activității organismului, greutatea corporală rămâne constantă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina previne degradarea lipidelor prin inhibarea unor enzime care se numesc lipaze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzimele hepatice pot transforma un acid gras în altul și formează trigliceride din lipide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii hormoni stimulează eliberarea acizilor grași din țesutul adipos, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ACTH-ul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În gluconeogeneză au loc următoarele procese, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "glicerolul și acidul lactic pot fi transformate în glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneza se desfășoară la nivel hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unii aminoacizi pot fi folosiți pentru sinteza glucozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc depozitarea glucozei sub formă de glicogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "moleculele neglucidice sunt transformate în molecule de glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glicogenoliza este:\u003cbr\u003e\r\n1. procesul de depozitare a glucozei sub formă de glicogen\u003cbr\u003e\r\n2. procesul de formare a glicogenului\u003cbr\u003e\r\n3. stimulată de glucagon\u003cbr\u003e\r\n4. inhibată de adrenalină",
+        "answers":  [
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3 corect",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracteristicile proceselor anabolice sunt:\u003cbr\u003e\n1. eliberează energie\u003cbr\u003e\n2. sintetizează molecule mari\u003cbr\u003e\n3. rezultă molecule mici\u003cbr\u003e\n4. reacțiile diverg de la căile metabolice principale",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Lipoproteinele cu densitate mare (HDL) conțin următoarea proporție de colesterol, trigliceride și proteine:",
+        "answers":  [
+                        {
+                            "text":  "aproximativ 40% colesterol, circa 5% trigliceride și circa 50% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 5% colesterol, circa 20% trigliceride și circa 50% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 20% colesterol, circa 15% trigliceride și circa 60% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 50% colesterol, circa 50% trigliceride și circa 5% proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aproximativ 20% colesterol, circa 5% trigliceride și circa 50% proteine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lipoproteinele cu densitate foarte mică (VLDL) conțin un procent de trigliceride de aproximativ:",
+        "answers":  [
+                        {
+                            "text":  "80%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "60%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "40%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "30%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "20%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cetoacidoza apare în:",
+        "answers":  [
+                        {
+                            "text":  "înfometare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dieta bogată în lipide și glucide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anabolism accelerat al lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când catabolismul proteinelor este accelerat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hiposecreția de vasopresină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii aminoacizi sunt esențiali, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "valina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lizina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metionina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "triptofan",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la insulină, este corectă următoarea afirmație:",
+        "answers":  [
+                        {
+                            "text":  "tipul II de diabet se mai numește insulino-dependent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează formarea glicogenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade afinitatea transportorului membranar pentru glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are efect identic cu glucagonul asupra glicemiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împiedică trecerea glucozei prin membrana celulelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "transformarea aminoacizilor în compuși energetici are loc la nivel hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxina crește rata metabolismului celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucocorticoizii favorizează degradarea proteinelor în celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile nervoase parasimpatice scad depunerea lipidelor în țesutul adipos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteinele sunt degradate în tractul gastrointestinal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre catabolism este fals faptul că:",
+        "answers":  [
+                        {
+                            "text":  "este mediat de enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde reacții de glicoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "necesită energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reacțiile converg spre căile metabolice principale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă molecule mici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O kilocalorie reprezintă cantitatea de căldură necesară pentru a crește temperatura:",
+        "answers":  [
+                        {
+                            "text":  "unui gram de apă cu 36,7\u0026deg;C",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unui gram de apă cu 1\u0026deg;C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unui gram de apă cu 10\u0026deg;C",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unui kilogram de apă cu 1\u0026deg;C",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unui kilogram de apă cu 10\u0026deg;C",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care din următoarele minerale au rol important în coagularea sângelui:",
+        "answers":  [
+                        {
+                            "text":  "potasiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iod",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "magneziu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Rata metabolismului bazal:\u003cbr\u003e\n1. reprezintă consumul de energie raportat la unitatea de timp și pe kg corp\u003cbr\u003e\n2. se măsoară în condiții bazale\u003cbr\u003e\n3. constituie energia minimă necesară proceselor de respirație, digestie, circulație și alte stări ale organismului în stare de veghe\u003cbr\u003e\n4. este puțin mai crescută la femei comparativ cu cea a bărbaților",
+        "answers":  [
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În urma ingerării unui prânz tipic au loc următoarele procese, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "prânzul bogat în lipide crește rata metabolică mai mult decât unul bogat în proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organismul intră în starea de absorbție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare efectul termic al alimentelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se produce accelerarea metabolismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metabolismul crește cu 10-20%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Starea de absorbție nu se caracterizează prin:\u003cbr\u003e\n1. nivel de insulină ridicat\u003cbr\u003e\n2. hidroliza glicogenului\u003cbr\u003e\n3. utilizarea aminoacizilor pentru sinteză de proteine\u003cbr\u003e\n4. gluconeogeneză",
+        "answers":  [
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații privind starea postabsorbtivă este corectă:",
+        "answers":  [
+                        {
+                            "text":  "sinteza de proteine are loc în postul prelungit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt sintetizate lipidele la nivel hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul de insulină este ridicat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul glucagonului este scăzut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul glucozei din sânge este menținut în homeostazie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Menționați hormonul care determină scăderea glicemiei prin creșterea depozitelor de glicogen:",
+        "answers":  [
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glicoliza este:",
+        "answers":  [
+                        {
+                            "text":  "prima etapă a respirației celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul prin care sunt eliberate molecule de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportul colesterolului de la țesuturi la ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producerea de glucoză din aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "catabolismul glicogenului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații privind acizii grași este falsă:",
+        "answers":  [
+                        {
+                            "text":  "sunt convertiți prin procesul de beta-oxidare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o moleculă de acid gras cu 16 atomi de carbon va forma 16 molecule de acetil-CoA",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metabolizarea unei molecule de acid gras cu 16 atomi de carbon duce la formarea a circa 129 molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt metabolizați în mitocondria celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt convertiți în fragmente de câte 2 unități de carbon (acetil-CoA)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "mineralele necesare organismului constituie circa 15% din greutatea corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina K este sintetizată de flora bacteriană normală a porțiunii terminale a tractului gastrointestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manganul este implicat în formarea ureei în cursul ciclului ureei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiația este un proces prin care căldura se pierde sub forma radiațiilor infraroșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciancobalamina este necesară pentru maturarea eritrocitelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "ciclul acizilor tricarboxilici precede glicoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin procesul de chemiosmoză rezultă o cantitate foarte redusă de energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deficitul de riboflavină duce la apariția anemiei pernicioase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradarea lipidelor în țesutul adipos este accelerată prin impulsuri ale sistemului nervos simpatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coenzimele sunt porțiuni proteice ale enzimelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre factorii care influențează rata metabolismului bazal (RMB) sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în copilărie, RMB este crescut",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "RMB variază direct proporțional cu dimensiunea și suprafața corporală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "RMB este scăzut sub influența hormonilor tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "RMB variază invers proporțional cu temperatura",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "RMB al femeilor este puțin mai crescut comparativ cu cel al bărbaților",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la mecanismele prin care are loc pierderea de căldură către mediul înconjurător sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "convecția poate fi accelerată dacă intervin curenți de aer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în urma contactului direct dintre suprafețele a două obiecte din mediul înconjurător, energia se transferă de la atom la atom prin radiație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "radiația este un proces prin care căldura se pierde sub forma radiațiilor infraroșii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "evaporarea are loc în cursul transpirației și perspirației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin convecție sunt aduse constant molecule de aer sau de apă în contact cu corpul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii reactanți sunt implicați în desfășurarea lanțului transportor de electroni, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "două molecule de NADH din procesul de formare a acetil-CoA din acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două molecule FADH\u003csub\u003e2\u003c/sub\u003e din ciclul Krebs",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6 molecule de NADH din ciclul Krebs",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două molecule de NADH din gluconeogeneză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "două molecule de NADH din glicoliză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea afirmație referitoare la metabolismul glucidelor este corectă:",
+        "answers":  [
+                        {
+                            "text":  "glicoliza produce hiperglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrina este considerată un hormon hiperglicemiant deoarece stimulează glicogenoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "principala sursă de glucoză la nivel hepatic este sub formă de maltoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin gluconeogeneză se sintetizează glucoza din molecule de fructoză și galactoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogenogeneza are loc în ficat, prin stocarea glucozei, sub acțiunea glucagonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la chemiosmoză sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este un proces în urma căruia rezultă efectiv moleculele de ATP în respirația celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă în pomparea protonilor prin membrana mitocondriei în vederea stabilirii unui gradient de protoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se desfășoară în cristele mitocondriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o cale metabolică care se desfășoară în citoplasma celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin acest proces rezultă o cantitate mare de energie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mitocondrie, următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "metabolizarea acizilor grași se desfășoară în mitocondrie printr-un proces numit beta-oxidare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana externă mitocondrială prezintă anumite pliuri de-a lungul cărora se întâlnesc enzime cu importanță în pomparea protonilor și formarea ATP-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mitocondrie se desfășoară un complex de reacții biochimice care constituie ciclul Krebs",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cristele mitocondriale prezintă în lungul acestora coenzime și citocromi implicați în desfășurarea lanțului transportor de electroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondria este formată din două membrane, una externă și una internă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre metabolism, următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "degradarea lipidelor în țesutul adipos este accelerată prin impulsuri ale sistemului nervos simpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cursul stării de absorbție, excesul de glucide este depozitat sub formă de glicogen și lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pentru sinteza lipidelor se utilizează glicerol și acizi grași",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiamina este o coenzimă în metabolismul lipidelor și al aminoacizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anabolismul lipidelor constă în sinteza de lipide din molecule de acetil-CoA rezultate, de obicei, din molecule de glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glicogen sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "degradarea sa la nivelul ficatului este stimulată de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depunerea de glicogen la nivel hepatic este stimulată de ACTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o creștere a concentrației de glucoză în sânge implică intervenția enzimelor hepatice care transformă glucoza în glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul alb deține o cantitate crescută de glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza de glicogen este un proces catabolic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la metabolismul vitaminelor, afirmația falsă este:",
+        "answers":  [
+                        {
+                            "text":  "deficiența de acid ascorbic este însoțită de nictalopie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o componentă esențială a coenzimei A este acidul pantotenic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângerarea excesivă poate să apară în deficiența de vitamina K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tocoferolul este implicat în formarea eritrocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niacina este folosită în sinteza NAD\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați răspunsul corect:\u003cbr\u003e\r\n1. în celulă, lipidele (trigliceridele) sunt descompuse în glicerol și acizi grași\u003cbr\u003e\r\n2. în citoplasma celulei, sub acțiunea enzimelor, glicerolul este convertit în dihidroxi-aceton-fosfat (DHAP)\u003cbr\u003e\r\n3. moleculele de glicerol și acid lactic pot fi utilizate ca surse de obținere de glucoză prin procesul de glicogenogeneză\u003cbr\u003e\r\n4. lipaza pancreatică acționează asupra lipidelor emulsionate în prealabil de sărurile biliare secretate de ficat, pe care le transformă în acizi grași și glicerol\u003cbr\u003e\r\n5. legarea acizilor grași de glicerol se face printr-o reacție de deshidratare, în cursul formării legăturii ionice",
+        "answers":  [
+                        {
+                            "text":  "4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 5",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O femeie în vârstă de 65 de ani este adusă în serviciul de primire urgențe, prezentând la internare tulburări mentale, fatigabilitate, diaree, însoțite de o stare de slăbiciune musculară. În urma investigațiilor de laborator, printre altele, a fost depistat deficitul uneia dintre vitaminele menționate mai jos. Precizați care este aceasta:",
+        "answers":  [
+                        {
+                            "text":  "vitamina D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina B\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina E",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid folic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina B\u003csub\u003e3\u003c/sub\u003e",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la termoreglare sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "receptorii termici periferici hipotalamici pot detecta modificările de temperatură ale sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anumite situații de stres, precum inflamațiile sau reacțiile alergice, pot fi însoțite de febră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când valoarea temperaturii corpului scade sub valoarea normală, centrul nervos hipotalamic trimite impulsuri pentru conservarea căldurii în corp",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mare parte, în reglarea temperaturii corporale intervine centrul termoreglator din hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "febra definește creșterea temperaturii corporale peste normal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Slăbiciunea musculară poate să apară în deficitul următoarelor vitamine:\u003cbr\u003e\n1. tiamina\u003cbr\u003e\n2. niacina\u003cbr\u003e\n3. acid pantotenic\u003cbr\u003e\n4. biotina",
+        "answers":  [
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

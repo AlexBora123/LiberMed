@@ -1,0 +1,1277 @@
+﻿[
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "sternul este un os neregulat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele sunt formate din țesut conjunctiv moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele plate conțin măduvă galbenă în diafiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul uman conține 106 oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile de mai sus sunt false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele au următoarele roluri cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "stocare de minerale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de susținere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transmitere a informațiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protecție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hematopoieză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oase plate sunt următoarele cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "oasele bolții craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele carpiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coxalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "omoplatul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă cu privire la oasele plate:",
+        "answers":  [
+                        {
+                            "text":  "au formă aproximativ cuboidală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oferă suprafețe reduse pentru inserția tendoanelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin două plăci subțiri de os compact",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin os spongios în diafiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin os spongios în epifiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă cu privire la oasele lungi:",
+        "answers":  [
+                        {
+                            "text":  "au formă cuboidală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formate exclusiv din țesut osos spongios",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formate exclusiv din țesut osos compact",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o diafiză care conține măduvă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile de mai sus sunt false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă cu privire la oasele scurte:",
+        "answers":  [
+                        {
+                            "text":  "includ oasele carpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ omoplatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ oasele tarsului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au formă aproximativ cuboidală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suportă greutăți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oasele neregulate se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conțin două epifize cu măduvă galbenă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ omoplatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin diafiză cu măduvă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au formă rectangulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ oasele tarsului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele oase sunt neregulate:\u003cbr\u003e\n1. stern, 2. omoplat, 3. vertebre, 4. coastele, 5. oasele sesamoide, 6. wormiene, 7. carpiene, 8. tarsiene, 9. oasele bolții craniului, 10. patela, 11. humerusul, 12. tibia, 13. rotula, 14. radiusul",
+        "answers":  [
+                        {
+                            "text":  "3, 5, 6, 10, 13",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3, 5, 6, 7, 14",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4, 5, 7, 8, 10, 14",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "8, 9, 10, 11, 12, 13",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 5, 7, 14",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele oase sunt plate:\u003cbr\u003e\n1. stern, 2. omoplat, 3. vertebre, 4. coastele, 5. oasele sesamoide, 6. wormiene, 7. carpiene, 8. tarsiene, 9. oasele bolții craniului, 10. patela, 11. humerusul, 12. tibia, 13. coxalul, 14. radiusul",
+        "answers":  [
+                        {
+                            "text":  "3, 5, 6, 11, 12, 13",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5, 6, 10, 12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4, 9, 13",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "8, 9, 10, 11, 12, 14",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4, 5, 7",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele oase sunt lungi:\u003cbr\u003e\n1. stern, 2. omoplat, 3. vertebre, 4. coastele, 5. oasele sesamoide, 6. wormiene, 7. carpiene, 8. tarsiene, 9. oasele bolții craniului, 10. patela, 11. femurul, 12. ulna, 13. coxalul, 14. fibula",
+        "answers":  [
+                        {
+                            "text":  "11, 12, 14",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "3, 5, 6, 7, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "11, 13, 14",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4, 9, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "8, 9, 10, 11",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele oase sunt scurte:\u003cbr\u003e\n1. stern, 2. omoplat, 3. vertebre, 4. coastele, 5. oasele sesamoide, 6. wormiene, 7. carpiene, 8. tarsiene, 9. oasele bolții craniului, 10. patela, 11. femurul, 12. ulna, 13. coxalul, 14. fibula",
+        "answers":  [
+                        {
+                            "text":  "3, 5, 6, 7, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7, 13, 14",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7, 8",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 4, 9, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6, 8, 12",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura osului nu intră:",
+        "answers":  [
+                        {
+                            "text":  "fosfat de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre musculare netede",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hidroxid de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carbonat de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoblaste",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "oasele au rol în formarea hematiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele au rol în formarea leucocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele au rol în formarea plachetelor sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduva osoasă galbenă este situată la capetele humerusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva osoasă roșie este situată la capetele femurului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele lungi nu conțin:",
+        "answers":  [
+                        {
+                            "text":  "periost",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măduvă osoasă roșie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "placa epifizară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilaj articular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corticală și medulară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Un osteon conține următoarele elemente cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "lamele osoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canal central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "periost",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canale perforante",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "oasele membrului superior se formează prin osificare intramembranoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerusul se formează prin osificare intramembranoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele membrului inferior se formează prin osificare intramembranoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoclastele sunt implicate în apariția osteoporozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osteoblastele întrețin osul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin osificare intramembranoasă se formează:",
+        "answers":  [
+                        {
+                            "text":  "humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibia",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oasele bolții craniului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "radiusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asociațiile corecte: \u003cbr\u003e\n1. osteoblaste, 2. osteoclaste, 3. osteocite, 4. amfiartroză, 5. sinartroză, 6. diartroză\u003cbr\u003e\nA. articulație imobilă, B. articulație semimobilă, C. articulație mobilă, D. formează osul, E. întrețin osul, F. resorb osul",
+        "answers":  [
+                        {
+                            "text":  "1D, 2F, 3E, 4B, 5A, 6C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1D, 2F, 3E, 4A, 5B, 6C",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1A, 2E, 3F, 4B, 5C, 6D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1D, 2F, 3E, 4B, 5C, 6A",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1F, 2D, 3E, 4B, 5A, 6C",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele articulații sunt amfiartroze: \u003cbr\u003e\n1. implantarea dintelui în alveolă, 2. suturile craniului, 3. unirea diafizelor ulnei și radiusului, 4. gomfoza, 5. simfiza pubiană, 6. articulația cotului, 7. articulația umărului, 8. articulațiile dintre vertebre, 9. articulația sacroiliacă, 10. articulația șoldului, 11. articulația genunchiului",
+        "answers":  [
+                        {
+                            "text":  "9, 10, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6, 9, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5, 6, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5, 8, 9",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele articulații sunt sinartroze: \u003cbr\u003e\n1. implantarea dintelui în alveolă, 2. suturile craniului, 3. unirea diafizelor ulnei și radiusului, 4. gomfoza, 5. simfiza pubiană, 6. articulația cotului, 7. articulația umărului, 8. articulațiile dintre vertebre, 9. articulația sacroiliacă, 10. articulația șoldului, 11. articulația genunchiului",
+        "answers":  [
+                        {
+                            "text":  "8, 9, 10, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "9, 10, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 5, 6, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7, 9, 10",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele articulații sunt diartroze: \u003cbr\u003e\n1. implantarea dintelui în alveolă, 2. suturile craniului, 3. unirea diafizelor ulnei și radiusului, 4. gomfoza, 5. simfiza pubiană, 6. articulația cotului, 7. articulația umărului, 8. articulațiile dintre vertebre, 9. articulația sacroiliacă, 10. articulația șoldului, 11. articulația genunchiului",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3, 10",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6, 7, 10, 11",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "7, 8, 11",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "9, 10, 11",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osteonul nu conține:",
+        "answers":  [
+                        {
+                            "text":  "nervi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilare sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilaj hialin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osteocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lamele osoase",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Simfiza pubiană este o articulație de tipul:",
+        "answers":  [
+                        {
+                            "text":  "sindesmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cu mobilitate mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amfiartroză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vertebra lombară se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este un os sesamoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are caracteristici similare cu oasele carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un os neregulat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un os plat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din scheletul periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Rotația antebrațului astfel încât palma să privească spre posterior se numește:",
+        "answers":  [
+                        {
+                            "text":  "supinație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retracție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pronație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adducție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abducție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mișcarea care reduce unghiul dintre două oase se numește:",
+        "answers":  [
+                        {
+                            "text":  "protracție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "supinație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pronație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Comparativ cu măduva galbenă, cea roșie:",
+        "answers":  [
+                        {
+                            "text":  "prezintă o funcție bine definită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se întâlnește în endost",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află în canalul medular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întâlnește în osul compact",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de osteoane",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă privind bursele:",
+        "answers":  [
+                        {
+                            "text":  "sunt fascicule groase învelite de o capsulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuă cavitățile sinoviale din vecinătate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt căptușite de membrane sinoviale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuse între piele și proeminențele subiacente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează alunecarea tendoanelor pe suprafața oaselor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un adult mergând pe stradă se împiedică și, în cădere, se sprijină pe mâna dreaptă, suferind o fractură. Radiografia arată o fractură localizată proximal de o articulație condiloidă. Ce os este fracturat?",
+        "answers":  [
+                        {
+                            "text":  "o falangă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un metacarpian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un carpian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un os al antebrațului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cartilajul articular:",
+        "answers":  [
+                        {
+                            "text":  "este un strat gros de cartilaj hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află la extremitatea diafizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în constituția periostului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine în deplasarea fără frecare a oaselor adiacente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apare la joncțiunea dintre diafiză și epifiză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre articulația trohleară este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "un exemplu de articulație trohleară este încheietura mâinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o suprafață în formă de scripete se articulează cu o suprafață convexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un tip de articulație trohleară este articulația umărului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcarea este în jurul unei singure axe, ca o balama",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un tip de articulație trohleară este articulația șoldului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ridicarea din umeri este o mișcare de tip:",
+        "answers":  [
+                        {
+                            "text":  "extensie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "depresie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pronație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "elevație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "canaliculele din alcătuirea osteonului prezintă dimensiuni electronomicroscopice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lacunele osoase se mai numesc și inelele osteonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lacunele interstițiale din osteoane sunt un echivalent al osteoanelor incomplete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul central al osteonului prezintă doar capilare sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "canalul medular adăpostește măduva galbenă la adult, căptușit de endost, o membrană ce adăpostește celule osoase ce întrețin osul și îndepărtează produșii reziduali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "periostul reprezintă stratul intern al epifizelor oaselor lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoclastele formează împreună cu osteoblastele și osteocitele lamelele osoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoblastele înglobate în matricea de colagen și hidroxiapatită devin osteocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osteoanele comunică între ele prin:",
+        "answers":  [
+                        {
+                            "text":  "intermediul lacunelor, alături de fibre nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalicule derivate din lacune, ce confluează între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canale centrale comune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canale perforante, ce se deschid în canalele centrale din osteoane vecine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lamele interstițiale, reprezentate de osteoane incomplete",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Între oasele plate ale craniului putem spune că nu:",
+        "answers":  [
+                        {
+                            "text":  "există țesut conjunctiv fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi separate de un strat subțire de cartilaj",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare o mobilitate limitată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează suturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează sinartroze",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "între oasele parietale și occipital se formează o articulație ce poate conține oase wormiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bursele sinartrozelor sunt saci cu lichid tapetați de prelungiri ale capsulei fibroase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ridicarea brațului la orizontală este un exemplu de adducție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discurile intervertebrale sunt compuse dintr-un miez gelatinos ce înconjoară un fibrocartilaj",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endostul căptușește lamelele osoase ale osului lung și conține osteocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Întoarcerea labei piciorului cu talpa spre exterior se numește:",
+        "answers":  [
+                        {
+                            "text":  "inversie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eversie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "abducție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexie dorsală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexie plantară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Articulația condiloidă:",
+        "answers":  [
+                        {
+                            "text":  "permite o mișcare care se realizează în două planuri perpendiculare unul pe celălalt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are formă de scripete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite cele mai libere mișcări",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează între două suprafețe plane articulate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite rotația",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la osificarea intramembranoasă este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "apar vase sanguine în interiorul tijelor cartilaginoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în oasele lungi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoblastele migrează în membrane și formează centre de osificare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osificarea continuă la suprafața tijelor cartilaginoase, dar nu și în profunzimea lor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din compoziția hidroxiapatitei lipsește:",
+        "answers":  [
+                        {
+                            "text":  "hidroxidul de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfatul de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clorura de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carbonatul de calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații caracterizează osificarea intramembranoasă cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "are loc la nivelul oaselor plate ale craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricea osoasă este secretată de osteoblaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoblastele depun un strat de os spongios la nivelul periostului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inițial se formează centre de osificare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricea osoasă conține fosfat și carbonat de calciu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre amfiartroze se poate afirma faptul că:",
+        "answers":  [
+                        {
+                            "text":  "se întâlnesc la nivelul articulației genunchiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constă din două capete osoase adiacente, separate de o cantitate mare de cartilaj",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc în structura craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt alcătuite din două capete osoase cuprinse într-o cavitate numită sinovială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt articulații aproape sau total imobile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele asocieri sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "articulație imobilă între oasele craniului - amfiartroză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "articulație ușor mobilă între vertebrele coloanei vertebrale - amfiartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "articulația șoldului - diartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gomfoza - sinartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "articulație imobilă între oasele craniului - sinartroză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Discurile intervertebrale aflate între vertebre:",
+        "answers":  [
+                        {
+                            "text":  "conțin un fibrocartilaj în interiorul unui miez gelatinos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcătuiesc articulația de tip sinartroză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorb șocurile și egalizează presiunea dintre oasele adiacente în timpul mișcării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permit mișcări foarte ample datorită flexibilității lor discrete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcătuiesc articulația de tip diartroză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind remodelarea osoasă sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în osteoporoză resorbția osoasă este mai puțin pronunțată decât formarea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este controlată de interacțiunea dintre osteoblaste și osteoclaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoclastele secretă substanțe ce dizolvă osul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii sexuali pot influența activitatea osteoblastelor și osteoclastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e un proces ce are loc de-a lungul întregii vieți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul axial nu cuprinde:",
+        "answers":  [
+                        {
+                            "text":  "sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scheletul capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scheletul membrelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coloana vertebrală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Componentul anorganic care intervine în contracția musculară este eliberat din oase de către:",
+        "answers":  [
+                        {
+                            "text":  "celule osoase tinere formatoare de os",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoblaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteoclaste",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul periferic este constituit din următoarele oase cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "radius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sacrum",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Articulația care în alcătuirea sa cuprinde două meniscuri este o articulație de tip:",
+        "answers":  [
+                        {
+                            "text":  "selară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sferoidală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trohleară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pivotală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații caracterizează osificarea intramembranoasă cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "matricea osoasă conține fosfat și carbonat de calciu dar nu și colagen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osteoblastele depun un strat de os compact la nivelul periostului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc la nivelul oaselor plate ale craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inițial se formează centre de osificare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "matricea osoasă este secretată de osteoblaste",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

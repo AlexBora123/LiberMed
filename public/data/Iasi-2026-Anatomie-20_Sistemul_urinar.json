@@ -1,0 +1,1002 @@
+﻿[
+    {
+        "question":  "Funcția primară a sistemului urinar este de a:",
+        "answers":  [
+                        {
+                            "text":  "regla presiunea arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regla compoziția și concentrația lichidului interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controla concentrația produșilor de degradare din celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține pH-ul mediului intracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controla concentrația produșilor de sinteză din sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați răspunsurile corecte:\u003cbr\u003e\n1. hil; 2. rinichi; 3. piramide renale; 4. calicele mari\u003cbr\u003e\na. converg în pelvisul renal\u003cbr\u003e\nb. formațiuni triunghiulare\u003cbr\u003e\nc. depresiune concavă pe suprafața medială a rinichiului\u003cbr\u003e\nd. localizați retroperitoneal",
+        "answers":  [
+                        {
+                            "text":  "1c, 2d, 3a, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2d, 3b, 4a",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1d, 2c, 3a, 4b",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a, 2b, 3c, 4d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1c, 2b, 3d, 4a",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Are formă de pâlnie:",
+        "answers":  [
+                        {
+                            "text":  "corticala renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calicele mic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "papila renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medulara renală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele peritubulare iau naștere din:",
+        "answers":  [
+                        {
+                            "text":  "artera renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriola aferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubul contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriola eferentă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor proximali au loc următoarele procese, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția prin transport activ a ionilor de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin transport activ a aminoacizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de clor prin difuziune facilitată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin transport activ a glucozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin osmoză, activ, a apei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Reabsorbția apei prin osmoză, sub influența ADH-ului, are loc în:",
+        "answers":  [
+                        {
+                            "text":  "ramura ascendentă a ansei Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capsula glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubii proximali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ramura descendentă a ansei Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubii distali",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesul de filtrare sunt false următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este rezultatul permeabilității mai mici a capilarelor glomerulare decât a altor capilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă fenomenul de trecere a substanțelor dizolvate, cu molecule mici, din capsula glomerulară în capilarele glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă fenomenul de trecere a substanțelor dizolvate, cu molecule mari, din capilarele glomerulare în capsula glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este rezultatul permeabilității mai mari a capilarelor glomerulare decât a altor capilare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apare deoarece presiunea sangvină din glomerul este mai mică decât a altor capilare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Menționați care este drumul parcurs de o hematie, o dată pătrunsă în sistemul circulator renal:\u003cbr\u003e\na. glomerul; b. vena renală; c. arteriola eferentă; d. capilarele peritubulare; e. arteriola aferentă; f. artera renală",
+        "answers":  [
+                        {
+                            "text":  "b, e, a, c, d, f",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e, a, c, f, d, b",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "f, c, a, e, d, b",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "f, e, a, c, b, d",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "f, e, a, c, d, b",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În caz de deshidratare au loc următoarele procese, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "hipotalamusul eliberează ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește permeabilitatea membranei celulelor tubulare pentru apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea concentrației ionilor din sânge stimulează receptorii chimici hipotalamici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichiul elimină o urină diluată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este absorbită mai multă apă din filtratul glomerular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aldosteronul:",
+        "answers":  [
+                        {
+                            "text":  "stimulează reabsorbția ionilor de sodiu din tubul contort distal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția potasiului din fluidul tubular în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează reabsorbția apei prin difuziune facilitată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează în principal asupra tubului contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberat din lobul posterior hipofizar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu este considerată excreție:",
+        "answers":  [
+                        {
+                            "text":  "eliminarea produșilor de degradare ai hemoglobinei eritrocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "defecația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pierderea de săruri de fier de la nivel intestinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliminarea dioxidului de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliminarea sudorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre uretra bărbaților sunt adevărate următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "când penisul este relaxat are 150 mm lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este înconjurată de glanda prostatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este poziționată anterior față de penis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "servește și ca pasaj pentru spermă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când prostata crește în volum, împiedică curgerea normală a urinei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați răspunsurile corecte:\u003cbr\u003e\n1. uretra; 2. rinichii; 3. ureterele; 4. vezica urinară\u003cbr\u003e\na. transportă urina prin unde peristaltice\u003cbr\u003e\nb. 175 grame\u003cbr\u003e\nc. prezintă trei orificii\u003cbr\u003e\nd. ventral față de vagin",
+        "answers":  [
+                        {
+                            "text":  "1d, 2b, 3c, 4a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a, 2b, 3d, 4c",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1d, 2b, 3a, 4c",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1a, 2c, 3a, 4b",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1a, 2b, 3c, 4a",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acumularea de ioni de sodiu în capilarele peritubulare are ca efect:",
+        "answers":  [
+                        {
+                            "text":  "crearea unui gradient chimic care stimulează transportul facilitat al ionilor de clor spre capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crearea unui gradient chimic care stimulează transportul facilitat al ionilor de clor spre filtratul glomerular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crearea unui gradient electric care stimulează difuzia simplă a ionilor de clor spre capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crearea unui gradient electric care stimulează transportul facilitat al ionilor de clor spre capilarele peritubulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crearea unui gradient electric care stimulează transportul facilitat al ionilor de clor spre capilarele glomerulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Concentrarea clorurii de sodiu în capilarele peritubulare creează:",
+        "answers":  [
+                        {
+                            "text":  "egalarea concentrației clorurii de sodiu între tubul distal și capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deplasarea moleculelor de apă în sens opus concentrației mai mari a clorurii de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un gradient electric între tubul proximal și capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un gradient chimic între tubul distal și capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "egalarea concentrației clorurii de sodiu între tubul proximal și capilarele peritubulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii componenți ai filtratului sunt reabsorbiți în tubul proximal, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deșeurile azotate produse de corp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o parte din apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "săruri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ioni",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acumularea de sare în interstițiu determină:",
+        "answers":  [
+                        {
+                            "text":  "hipotonicitatea acestuia și crearea unui gradient osmotic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipertonicitatea acestuia și crearea unui gradient osmotic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipotonicitatea acestuia și crearea unui gradient electric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipertonicitatea acestuia și crearea unui gradient chimic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "izotonicitatea acestuia și crearea unui gradient osmotic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre efectul reabsorbției selective din tubul contort proximal, ansa Henle și tubul contort distal sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "se reîntorc substanțe în curentul limfatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se recuperează apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se recuperează nutrienți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt transportate substanțe în capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se recuperează săruri",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre urobilinogen sunt adevărate următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este transportat la ficat prin sistemul port hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produs prin acțiunea bacteriilor asupra biliverdinei din intestin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează din degradarea hemoglobinei globulelor roșii sangvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un pigment urinar important",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajunge la rinichi prin circulația sangvină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vezica urinară:",
+        "answers":  [
+                        {
+                            "text":  "are pereții formați din fibre musculare striate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este poziționată anterior de simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la exterior este tapetată de o mucoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate acumula până la 0,6 litri de urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este capabilă de o extensie limitată",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul procesului de filtrare:",
+        "answers":  [
+                        {
+                            "text":  "fluidul trece prin ansa Henle",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanțele trec din filtrat în capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fluidul trece din sânge în capsula Bowman",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fluidul trece din capsula Bowman în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "substanțele trec din capilarele peritubulare în filtrat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre artera renală sunt adevărate următoarele afirmații, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "medulara renală conține artere mai mici care provin din artera renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin ea pătrunde sângele în rinichi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulul renal este format dintr-o rețea de capilare care provin, după mai multe divizări, din artera renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medulara renală conține artere mai mari din care ia naștere artera renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortexul renal conține ramuri mai mici care provin din artera renală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "un nefron prezintă mai mulți glomeruli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sângele părăsește glomerulul renal prin arteriola aferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rețeaua capilarelor peritubulare provine din arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsula glomerulară este dispusă în jurul tubilor nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele peritubulare drenează în artere mici, care apoi se unesc pentru a forma artere mai mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În tubii proximali au loc următoarele procese, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția prin transport activ a glucozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția prin transport activ a aminoacizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția apei prin osmoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de sodiu prin difuziunea facilitată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția ionilor de clor prin difuziune facilitată",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "prin glomerulii renali se filtrează aproximativ 7,5 l de plasmă pe oră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbați rata de filtrare glomerulară este de aproximativ 125 ml pe minut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arteriola aferentă are un diametru mai mare decât arteriola eferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la femei rata de filtrare glomerulară este în jur de 105 ml pe minut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "filtrarea apare deoarece permeabilitatea capilarelor glomerulare este mai mică decât în alte capilare din corp",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "prin filtrare, ionii și moleculele mari ajung în filtrat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea sangvină în glomerul este mai mică decât în alte capilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pereții tubului conțin milioane de microvilozități, cu rolul de a micșora suprafața de contact cu conținutul lumenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul reabsorbției, prin celulele epiteliale tubulare, sunt transportate din capilarele peritubulare în lumenul tubului cantități variabile de săruri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubul colector al unui nefron primește urină și de la alți nefroni din zonă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ionii de clor părăsesc filtratul glomerular urmând:",
+        "answers":  [
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de potasiu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se secretă activ, în tub, următoarele substanțe, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "penicilina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creatinina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amoniac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ioni de hidrogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În tubul contort distal apa este preluată din fluidul tubular:",
+        "answers":  [
+                        {
+                            "text":  "urmând pasiv sarea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "printr-un mecanism dependent de creatinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urmând activ ionul de clor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urmând activ ionul de sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urmând activ sarea",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin excreție:",
+        "answers":  [
+                        {
+                            "text":  "se transportă substanțe în capilarele peritubulare pentru a le întoarce în curentul sangvin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se forțează apa să treacă din vasele sangvine glomerulare în tubul nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se elimină urina din tubul colector în pelvisul renal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se recuperează nutrienți din lichidul tubului proximal și distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se schimbă concentrația ionilor pentru a menține homeostazia sângelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul antidiuretic:",
+        "answers":  [
+                        {
+                            "text":  "este stimulat de excesul de apă din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretat de către cortexul glandelor suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția potasiului din sânge în fluidul tubului contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este stimulat de creșterea concentrației ionilor din organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este produs de lobul posterior al glandei hipofize",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aldosteronul:",
+        "answers":  [
+                        {
+                            "text":  "acționează în principal asupra tubului contort proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înlătură potasiu din organism și împiedică apariția insuficienței cardiace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția ionilor de sodiu din tubul contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produs de neuronii din hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschide porii din membranele celulare și permite apei să treacă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele sunt caracteristici ale urinei umane, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "fiziologic, cantitatea de urină eliminată în 24 de ore poate fi mai mică de 1500 ml dacă persoana transpiră mai mult",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "urina stătută are o reacție acidă datorită descompunerii ureei în compuși amoniacali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o densitate mai mare dimineața",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are culoarea galben pai",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate avea un pH mai scăzut într-o dietă cu multe proteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "unele deșeuri azotate părăsesc lumenul tubului colector în porțiunea lui profundă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția de ADH este stimulată de variațiile concentrației sodiului sau al altor ioni în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fără aldosteron, tot potasiul ar fi reabsorbit, iar excesul acestuia în organism poate duce la insuficiență renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excesul de apă din organism inhibă secreția de ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesele care au loc în ansa Henle contribuie la reîntoarcerea apei în circulație prin capilarele peritubulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre uree sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este un produs al metabolismului ficatului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliminată prin urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un deșeu organic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "provine din degradarea acizilor nucleici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un produs obținut prin conversia aminoacizilor în compuși furnizori de energie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Corpii cetonici:",
+        "answers":  [
+                        {
+                            "text":  "pot fi în cantitate scăzută la persoanele cu diabet zaharat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se găsesc niciodată în urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează printr-un proces denumit ciclul ornitinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă din degradarea moleculelor de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă din degradarea moleculelor lipidice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "vezica urinară este situată anterior de simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe zi se produc 1000-2000 ml de urină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "micțiunea care se produce voluntar este numită incontinență",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ureea este toxică doar pentru unele celule ale organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "persoanele cu diabet zaharat pot avea un conținut crescut de urobilinogen în urină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Uretra:",
+        "answers":  [
+                        {
+                            "text":  "la femei este poziționată dorsal față de vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbați are 2,5 cm lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la bărbați este înconjurată de glanda prostatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la femei are 15 cm lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se deschide în vezica urinară prin meatul urinar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele organe au funcție de excreție, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "pielea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plămânii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intestinul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sudoarea nu conține:",
+        "answers":  [
+                        {
+                            "text":  "acid uric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cantități mari de săruri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uree",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amoniac",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

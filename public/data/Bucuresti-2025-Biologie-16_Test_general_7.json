@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Planul mediosagital intersectează una dintre următoarele:",
+        "answers":  [
+                        {
+                            "text":  "artera tibială anterioară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena limfatică dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculul III",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena poplitee dreaptă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Modificarea formei membranei celulare se produce în următoarele situații, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "fagocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diapedeză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pinocitoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osmoză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Potențialul membranar de repaus este produs de următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "fosforilarea oxidativă mitocondrială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența intracelulară a moleculelor nedifuzibile încărcate negativ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permeabilitatea selectivă a membranei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschiderea canalelor voltaj-dependente pentru sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activitatea pompei Na\u003csup\u003e+\u003c/sup\u003e-K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Incluziuni citoplasmatice se găsesc în:",
+        "answers":  [
+                        {
+                            "text":  "celule auditive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule cu conuri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dendrite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "discuri Merkel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpusculi Ruffini",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sucul pancreatic conține una dintre următoarele substanțe:",
+        "answers":  [
+                        {
+                            "text":  "factor intrinsec",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gelatinază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lizozim",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "HCl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Bila conține:",
+        "answers":  [
+                        {
+                            "text":  "acid uric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fosfolipază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colesterol-lipază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lecitină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre foliculul tiroidian:",
+        "answers":  [
+                        {
+                            "text":  "poate fi secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă TSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține coloid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cel terțiar conține lichid folicular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Adenohipofiza secretă:",
+        "answers":  [
+                        {
+                            "text":  "LTH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GRH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu este efect al adrenalinei:",
+        "answers":  [
+                        {
+                            "text":  "contracția vaselor din ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relaxarea sfincterului Oddi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anxietate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tahicardie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dilatarea bronhiilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următoarele este efect al aldosteronului:",
+        "answers":  [
+                        {
+                            "text":  "proteoliză hepatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea eliminărilor de K\u003csup\u003e+\u003c/sup\u003e în salivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogenoliză musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneză hepatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipoliză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În helicotremă se găsește:",
+        "answers":  [
+                        {
+                            "text":  "sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perilimfă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endolimfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichid cefalorahidian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Una dintre următoarele căi de conducere are doi neuroni:",
+        "answers":  [
+                        {
+                            "text":  "vizuală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "olfactivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "auditivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vestibulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gustativă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Una dintre următoarele căi de conducere are patru neuroni:",
+        "answers":  [
+                        {
+                            "text":  "auditivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vizuală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vestibulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gustativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "olfactivă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul bulbului se încrucișează următoarele fascicule, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "fibre cu originea în nucleul cuneat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deutoneuronul căii sensibilității tactile epicritice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spinocerebelos ventral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piramidal încrucișat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deutoneuronul căii sensibilității kinestezice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Urina finală conține următoarele substanțe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creatinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uree",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Una dintre următoarele celule este haploidă:",
+        "answers":  [
+                        {
+                            "text":  "celulă Leydig",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "astrocit",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovocit primar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocit",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Membrana alveolo-capilară cuprinde următoarele elemente, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "endoteliu capilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrană sinovială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana bazală capilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "interstițiu pulmonar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu alveolar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La începutul sistolei ventriculare se produce:",
+        "answers":  [
+                        {
+                            "text":  "închiderea tricuspidei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "deschiderea sigmoidelor aortice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "închiderea sigmoidelor aortice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deschiderea mitralei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistola atrială",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sinapsa chimică se realizează între:",
+        "answers":  [
+                        {
+                            "text":  "fibre celulipete și celulă parafoliculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele miocardice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "terminații butonate și fibra musculară netedă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "terminații butonate și fibra musculară striată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Miceliile complexe conțin:",
+        "answers":  [
+                        {
+                            "text":  "vitamina K",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina C",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "săruri biliare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asupra glucidelor alimentare acționează:",
+        "answers":  [
+                        {
+                            "text":  "lactaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "labfermentul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilaza pancreatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "izomaltaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre enterokinază este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "activează tripsinogenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protejează pancreasul de autodigestie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează amilaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează chimotripsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt proprietăți ale miocardului:",
+        "answers":  [
+                        {
+                            "text":  "conductibilitatea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contractilitatea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "excitabilitatea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "elasticitatea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În tubul contort distal, apa se reabsoarbe ca urmare a:",
+        "answers":  [
+                        {
+                            "text":  "acțiunii ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gradientului osmotic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gradientului electrochimic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acțiunii aldosteronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre biliverdină este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "ajunge în duoden",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "provine din colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcătuiește micelii complexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este excretată de hepatocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre estrogeni:",
+        "answers":  [
+                        {
+                            "text":  "sunt secretați de corpul galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă activitatea osteoblastică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea mucoasei uterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea laringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pot fi controlate voluntar:",
+        "answers":  [
+                        {
+                            "text":  "mișcările de evacuare a stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timpul bucal al deglutiției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sfincterul vezical intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfincterul anal extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O persoană cu grup sangvin A(II) Rh(-) poate primi sânge:",
+        "answers":  [
+                        {
+                            "text":  "AB(IV) Rh(-)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "B(III) Rh(+)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "O(I) Rh(-)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "A(II) Rh(+)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din aorta descendentă toracică se desprind:",
+        "answers":  [
+                        {
+                            "text":  "arterele coronare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artere esofagiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arterele axilare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artere parietale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hemostaza primară se realizează prin:",
+        "answers":  [
+                        {
+                            "text":  "aderarea leucocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "polimerizarea fibrinogenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasoconstricția reflexă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metamorfoza vâscoasă a eritrocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierea corectă:",
+        "answers":  [
+                        {
+                            "text":  "neutrofile - pseudopode",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trombocite - diapedeză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocite - coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plachete - hemostaza primară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vaccinare este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "este o imunitate artificială pasivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține imunității înnăscute",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o imunitate artificială activă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă o apărare primitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre dictiozomi:",
+        "answers":  [
+                        {
+                            "text":  "sunt responsabili de excreția unor substanțe celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situați în zona cea mai activă a citoplasmei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt sisteme membranare formate din micro- și macrovezicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol în metabolismul glicogenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre diafragmă:",
+        "answers":  [
+                        {
+                            "text":  "este un mușchi striat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "separă cavitatea abdominală de cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "separă cavitatea toracică de cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în mediastin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre osmoză:",
+        "answers":  [
+                        {
+                            "text":  "se realizează când membrana care separă două compartimente este mai permeabilă pentru moleculele de solvent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un exemplu de transport activ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă difuziunea apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrana care separă cele două compartimente trebuie să fie permeabilă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre nervii spinali:",
+        "answers":  [
+                        {
+                            "text":  "rădăcina posterioară prezintă pe traiectul său ganglionul spinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o rădăcină anterioară, senzitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o rădăcină ventrală, motorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formați din două rădăcini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre sistemul nervos vegetativ simpatic:",
+        "answers":  [
+                        {
+                            "text":  "are ganglionii situați în interiorul sau în apropierea efectorilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are fibrele preganglionare cu originea în zona sacrală a măduvei spinării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are fibrele postganglionare distribuite în întregul organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are fibrele preganglionare cu originea în trunchiul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ventriculul III este situat:",
+        "answers":  [
+                        {
+                            "text":  "inferior de ventriculul IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior de orificiul interventricular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral de ventriculul I",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "superior de apeductul mezencefalic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cordoanele medulare laterale conțin:",
+        "answers":  [
+                        {
+                            "text":  "fibrele care formează decusația piramidală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele sensibilității termice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele sensibilității proprioceptive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele sensibilității dureroase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Substanța albă a emisferelor cerebrale este reprezentată de:",
+        "answers":  [
+                        {
+                            "text":  "fibre de proiecție talamo-corticale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre de proiecție cortico-nucleare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre de asociație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre comisurale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre acidul clorhidric din stomac:",
+        "answers":  [
+                        {
+                            "text":  "este secretat sub acțiunea acetilcolinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură un pH optim necesar digestiei proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat de celulele oxintice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat împreună cu factorul intrinsec",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile adevărate despre corpul galben ovarian:",
+        "answers":  [
+                        {
+                            "text":  "formarea sa este stimulată de FSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare prin transformarea foliculului ovarian după ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "involuează după trei luni și se transformă în corp alb",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția sa este stimulată de LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Urechea internă:",
+        "answers":  [
+                        {
+                            "text":  "se găsește în stânca temporalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține endolimfă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține receptorii analizatorului auditiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține receptorii analizatorului vestibular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În plasmă se găsesc:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uree",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acid uric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Encefalul este irigat de ramuri din:",
+        "answers":  [
+                        {
+                            "text":  "artera subclaviculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusul carotic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera carotidă internă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera carotidă externă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tahicardia apare în:",
+        "answers":  [
+                        {
+                            "text":  "stimularea secreției medulosuprarenale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "emoții",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traumatisme",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "efort fizic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipersecreția de parathormon produce:",
+        "answers":  [
+                        {
+                            "text":  "hiperfosfatemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipercalcemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rarefierea oaselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calculi urinari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt efecte ale glucocorticoizilor:",
+        "answers":  [
+                        {
+                            "text":  "lipoliză crescută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "catabolism crescut în mușchii scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipoglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "modificări EEG",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Melatonina:",
+        "answers":  [
+                        {
+                            "text":  "se secretă în cantități reduse la întuneric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează pigmentogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretată de hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția sa este influențată de nervii simpatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În arteriola aferentă a tuturor nefronilor:",
+        "answers":  [
+                        {
+                            "text":  "acționează forțe care se opun filtrării glomerulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acționează forțe de filtrare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajunge plasmă fără proteine în cantități semnificative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajunge un volum de 1200 ml/min sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Filtrarea glomerulară scade atunci când:",
+        "answers":  [
+                        {
+                            "text":  "crește presiunea din capilarele glomerulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește presiunea coloid osmotică a proteinelor plasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește presiunea coloid osmotică a proteinelor din capsula Bowman",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește presiunea din capsula glomerulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Adaptările nefrocitelor pentru reabsorbția tubulară constau în:",
+        "answers":  [
+                        {
+                            "text":  "absența nucleului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența de microvili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrană impermeabilă pentru apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mitocondrii în număr mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția de K la nivel renal:",
+        "answers":  [
+                        {
+                            "text":  "se realizează pe toată lungimea nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează concomitent cu secreția de H",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "implică mecanisme active și pasive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este stimulată de aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel renal, secreția de H:",
+        "answers":  [
+                        {
+                            "text":  "se face prin mecanisme active",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate avea loc pe toată lungimea nefronului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în tubul proximal este controlată de aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc exclusiv în tubul proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Transportul pasiv prin membrana nefrocitului:",
+        "answers":  [
+                        {
+                            "text":  "nu necesită energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se face conform diferențelor de presiune hidrostatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "respectă principiile osmozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se face conform legilor difuziunii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sfincterul extern vezical:",
+        "answers":  [
+                        {
+                            "text":  "previne refluxul urinei în ureter",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "e format din țesut muscular identic cu al ureterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are structură striată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "e contractat de simpatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nefronii cu ansă Henle lungă:",
+        "answers":  [
+                        {
+                            "text":  "sunt foarte importanți pentru mecanismul de contracurent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc urină concentrată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizați juxtamedular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află la joncțiunea dintre corticală și medulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La întuneric se produc următoarele reacții:",
+        "answers":  [
+                        {
+                            "text":  "contracția mușchilor circulari ai irisului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retinenul este transformat în pigmenți vizuali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "midriază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "retinenul este transformat în vitamina A",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Întoarcerea sângelui la inimă este realizată ca urmare a:",
+        "answers":  [
+                        {
+                            "text":  "sistolei ventriculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inspirului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "expirului care accentuează efectul de presă abdominală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezenței valvelor la nivelul venelor membrelor superioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Rația alimentară corectă conține:",
+        "answers":  [
+                        {
+                            "text":  "glucide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizi grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

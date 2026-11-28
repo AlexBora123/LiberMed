@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Afirmația falsă este:",
+        "answers":  [
+                        {
+                            "text":  "staza din insuficiența cardiacă crește presiunea hidrostatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retenția de lichide din insuficiența renală determină scăderea volumului extracelular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compusul chimic care eliberează într-o soluție ioni de hidrogen se numește acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la capătul venos, sensul de deplasare al apei este lichid interstițial - capilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un organism normal se caracterizează printr-un nivel constant de fluide și electroliți",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația corectă este:",
+        "answers":  [
+                        {
+                            "text":  "la nivel plasmatic, renina interacționează cu angiotensinogenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația calciului este mai mare în lichidul intracelular față de concentrația sa din lichidul extracelular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cel mai important cation extracelular este potasiul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "angiotensinogenul este o proteină sintetizată la nivel renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritropoietina este secretată de aparatul juxtaglomerular al nefronului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la lichidul transcelular sunt corecte:\u003cbr\u003e\n1. reprezintă circa 1% din compartimentul extracelular\u003cbr\u003e\n2. este separat de alte lichide prin straturi de celule epiteliale\u003cbr\u003e\n3. din acest tip de lichid fac parte și lichidul pericardic, pleural, peritoneal\u003cbr\u003e\n4. reprezintă 1/3 din totalul compartimentului extracelular",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este varianta falsă:",
+        "answers":  [
+                        {
+                            "text":  "acumularea lichidului interstițial în spațiile intracelulare se numește edem",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trecerea proteinelor în spațiile intercelulare în cursul inflamației poate duce la edem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "edemul apare dacă circulația venoasă este încetinită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "edemul dispare pe măsură ce lichidul interstițial este drenat de limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "edemul poate apărea când vasele limfatice sunt blocate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Conform legii lui Starling, următoarele afirmații sunt corecte:\u003cbr\u003e 1. la capătul arterial al capilarului, apa se va deplasa din capilar în lichidul interstițial\u003cbr\u003e 2. mișcarea apei este nulă la mijlocul capilarului\u003cbr\u003e 3. la capătul venos, sensul de deplasare al apei este din lichidul interstițial spre capilar\u003cbr\u003e 4. centrul dinamic este o zonă în care există o deplasare netă a apei",
+        "answers":  [
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "doar 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Deplasarea apei între compartimentul interstițial și cel intracelular se face:\u003cbr\u003e\n1. ca urmare a variației presiunii hidrostatice\u003cbr\u003e\n2. datorită rezistenței vasculare\u003cbr\u003e\n3. dinspre exterior spre interior\u003cbr\u003e\n4. în funcție de presiunea osmotică dintre cele două medii",
+        "answers":  [
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemul poate să apară în următoarele afecțiuni:\u003cbr\u003e\n1. tromboză venoasă\u003cbr\u003e\n2. boli hepatice\u003cbr\u003e\n3. insuficiență renală\u003cbr\u003e\n4. malnutriție",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ionul de potasiu nu se poate afirma faptul că:\u003cbr\u003e\n1. este cel mai important cation intracelular\u003cbr\u003e\n2. menține echilibrul osmotic celular\u003cbr\u003e\n3. în lichidul extracelular influențează echilibrul acido-bazic\u003cbr\u003e\n4. stimularea secreției sale din fluidul tubului contort distal în sânge este realizată de către aldosteron",
+        "answers":  [
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ionul de clor este:\u003cbr\u003e\n1. anionul cel mai comun din spațiul extracelular\u003cbr\u003e\n2. aproape în toate cazurile se află legat de sodiu\u003cbr\u003e\n3. asigură un mediu izotonic pentru celule\u003cbr\u003e\n4. este implicat în stabilitatea presiunii osmotice intra- și extracelulare",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4 corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare despre fluidele corpului sunt corecte:\u003cbr\u003e\n1. conținutul în apă este mai mare la femei decât la bărbați\u003cbr\u003e\n2. țesutul adipos prezintă o cantitate foarte mică de apă\u003cbr\u003e\n3. compartimentul intracelular reprezintă circa 37% din total\u003cbr\u003e\n4. lichidul extracelular conține în cantitate mare ioni de sodiu, clor, bicarbonat",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte sunt:\u003cbr\u003e\n1. limfa și plasma sunt sărace în proteine\u003cbr\u003e\n2. sodiul este în cantitate mare intracelular și mai mică extracelular\u003cbr\u003e\n3. clorul și bicarbonatul se găsesc în cantitate mai mare extracelular\u003cbr\u003e\n4. în lichidul intracelular, cantitatea de proteine este mai mare",
+        "answers":  [
+                        {
+                            "text":  "1, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre osmoză sunt corecte:\u003cbr\u003e 1. solvitul se deplasează de la soluția mai concentrată spre cea mai diluată\u003cbr\u003e 2. este un proces pasiv, apa deplasându-se de la soluția concentrată spre cea diluată\u003cbr\u003e 3. odată generat un gradient de concentrație, apa se mișcă din compartimentul mai sărac în solvit spre cel mai bogat în solvit\u003cbr\u003e 4. presiunea osmotică mare determină atracția moleculelor de apă",
+        "answers":  [
+                        {
+                            "text":  "2, 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3, 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile corecte despre presiunea osmotică sunt următoarele, cu excepția:\u003cbr\u003e\n1. poate fi zero atunci când nu se constată deplasarea apei\u003cbr\u003e\n2. deplasarea apei se face de la presiune osmotică mică la presiune osmotică mare\u003cbr\u003e\n3. mișcarea apei încetează atunci când se ajunge la un echilibru de concentrație a soluțiilor\u003cbr\u003e\n4. o presiune mare caracterizează o soluție diluată, deoarece are multă apă",
+        "answers":  [
+                        {
+                            "text":  "4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Echilibrul hidric al organismului presupune participarea:\u003cbr\u003e\n1. centrului nervos al setei din talamus\u003cbr\u003e\n2. receptorilor din categoria osmoreceptori și baroreceptori\u003cbr\u003e\n3. osmoreceptorilor din hipotalamus și baroreceptorilor din sistemul cardiovascular\u003cbr\u003e\n4. centrului setei, care este stimulat atunci când scade cantitatea de solviți din plasmă",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stimularea osmoreceptorilor din centrul setei din hipotalamus determină:\u003cbr\u003e 1. creșterea reabsorbției de apă din tubii distali și colectori, sub acțiunea ADH\u003cbr\u003e 2. scăderea volumului urinar, sub acțiunea hormonului produs de hipotalamusul anterior\u003cbr\u003e 3. eliberarea de renină care produce angiotensinogen\u003cbr\u003e 4. stimularea secreției de ACTH din hipotalamus, ceea ce induce secreția de cortizol, care reglează echilibrul hidric",
+        "answers":  [
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4 corect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 2 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemul:\u003cbr\u003e\n1. poate avea ca etiologie boala hepatică\u003cbr\u003e\n2. poate fi produs din cauza scăderii volumului extracelular în urma retenției de lichide din insuficiența renală\u003cbr\u003e\n3. este caracterizat de o cantitate anormală de lichid în spațiul interstițial\u003cbr\u003e\n4. este cauzat de cantitatea mare de proteine din sânge",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4 corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cantitatea de sânge aflată într-un vas depinde de:\u003cbr\u003e 1. presiunea, determinată de forța cardiacă a sistolei\u003cbr\u003e 2. lungimea vasului, ce determină o rezistență invers proporțională\u003cbr\u003e 3. rezistența vasculară\u003cbr\u003e 4. hematocrit, ce determină o rezistență invers proporțională, ca și diametrul vasului",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre efectele angiotensinei II sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "crește presiunea arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează secreția de ACTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează eliberarea de aldosteron din corticosuprarenală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează secreția de ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină vasodilatație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul tampon fosfat este fals faptul că:\u003cbr\u003e\n1. fosfatul monoacid de sodiu are rol de bază slabă\u003cbr\u003e\n2. fosfatul diacid de sodiu are rol de bază slabă\u003cbr\u003e\n3. este format din proteine\u003cbr\u003e\n4. baza este reprezentată de fosfatul monoacid de sodiu",
+        "answers":  [
+                        {
+                            "text":  "1, 3 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 3",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2, 3 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la apa din organism:\u003cbr\u003e\n1. aportul este egal cu pierderile\u003cbr\u003e\n2. apa pătrunde în organism prin tractul digestiv\u003cbr\u003e\n3. pierderea de apă se poate realiza prin rinichi, piele, plămâni\u003cbr\u003e\n4. mișcarea apei între compartimente se face datorită fenomenului de osmoză",
+        "answers":  [
+                        {
+                            "text":  "doar 4 corectă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2 și 3 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4 corecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt adevărate cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "conform legii lui Starling, la nivelul unui capilar, mișcarea apei este nulă la mijlocul capilarului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "angiotensina II acționează asupra centrului setei din hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "electroliții sunt anioni pozitivi și cationi negativi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipsa proteinelor plasmatice scade presiunea coloid-osmotică, favorizând edemul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "Na\u003csup\u003e+\u003c/sup\u003e creează o presiune osmotică mare în mediul extracelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre angiotensina II sunt adevărate următoarele afirmații cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "declanșează senzația de sete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează secreția de ACTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină vasodilatație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează eliberarea de aldosteron din suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează secreția de ADH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ionii de sodiu este fals:",
+        "answers":  [
+                        {
+                            "text":  "dacă aportul este mai mare decât pierderile apar edeme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă aportul este mai mare decât pierderile, organismul reține apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menține echilibrul osmotic celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă aportul este mai mare decât pierderile, scade presiunea arterială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "constituie circa 90% din totalitatea cationilor din lichidul extracelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un pacient cu diabet zaharat dezechilibrat poate prezenta următoarea tulburare a echilibrului acido-bazic:",
+        "answers":  [
+                        {
+                            "text":  "un pH mai mare de 7,45",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidoză respiratorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alcaloză metabolică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidoză metabolică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alcaloză respiratorie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă referitoare la reglarea renală a echilibrului acido-bazic:",
+        "answers":  [
+                        {
+                            "text":  "dioxidul de carbon din plasmă difuzează în celulele epiteliale ale tubilor renali, unde reacționează cu apa și formează acid ascorbic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ionii de amoniu reprezintă o cale de eliminare a H\u003csup\u003e+\u003c/sup\u003e din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când sângele devine alcalin, scade secreția de H\u003csup\u003e+\u003c/sup\u003e, precum și concentrația lor din urină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de sodiu împreună cu ionii de bicarbonat sunt transportați în interstițiul renal și ulterior în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul tampon fosfat se concentrează în tubii renali și fixează ionii de hidrogen din fluidul tubular, pe care îi elimină în urină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul tampon al proteinelor este fals faptul că:",
+        "answers":  [
+                        {
+                            "text":  "gruparea carboxil din aminoacizii care intră în alcătuirea proteinelor cedează ioni de hidrogen din grupare, și astfel proteinele acționează ca acizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gruparea amino din aminoacizii care intră în alcătuirea proteinelor cedează ioni de hidrogen din grupare, și astfel proteinele acționează ca baze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cel mai puternic sistem tampon din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din el fac parte: proteine intracelulare și proteine plasmatice extracelulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proteinele funcționează ca acizi sau baze, comportându-se ca un sistem tampon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Absența consumului de apă nu se manifestă prin:",
+        "answers":  [
+                        {
+                            "text":  "hipovolemie și creșterea concentrației plasmatice a solviților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea secreției salivare, care duce la uscarea gurii și declanșarea setei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea volumului plasmatic, care stimulează baroreceptorii din sistemul cardiovascular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zbârcirea osmoreceptorilor, care se depolarizează și transmit impulsuri cortexului cerebral pentru a stimula senzația de sete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea volumului plasmatic, care stimulează baroreceptorii din sistemul cardiovascular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Rolurile calciului în organism sunt în următoarele procese cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "absorbția vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conductivitatea nervoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coagulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activitatea hormonală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Angiotensina II are următoarele efecte care pot influența în mod direct sau indirect reabsorbția renală de sodiu, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "inhibă secreția de ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "determină vasoconstricție și creșterea presiunii arteriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează senzația de sete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează eliberarea de aldosteron din suprarenale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "declanșează secreția de ACTH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarea afirmație despre renină este falsă:",
+        "answers":  [
+                        {
+                            "text":  "este secretată de aparatul juxtaglomerular al nefronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel plasmatic, renina interacționează cu angiotensinogenul pe care îl transformă în angiotensină I",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activează la nivel pulmonar producția de angiotensină II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează eritropoieza în condiții de hipoxie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția de renină este stimulată de presiunea sanguină scăzută",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

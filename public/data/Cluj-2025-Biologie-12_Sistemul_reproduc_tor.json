@@ -1,0 +1,3502 @@
+﻿[
+    {
+        "question":  "Care dintre afirmațiile privind funcțiile gonadei masculine sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "produce gameți masculini la nivelul celulelor interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă hormoni sexuali masculini la nivelul tubilor seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt controlate prin intermediul hormonilor gonadotropi adenohipofizari: FSH și LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce celule reproducătoare masculine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură spermatogeneza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele efecte aparțin FSH-ului:",
+        "answers":  [
+                        {
+                            "text":  "stimulează ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează maturarea celulelor interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează maturarea tubilor seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producerea spermei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează spermatogeneza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele efecte aparțin LH-ului:",
+        "answers":  [
+                        {
+                            "text":  "stimulează creșterea tubilor seminiferi testiculari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producerea testosteronului la nivel testicular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează maturarea celulelor interstițiale testiculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producția de progesteron în ovare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează producerea spermei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind tubii seminiferi:",
+        "answers":  [
+                        {
+                            "text":  "au rol în producerea gameților masculini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin celule cu rol în secreția de testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se deschid direct în canalul epididimar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin celule sustentaculare care funcționează ca o barieră între vasele de sânge și tubii seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt continuați de tubii drepți",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile adevărate privind celulele interstițiale testiculare:",
+        "answers":  [
+                        {
+                            "text":  "au rol în producerea spermatozoizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă testosteron care inhibă sinteza proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă hormoni lipidici cu structură sterolică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizate între tubii seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția lor este controlată de adenohipofiză prin intermediul GnRH-ului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testosteronul:",
+        "answers":  [
+                        {
+                            "text":  "este un hormon sintetizat din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă producerea de FSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția lui este controlată de adenohipofiză prin intermediul FSH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce creșterea depozitelor de proteine din țesuturi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce și menține caracterele sexuale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția de testosteron este reglată de:",
+        "answers":  [
+                        {
+                            "text":  "LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația testosteronului plasmatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipofiza anterioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul de eliberare a gonadotropinelor printr-un mecanism de feedback negativ",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "TSH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatogeneza are loc la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "tubilor seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulelor interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostatei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "veziculelor seminale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testiculele prezintă următoarele caractere anatomice:",
+        "answers":  [
+                        {
+                            "text":  "au rol în procesele de reproducere masculină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au formă ovalară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fiecare testicul are aproximativ 5 cm lungime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate în cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate în scrot",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind funcțiile organelor sistemului reproducător masculin:",
+        "answers":  [
+                        {
+                            "text":  "epididimul transportă spermatozoizii spre canalele eferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală secretă prostaglandine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prostata secretă un lichid alcalin ce conține nutrienți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent transportă spermatozoizii spre ductul ejaculator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scrotul protejează testiculele",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Gameții masculini se formează:",
+        "answers":  [
+                        {
+                            "text":  "în ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul gonadei masculine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "independent de factorii umorali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin spermatogeneză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul primei diviziuni meiotice, dintr-un spermatocit primar se formează:",
+        "answers":  [
+                        {
+                            "text":  "două spermatide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un spermatozoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "două spermatocite secundare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "două spermatogonii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un spermatocit secundar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la testicule:",
+        "answers":  [
+                        {
+                            "text":  "asigură spermatogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc hormoni sexuali masculini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizate în scrot",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au polul anterior și inferior acoperit de epididim",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organizate în lobuli",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatozoizii prezintă:",
+        "answers":  [
+                        {
+                            "text":  "coadă - care acționează ca un flagel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "piesă intermediară - lipsită de mitocondrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gât - care prezintă microtubuli, filamente groase și mitocondrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acrozom - care conține enzime cu rol în fertilizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cap - cu un nucleu care conține 46 de cromozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul testiculului întâlnim următoarele tipuri de celule:",
+        "answers":  [
+                        {
+                            "text":  "celule de susținere - facilitează contactul dintre spermatozoizi și sistemul imun",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatozoizi - gameții masculini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule sustentaculare - formează o barieră între vasele sanguine și tubii seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule interstițiale - secretă testosteron sub acțiunea hormonului luteinizant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule primordiale - formează prin diviziuni meiotice succesive spermatogonii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la uretra masculină:",
+        "answers":  [
+                        {
+                            "text":  "comunică cu vezica urinară la nivelul orificiului uretral extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are trei regiuni succesive: prostatică, peniană, membranoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constituie cale dublă, urinară și spermatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "străbate corpul spongios al penisului/penisul până la vârf",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o lungime de aproximativ 5 cm",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare privind rolul ductelor și al glandelor anexe ale sistemului reproducător masculin sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "vezicula seminală - secretă un lichid alcalin, similar epididimului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata - produce aproximativ 30% din volumul lichidului seminal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epididimul - sediul dobândirii mobilității spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele bulbouretrale - secretă mucus lubrifiant și substanțe acide care neutralizează alcalinitatea vaginală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală - secretă fluide nutritive, bogate în glucoză, necesare spermatozoizilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "lichidul spermatic conține și proteaze care previn fertilizarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos parasimpatic produce vasodilatație arteriolară la nivelul țesutului erectil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "penisul conține trei organe erectile - corpul cavernos și corpii spongioși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "veziculele seminale secretă prostaglandine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sperma conține secrețiile glandelor bulbouretrale, prostatei, veziculelor seminale, ovarelor și spermatozoizi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul foliculostimulant:",
+        "answers":  [
+                        {
+                            "text":  "induce spermatogeneza la nivelul celulelor interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce și menține caracterele sexuale masculine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produs de hipotalamus sub acțiunea GnRH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul tubilor seminiferi stimulează transformarea spermatogoniilor în gameți masculini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă maturarea tubilor seminiferi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la testosteron sunt false?",
+        "answers":  [
+                        {
+                            "text":  "este secretat de celulele interstițiale sub acțiunea FSH-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are efecte anabolizante asupra metabolismului proteic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza sa este reglată prin feedback pozitiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon androgen produs de testicule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește masa musculară dar nu influențează comportamentul sexual",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "în straturile profunde ale pielii scrotului se află mușchiul striat dartos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata se găsește in hipogastru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scrotul este situat inferior de perineu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prostata este situată inferior de vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rafeul este un mușchi subțire care compartimentează scrotul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații sunt false:",
+        "answers":  [
+                        {
+                            "text":  "epididimul se găsește în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata nu este străbătută de uretră",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezicula seminală este situată posterior de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală se află anterior de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimul este situat posterior de testicul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul reproducător masculin sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "epididimul transportă spermatozoizii spre ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atât prostata cât și glandele bulbouretrale secretă un lichid alcalin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul secretat de vezicula seminală conține doar nutrienți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent este locul unde spermatozoizii devin mobili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția prostatică îmbunătățește mobilitatea gameților masculini",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre stuctura testiculului:",
+        "answers":  [
+                        {
+                            "text":  "testiculul produce atât gameți cât și hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține țesut conjunctiv și celule endocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele interstițiale dintre tubii seminiferi secretă testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent transportă spermatozoizii spre ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul cel mai extern al tubilor seminiferi este alcătuit din spermatogonii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre spermatogeneză:",
+        "answers":  [
+                        {
+                            "text":  "spermatidele se divid și formează spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatozoizii sunt haploizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatocitele primare se găsesc la periferia tubilor seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatocitele primare rezultă în urma unei diviziuni reducționale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatidele rezultă în urma unei diviziuni meiotice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre testosteron sunt false?",
+        "answers":  [
+                        {
+                            "text":  "lipsa lui împiedică spermatogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează sinteza de proteine în celulele țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acționează doar după pubertate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon ce acționează pe celulele țintă după ce a străbătut membrana celulară a celulei țintă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contribuie la coborârea testiculelor în scrot",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre gonadotropine sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "acționează prin intermediul unui mesager de ordinul 2",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "GnRH este secretat de hipotalamus și ajunge la adenohipofiză prin sistemul port hipotalamo-hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt glicoproteine ce au receptori membranari la nivelul celulei țintă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH controlează funcția endocrină a testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "FSH stimulează funcția exocrină a testiculului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre spermatozoizi sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "coada conține filamente subțiri, înconjurate de membrana celulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele interstițiale se găsesc între tubii seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul dezvoltării, sunt protejați de reacțiile sistemului imunitar de către celulele sustentaculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul capului este prezent acrozomul care conține materialul genetic, cei 23 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul gâtului se produce ATP-ul necesar mișcărilor cozii spermatozoidului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre căile sistemului reproducător masculin sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "glandele bulbouretrale secretă substanțe alcaline ca și prostata și vezicula seminală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vas deferens ajunge în cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testiculul este învelit la exterior de tunica albuginee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală secretă prostaglandine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductele ejaculatoare sunt lungi si traversează prostata",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre organele anexe ale sistemului reproducător masculin sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "testiculul este alcătuit din mai mulți lobuli separați de septe conjunctive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimul se află în scrot care are pereți multistratificați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "penisul este traversat de uretra masculină care este mai lungă decât cea feminină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "veziculele seminale produc mai mult de jumătate din volumul total al lichidului seminal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul lichidului din epididim este acid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testiculele:",
+        "answers":  [
+                        {
+                            "text":  "au formă ovalară și aplatizată, localizate sub perineu și anterior de anus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt separate de rafeul ce divide scrotul în două compartimente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă testosteron și mici cantități de progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă mușchiul dartos, mușchi de tip striat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate în scrot",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre spermatogeneză:",
+        "answers":  [
+                        {
+                            "text":  "din prima fază a diviziunii meiotice rezultă spermatide, cu 23 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatidele formează spermatogoniile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatocitele primare sunt celule cu 46 de cromozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin diviziuni mitotice, spermatogoniile produc spermatocite primare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatozoizii sunt prezenți în lumenul tubului seminifer",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre structurile spermatozoizilor:",
+        "answers":  [
+                        {
+                            "text":  "coada conține multiple filamente subțiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acrozomul conține enzime cu rol în fertilizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formați doar din cap și coadă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul piesei intermediare se găsesc mitocondrii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capul conține un nucleu cu 46 de cromozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epididimul:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă locul de resorbție a spermatozoizilor deteriorați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă subdiviziunea sistemului de ducte la nivelul căreia ajung spermatozoizii maturi și imobili din canalele eferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuă canalele eferente care provin din rețeaua testiculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este locul în care spermatozoizii devin imobili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un tub alungit situat de-a lungul marginii anterioare a testiculelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ductul deferent:",
+        "answers":  [
+                        {
+                            "text":  "împreună cu ductele care vin de la veziculele seminale formează ductele ejaculatoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are un traseu medial de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o porțiune lărgită numită ampulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traversează prostata",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traversează canalul inghinal înspre cavitatea abdominală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre uretra masculină sunt corecte afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "uretra peniană primește secrețiile glandelor bulbo-uretrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra membranoasă este cea mai lungă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uretra peniană se extinde prin penis la orificiul uretral extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traversează prostata, planșeul muscular al cavității pelviene și penisul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra prostatică primește secrețiile glandelor bulbo-uretrale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la vezicula seminală:",
+        "answers":  [
+                        {
+                            "text":  "produce un lichid acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este parte componentă a uretrei masculine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductele ei fuzionează cu ductul deferent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lichidul produs reprezintă aproximativ 60% din volumul total al lichidului seminal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă prostaglandine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prostata:",
+        "answers":  [
+                        {
+                            "text":  "secretă un lichid ce contribuie la mobilitatea spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin creșterea în dimensiuni poate îngreuna urinarea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă un lichid ușor alcalin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjoară uretra",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol principal în spermatogeneză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testosteronul:",
+        "answers":  [
+                        {
+                            "text":  "contribuie la coborârea testiculelor în scrot",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă producerea de LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția lui se află sub influența FSH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce și menține caracterele sexuale secundare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este produs de celulele dintre tubii seminiferi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "LH-ul stimulează maturarea celulelor interstițiale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteronul se află sub controlul FSH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul controlează direct secreția de testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH-ul determină coborârea testiculelor în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH-ul stimulează maturarea tubilor seminiferi și producerea spermei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Testiculul:",
+        "answers":  [
+                        {
+                            "text":  "este un organ aplatizat cu lungime de aproximativ 2,5 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține tubii drepți ce se deschid în rețeaua testiculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de-a lungul marginii anterioare are atașat epididimul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține spermatogonii care prin diviziuni mitotice formează celule care sunt împinse spre exteriorul tubului seminifer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în scrot, o structură ce are în straturile profunde ale pielii un mușchi format din fibre musculare cu mulți nuclei situați periferic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații legate de spermatogeneză sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "începe la nivelul stratului intern de celule germinale din tubii seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatocitele secundare conțin 23 cromozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în faza a Il-a a meiozei, la început are loc replicarea ADN-ului întrucât dintr- o celulă cu 23 cromozomi rezultă două spermatide cu 23 cromozomi fiecare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatocitele primare sunt celule haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatogoniile sunt celule diploide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatozoidul:",
+        "answers":  [
+                        {
+                            "text":  "în curs de dezvoltare este protejat de sistemul imunitar prin celulele interstițiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține la nivelul acrozomului hormoni cu rol în fertilizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piesa intermediară conține mitocondrii pentru producerea ATP-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o celulă haploidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea sa este favorizată de un hormon produs de celulele de susținere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epididimul:",
+        "answers":  [
+                        {
+                            "text":  "traversează canalul inghinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține un lichid cu pH acid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în scrot",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuă ductul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține spermatozoizi ce ajung în canalele eferente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la sistemul reproducător masculin sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "celulele interstițiale funcționează ca o barieră între vasele de sânge și tubii seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent străbate prostata",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală secretă prostaglandine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prostata conține fibre musculare netede",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatocitele primare conțin 46 cromozomi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la sistemul reproducător masculin sunt false?",
+        "answers":  [
+                        {
+                            "text":  "la nivelul testiculului există septuri ce delimitează lobulii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul produs de veziculele seminale reprezintă aproximativ 30% din volumul total al lichidului seminal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în porțiunea inițială, ductul deferent prezintă o dilatație, ampula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cavitatea abdominală ductul deferent trece pe marginea postero-inferioară a prostatei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "GnRh-ul hipofizar este implicat într-un mecanism de feedback negativ",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Prostata:",
+        "answers":  [
+                        {
+                            "text":  "este o glandă pereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătută de ductele ejaculatoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vine în raport posterior cu rectul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înconjură porțiunea proximală a ureterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă un lichid puternic alcalin",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la sistemul reproducător masculin sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "veziculele seminale vin în raport cu fața posterioară a vezicii urinare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul penisului există 2 corpi spongioși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testosteronul este un hormon anabolizant proteic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "FSH-ul stimulează producția celulelor interstițiale testiculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimul este o extensie tubulară a ductului deferent",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la sistemul reproducător masculin sunt false:",
+        "answers":  [
+                        {
+                            "text":  "volumul cel mai mare din lichidul seminal este produs de veziculele seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capul epididimului se continuă cu ductul deferent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta parasimpatică vagală determină dilatarea arteriolelor din țesutul erectil penian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra membranoasă străbate planșeul muscular al cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testosteronul acționează asupra celulelor țintă prin fixarea de receptori membranari specifici",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire Ia sistemul reproducător masculin sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "coada spermatozoidului conține filamente groase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asupra testiculului acționează hormoni cu structură glicoproteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatidele sunt celule haploide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena gonadală stângă este afluent al venei renale stângi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera testiculară provine din iliaca internă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "A doua diviziune meiotică este asigurată prin:",
+        "answers":  [
+                        {
+                            "text":  "interfaza - faza de replicare masivă a ADN-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "telofaza II și citokineza - care duc la formarea a două celule fiice haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anafaza II - ce asigură clivarea centromerilor, cromozomii deplasându-se spre polii opuși",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "profaza II - în care cromozomii se condensează și se deplasează spre periferia celulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metafaza II - când centromerii se aliniază la placa metafazică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "rafeul scrotal delimitează compartimentele testiculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prostata se află posterior față de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul ejaculator se deschide la nivelul uretrei prostatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epididimul este localizat de-a lungul marginii posterioare a testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul dartos se află în straturile superficiale ale pielii scrotului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre spematozoid se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul acrozomului conține enzime cu rol în fertilizare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coada conține filamente groase înconjurate de un înveliș membranos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gâtul, foarte scurt, conține microtubuli înconjurați de mitocondrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mobil datorită acțiunii cozii ca un flagel",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capul conține nucleul cu 46 de cromozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "uretra prostatică străbate planșeul muscular al cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata secretă hormoni cunoscuți sub numele de prostaglandine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent trece medial de vezicula seminală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul veziculei seminale se unește cu ductul deferent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uretra peniană primește secrețiile glandelor seminale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prima diviziune meiotică include următoarele procese:",
+        "answers":  [
+                        {
+                            "text":  "metafaza I - cromozomii pereche se aliniază în placa ecuatorială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "profaza I - cromatidele cromozomilor omologi formează chiasme",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "telofaza I și citokineza - cromozomii pereche sunt distribuiți inegal între cele două celule fiice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anafaza I - cromozomii pereche se separă și se deplasează spre polii opuși ai celulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "profaza I - segmentele de cromatide sunt fixe, păstrându-și locul pe cromatide, împiedicând apariția anomaliilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre organele anexe sistemului reproducător masculin se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "asigură formarea lichidului seminal - 30% vezicula seminală, 60% - prostata",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură formarea tuturor componentelor spermei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin secreția prostatică anihilează aciditatea naturală din vagin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "servesc drept organe de transport pentru spermă în timpul copulației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele bulbouretrale sunt localizate în apropierea vârfului penisului și secretă un mucus lubrifiant",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epididimul:",
+        "answers":  [
+                        {
+                            "text":  "se continuă cu ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format dintr-un tub scurt, gros de pe marginea posterioară a testiculelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură resorbția spermatozoizilor deteriorați și a reziduurilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă celule secretante ce ajustează compoziția lichidului spermatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un duct în care spermatozoizii capătă mobilitate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "energia necesară mișcării spermatozoizilor este asigurată de ATP-ul produs de mitocondriile piesei intermediare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele sustentaculare testiculare favorizează acțiunea protectoare a sistemului imunitar asupra spermatozoizilor în curs de dezvoltare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coada epididimului se continuă cu ductul deferent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele germinale asigură o concentrație mare de testosteron necesară producției spermatozoizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea fertilizării spermatozoidului este asigurată de enzimele prezente la nivelul gâtului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii implicați în procesul de reproducere masculin sunt:",
+        "answers":  [
+                        {
+                            "text":  "LH care asistă spermatogeneza și asigură producția de testosteron de către celulele germinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH care induce spermatogeneza în celulele interstițiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH și LH secretați de hipofiza anterioară sub acțiunea GnRH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH ce stimulează maturarea celulelor interstițiale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteronul ce contribuie la coborârea testiculelor în scrot",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La formarea spermei participă secrețiile următoarelor glande:",
+        "answers":  [
+                        {
+                            "text":  "glandele bulbo-uretrale - drenate în uretra prostatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele vestibulare - ce secretă un lichid vâscos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele parauretrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata - localizată sub vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "veziculele seminale - care secretă un lichid alcalin ce neutralizează aciditatea dezvoltată în epididim",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Structura testiculului include:",
+        "answers":  [
+                        {
+                            "text":  "canale eferente cu originea în porțiunea inferioară a testiculului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobuli, formați din tubi seminiferi, separați prin țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule interstițiale ce asigură spermatogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul tubular cu celule germinale pentru producția hormonală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rețea testiculară formată prin unirea canalelor eferente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ductul deferent:",
+        "answers":  [
+                        {
+                            "text":  "intersectează traseul ureterelui înainte de intrarea acestuia în vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură propulsarea lichidului seminal de la epididimul fiecărui testicul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "traversează canalul inghinal și ajunge lateral de vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o dilatare - ampula - înainte de a ajunge la glanda prostatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se continuă cu epididimul de pe marginea posterioară a testiculului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatogeneza:",
+        "answers":  [
+                        {
+                            "text":  "implică diviziunea spermatogoniilor și împingerea acestora spre baza externă a epiteliului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este favorizată de temperatura mai scăzută din scrot",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "începe în stratul cel mai extern al celulelor germinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duce la formarea de spermatide din spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură reducerea numărului de cromozomi prin diviziunea meiotică a spermatocitelor primare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Vezicula seminală:",
+        "answers":  [
+                        {
+                            "text":  "este localizată inferior de prostată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adaugă fluide nutritive necesare spermatozoizilor în procesul de ejaculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ impar, formată din structuri sacciforme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este drenată de ducte ce fuzionează cu ductul deferent, formând ductul ejaculator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă un lichid acid ce anihilează alcalinitatea lichidului produs în epididim",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testosteronul:",
+        "answers":  [
+                        {
+                            "text":  "influențează dezvoltarea caracterelor sexuale secundare masculine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un hormon androgen sintetizat din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează sinteza proteică și creșterea masei musculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "induce maturarea spermatozoizilor în copilărie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la făt - asigură diferențierea țesuturilor specifice sexului masculin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre penis, următoarele enunțuri sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "țesutul erectil conține un labirint de canale vasculare separate de țesut conjunctiv și fibre musculare netede",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta simpatică a sistemului nervos determină dilatarea arteriolelor din țesutul erectil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul penisului este format din două mase de țesut erectil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandul penian înconjoară orificiul uretral extern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervenția chirurgicală prin care se îndepărtează prepuțul se numește circumcizie",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la prostată:",
+        "answers":  [
+                        {
+                            "text":  "la suprafață este înconjurată de albuginee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține fibre musculare netede cu rol de suport",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o glandă pereche localizată inferior de vezica urinară, anterior de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătută de ductul deferent și ductul veziculei seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este divizată în lobuli, separați de septe conjunctive, aflați sub controlul FSH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "congestionarea vasculară a corpilor cavernoși este consecința stimulării simpatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sperma străbate sfincterele intern și extern ale uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ejaculatul conține spermatozoizi, lichid seminal și hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent face parte din căile spermatice situate în afara testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul acid al epididimului este datorat produșilor de degradare ai spermei stocate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind funcțiile gonadei feminine sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "se află sub controlul hormonilor tropi: foliculostimulant, luteinizant și melatonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține numeroase grupuri de celule ce formează foliculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă GnRH, hormon sterolic sintetizat din colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce oocite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "ovarul se leagă de uter prin ligamentul suspensor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vaginul este localizat posterior de uretră",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dimensiunile ovarului sunt de aproximativ 2,5 cm lungime și 5 cm lățime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul este localizat deasupra vaginului și a vezicii urinare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovarul este susținut în cavitatea pelviană de ligamentul ovarian și de ligamentul suspensor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind funcțiile sistemului reproducător feminin sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "fimbriile sunt prelungiri spre ovar, cu originea în infundibul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul are dimensiuni mărite considerabil în timpul sarcinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul asigură protecția mecanică a fătului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompa uterină transportă zigotul spre uter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vaginul elimină mucoasa endometrială în timpul menstruației",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ovarele au următoarele caracteristici funcționale:",
+        "answers":  [
+                        {
+                            "text":  "produc gameți feminini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni sexuali feminini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate în cavitatea pelviană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt controlate de hormoni tropi ai hipofizei anterioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt glande pereche",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele efecte aparțin FSH-ului:",
+        "answers":  [
+                        {
+                            "text":  "îngroașă mucoasa uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează producția de estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează creșterea și maturarea câte unui folicul pe lună",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția de estrogeni și progesteron de către corpul Iuteal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "LH-ul stimulează:",
+        "answers":  [
+                        {
+                            "text":  "producția de progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foliculul în curs de dezvoltare să producă hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovulația, care se petrece în ziua a 16-a a ciclului menstrual",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea foliculilor ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea corpului galben din foliculul ovarian",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false privitoare la uter:",
+        "answers":  [
+                        {
+                            "text":  "este interpus între trompele uterine și vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ cavitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizat în porțiunea anterioară a cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "permite inserarea vaginului la nivelul corpului uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă estrogeni și progesteron",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte privitoare la corpul galben:",
+        "answers":  [
+                        {
+                            "text":  "secretă progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă estrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea lui este stimulată de LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "degenerează dacă fecundația se produce",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "involuează dacă fecundația nu are loc",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Trompele uterine:",
+        "answers":  [
+                        {
+                            "text":  "măsoară fiecare, aproximativ 12,5 cm lungime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spre ovare au formă de pâlnie, numită ampulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se împart în trei regiuni, dinspre uter: istm, ampulă și infundibul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschid în cavitatea uterină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hrănesc fătul în tipmul dezvoltării sale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmațiile adevărate referitoare la structura uterului sunt:",
+        "answers":  [
+                        {
+                            "text":  "stratul funcțional al uterului este perimetrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perimetrul se continuă cu mezoteliul ligamentului larg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endometrul este stratul intern al peretelui uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "miometrul este compus dintr-un strat gros de mușchi striat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul bazal al endometrului asigură regenerarea stratului funcțional după menstruație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte despre trompele uterine:",
+        "answers":  [
+                        {
+                            "text":  "sunt situate la nivelul marginii superioare a ligamentului larg al uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "istmul se unește cu peretele uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în segmentul situat proximal de ovar, asigură degenerarea ovulelor nefecundate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampula se găsește distal de infundibul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă musculatură striată la nivelul căreia există contracții peristaltice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele raporturi directe sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ligamentul suspensor este situat lateral de ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uterul este situat posterior de simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "istmul uterin este situat superior de vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul ovarian se găsește medial de ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ureterul este situat lateral de rect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vagin sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "prin el se elimină endometrul necrozat la menstruație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "musculatura netedă este dispusă într-un singur strat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în structura lui conține doar mușchi netezi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fornixul are raport direct cu colul uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în structura lui există și țesut fibros",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre funcția ovarelor sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "corpul galben, format în medulară, secretă estrogeni și progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în prima jumătate a ciclului menstrual, secretă predominant estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă corticala la exterior si medulara la interior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin producția de estrogeni inhibă producția de LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în a doua jumătate a ciclului menstrual, secretă predominant progesteron",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oogeneză sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "transformarea oocitului primar în cel secundar are loc la pubertate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitul primar se găsește într-o cavitate plină cu lichid numită antru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "al doilea globul polar se formează doar în prezența spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitul primar este prezent la naștere în ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul galben rămâne activ aproximativ 12 zile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele procese au loc la nivelul ovarelor:",
+        "answers":  [
+                        {
+                            "text":  "LH determină ruperea foliculului matur",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul alb degenerează în corpul galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliculul rezidual se transformă în corp galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul galben este stimulat de gonadotropina corionică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în faza secretorie se secretă nutrienți pentru hrănirea embrionului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glanda mamară sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "secretă lapte sub controlul oxitocinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este formată din lobi ce se reunesc la nivelul mamelonului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește pe fața anterioară a toracelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o glandă ce conține glande alveolare și ducte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "posterior de ea se găsește fascia superficială a mușchiului pectoral mare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "secreția glandei mamare este stimulată prin actul suptului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalele alveolare se găsesc în partea anterioară a glandei mamare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovarul prezintă 3 ligamente și uterul 2 ligamente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea nivelului sanguin al estrogenilor și al progesteronului induce menstruația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele Bartholin și Skene sunt glande exocrine situate la nivelul organelor genitale externe feminine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fecundație sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "este urmată, după 5 zile de la producere, de implantarea blastocistului în endometru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "blastocistul ajunge în uter la 4-5 zile după ovulație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "determină persistența corpului galben care continuă să secrete estrogeni și progesteron încă 3 luni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "morula rezultă printr-un proces de segmentare a zigotului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc în treimea internă a trompei uterine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la funcțiile gonadelor feminine:",
+        "answers":  [
+                        {
+                            "text":  "produc gameți feminini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni sexuali feminini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate retroperitoneal, la nivelul cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt susținute de ligamentul ovarian și de ligamentul suspensor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe nepereche care produc ovule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Peretele uterin este format din:",
+        "answers":  [
+                        {
+                            "text":  "miometru - alcătuit din fibre musculare netede",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "endometru - alcătuit din două straturi: funcțional și bazal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "perimetru - tunica musculară a uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endometru - al cărui strat bazal se elimină în timpul menstruației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "endometru - tunica seroasă a uterului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la glandele mamare:",
+        "answers":  [
+                        {
+                            "text":  "ejecția laptelui are loc sub acțiunea prolactinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt glande de tip alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin mai mulți lobi alcătuiți din glande apocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă lapte sub acțiunea oxitocinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția lactată este determinată de un hormon adenohipofizar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Uterul:",
+        "answers":  [
+                        {
+                            "text":  "comunică cu vaginul prin orificiul extern al colului uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protejează și hrănește fătul în timpul dezvoltării sale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "protejează deschiderea vaginului și a uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "comunică lateral cu trompele uterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ cavitar median, situat în regiunea posterioară a cavității pelviene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la ciclul menstrual:",
+        "answers":  [
+                        {
+                            "text":  "în faza menstruală este eliminat stratul funcțional al miometrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are, de obicei, o durată de 28 de zile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în faza secretorie, corpul galben secretă progesteron și cantități mici de estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în faza proliferativă are loc îngroșarea endometrului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în ziua a 14-a are loc ovulația sub acțiunea exclusivă a FSH-ului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul oogenezei:",
+        "answers":  [
+                        {
+                            "text":  "ambele diviziuni meiotice conduc și la formarea de globuli polari haploizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin prima diviziune meiotică se formează oocitul secundar și un globul polar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitul secundar părăsește ovarul prin ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitul secundar, prin a doua diviziune meiotică, conduce la formarea unui ovul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după pubertate, din oogonie se formează prin mitoză oocitul primar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii estrogeni:",
+        "answers":  [
+                        {
+                            "text":  "sunt sintetizați de foliculii ovarieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează creșterea foliculilor ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează dezvoltarea caracterelor sexuale feminine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin în faza proliferativă a ciclului menstrual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă secreția hipotalamică de FSH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "oocitul secundar își finalizează meioza și eliberează globulul polar înainte de fecundație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul capacitației, membrana spermatozoidului este fragilizată, permițând eliberarea enzimelor acrozomale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "placenta se formează prin unirea vilozităților coriale cu țesuturile uterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin fecundarea ovulului se formează zigotul haploid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea zigotului are loc la nivelul trompelor uterine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Corpul galben ovarian:",
+        "answers":  [
+                        {
+                            "text":  "dacă nu are loc fecundația, timp de aproximativ 12 zile, produce progesteron și estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "involuează în prezența hCG",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "involuează și se transformă în corp alb, dacă fecundația a avut loc",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează din celulele foliculare reziduale, sub acțiunea LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin hormonii secretați, determină eliminarea mucoasei endometriale la aproximativ 5 zile după fecundație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "infundibulul trompelor uterine prezintă fimbrii dispuse în vecinătatea ovarului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timpul ciclului menstrual, foliculul vezicular matur se dezvoltă, devenind folicul primar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "volumul uterin nu se modifică în timpul sarcinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la 12 zile după ovulație, blastocistul ajunge în cavitatea uterină și, ulterior, se implantează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clitorisul este un organ erectil feminin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul reproducător feminin sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "unele organe ale tractului genital feminin sunt cuprinse într-un pliu al peritoneului numit ligament larg al uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce, înmagazinează, hrănește și transportă ovulele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentul larg al uterului se fixează pe pereții mediali ai planșeului pelvian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompele uterine se deschid în cavitatea pelviană, medial de ovare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarele sunt responsabile pentru producerea gameților și a hormonilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ovare se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "după menstruație, foliculul devine corp albicans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt dispuse intraperitoneal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberează oocitul secundar prin ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă ca elemente de susținere ligamentul ovarian și ligamentul suspensor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține grupuri de celule numite foliculi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la trompele uterine:",
+        "answers":  [
+                        {
+                            "text":  "contracțiile peristaltice ale musculaturii striate ampulare favorizează transportul ovulului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se deschid în cavitatea uterină printr-un segment scurt numit istm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliul regiunii lor ampulare prezintă cili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capetele din apropierea ovarului poartă numele de infundibul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate de-a lungul marginii superioare a ligamentului larg",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Uterul:",
+        "answers":  [
+                        {
+                            "text":  "își păstrează forma specifică de pară pe parcursul sarcinii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este susținut prin ligamentele largi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă regiunea fundului uterin, locul de unire cu trompele uterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat în porțiunea posterioară a cavității pelvine, deasupra vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă istmul în porțiunea inferioară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți funcțiile îndeplinite de organele sistemului reproducător feminin:",
+        "answers":  [
+                        {
+                            "text":  "vaginul conduce fătul în timpul nașterii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uterul hrănește fătul în timpul dezvoltării",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompa lui Falloppio transportă zigotul în diferite faze de dezvoltare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovarul este locul fecundației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labiile mari protejează deschiderea vaginului și a uretrei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre organele genitale externe feminine:",
+        "answers":  [
+                        {
+                            "text":  "glandele Bartholin și Skene lubrifiază vaginul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vestibulul vaginal este delimitat de labiile mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clitorisul este situat anterior față de orificiul uretral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt cunoscute sub denumirea generică de vulvă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mons pubis este situat în spatele simfizei pubiene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele mamare:",
+        "answers":  [
+                        {
+                            "text":  "oxitocina controlează expulzia laptelui de la nivelul acestora",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția lor este controlată de prolactină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt glande de tip alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol în secreția laptelui, proces numit lactație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o structură lobulară formată din glande endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la ciclul menstrual:",
+        "answers":  [
+                        {
+                            "text":  "dacă acesta durează 28 de zile, ovulația are loc aproximativ în ziua 14",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpul galben involuează în absența fecundației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menstruația marchează prima zi a unui nou ciclu menstrual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul crescut al estrogenilor și progesteronului din timpul fazei menstruale determină regenerarea endometrului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul fazei proliferative, corpul galben secretă progesteron și cantități mici de estrogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oogeneza:",
+        "answers":  [
+                        {
+                            "text":  "oocitele primare formează împreună cu straturile celulare înconjurătoare foliculii primari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "începe imediat după naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă procesul prin care se formează ovulele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele germinale primitive poartă numele de oogonii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la pubertate, ovarele conțin aproximativ 75.000 de foliculi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "imediat după naștere, hipotalamusul începe secreția de GnRH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesul de oogeneză începe în timpul vieții intrauterine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foliculii primari sunt prezenți în ovare încă de la naștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH-ul stimulează creșterea și maturarea unui folicul pe lună",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH-ul stimulează producerea de estrogen la nivelul foliculului în curs de dezvoltare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile corecte despre hormonii cu acțiune asupra sistemului reproducător feminin:",
+        "answers":  [
+                        {
+                            "text":  "GnRH stimulează producerea de FSH și LH la nivelul ovarului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH-ul stimulează creșterea foliculului ovarian și producția de estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina este sintetizată de neurohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH-ul stimulează ovulația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactina inhibă secreția lactată",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fecundație sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "se produce în urma eliberării de enzime acrozomale ale unui număr mare de spermatozoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea enzimelor din acrozom are loc în urma procesului de capacitație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rezultă ovulul fecundat, cu 46 de cromozomi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fecundația are loc la nivelul uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovulul fecundat poartă numele de zigot",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați fenomenele care au loc după fecundație:",
+        "answers":  [
+                        {
+                            "text":  "fixarea blastocitului în endometru poartă numele de implantare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în urma procesului de segmentare se formează morula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "morula devine o structură celulară plină cu lichid, numită blastocist",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "blastocistul ajunge în cavitatea uterină imediat după fecundație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul galben din ovar continuă să producă hormoni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ovarele:",
+        "answers":  [
+                        {
+                            "text":  "prin progesteronul secretat participă la faza secretorie a ciclului menstrual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni cu structură glicoproteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt legate de uter prin ligamentul ovarian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt organe retroperitoneale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt legate de uter prin ligamentul suspensor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Trompele uterine:",
+        "answers":  [
+                        {
+                            "text":  "au în structură fibre musculare netede care sunt alungite, cilindrice cu capetele ramificate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se întind de-a lungul limitei inferioare a ligamentului larg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă în apropierea ovarului o structură numită infundibul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin ampulă se deschid în cavitatea uterină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt susținute de ligamentul larg care prin mesovarium se leagă de ovar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "De uter se fixează următoarele structuri:",
+        "answers":  [
+                        {
+                            "text":  "ligamentul ovarian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentul suspensor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampula trompelor uterine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul larg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentul uterosacral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare cu privire la ciclul menstrual sunt false?",
+        "answers":  [
+                        {
+                            "text":  "dacă fecundația nu are loc, nivelul sanguin al progesteronului crește",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "faza proliferativă se derulează după ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "faza secretorie are loc postovulator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nivelul maxim de estrogeni este atins preovulator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă fecundația se produce, gonadotropina hipofizară va stimula corpul galben",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile următoare sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "creșterea bruscă a nivelului de LH stimulează ovulația",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în folicul, oocitul este înconjurat de coroana radiată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitul se găsește într-un spațiu plin cu celule numit antru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliculii primari sunt prezenți în ovare doar la pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dacă fecundația are loc, se va forma corpul alb",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la fecundație sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "de obicei, fecundația are loc la nivel uterin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după fecundație apare procesul de segmentare al zigotului în care celulele nou formate cresc în dimensiune și formează morula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "implantarea blastocistului se produce în aproximativ 15 zile după fecundație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după aproximativ 3 săptămâni de la fecundație, funcția endocrină a corpului galben este preluată de placentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zigotul este o celulă diploidă ce se află în trompele uterine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la sistemul reproducător feminin sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "dintr-un oocit secundar, prin cea de-a doua diviziune meiotică, se formează două ovule cu n cromozomi (haploide)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele Bartholin sunt glande parauretrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele mamare sunt de tip alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în partea inferioară a vaginului se găsește fornixul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LH-ul hipotalamic stimulează funcția endocrină a ovarului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații cu privire la sistemul reproducător feminin sunt false?",
+        "answers":  [
+                        {
+                            "text":  "areola mamară conține glande sudoripare și sebacee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH-ul are structură sterolică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "estrogenii inhibă producția FSH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menstruația marchează prima zi a unui nou ciclu menstrual",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perimetrul uterin se continuă cu mezoteliul ligamentului ovarian",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul reproducător feminin se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "coroana radiata este alcătuită din celule de susținere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH-ul are structură glicolipidică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "morula este formată din 8 celule rezultate din segmentarea zigotului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GnRH-ul hipofizar stimulează și producția de LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la pubertate, oocitul primar încheie prima fază a meiozei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații cu privire la sistemul reproducător feminin sunt false:",
+        "answers":  [
+                        {
+                            "text":  "labiile mari conțin glande ce secretă un fluid care le lubrifiază pe suprafața externă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "partea inferioară, bombată a corpului uterin se numește fund uterin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oxitocina stimulează contracțiile musculaturii striate a uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vaginul este situat anterior față de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactina este un hormon hipotalamic ce stimulează secreția laptelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri privind ovarul sunt corecte, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "are aproximativ 5 cm lungime și 2,5 cm lățime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "periferic conține corpul alb ce secretă hormoni - estrogen și progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat în apropierea peretelui lateral al cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarul are raport direct cu fimbriile trompei uterine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este menținut în poziție prin ligamentele ovarian și suspensor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte dintre organele sistemului reproducător feminin și funcțiile acestora:",
+        "answers":  [
+                        {
+                            "text":  "uterul - asigură implantarea blastocistului la nivelul endometrului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vaginul - prezintă o secreție acidă ce împiedică eliminarea mucoasei endometriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labia mică - formează marginile vestibulului și protejează deschiderea vaginului și a anusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarul - asigură producerea de hormoni sexuali feminini sub acțiunea LH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompa uterină - produce ovule și hormoni sexuali",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele raporturi anatomice sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "vezica urinară este situată posterior de simfiza pubiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rectul este situat anterior de osul sacru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anusul este situat anterior de labii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul este situat posterior de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vaginul este situat posterior de uretră",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri privind raporturile uterului și ovarului sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ligamentul ovarian este situat lateral față de uter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fimbriile trompei uterine sunt situate pe fața medială a ovarului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul larg este situat lateral față de uter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentul suspensor este situat lateral față de ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mesovarium este situat medial față de uter",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ciclul menstrual sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "durează, cu aproximație, 24 de zile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prima menstruație este denumită menarhă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încetarea acestuia duce la instalarea menopauzei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o fază secretorie înainte de ovulație și o fază proliferativă, după ovulație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe în momentul ovulației, marcând prima zi din ciclul menstrual următor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre trompele lui Falloppio se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "sunt localizate de-a lungul marginii superioare a ligamentului ovarian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul istmului tubar se deschid în cavitatea uterină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin contracția musculaturii parietale netede asigură peristaltismul necesar transportului ovulului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul capătului medial formează o structură cu aspect de pâlnie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în porțiunea infundibulului prezintă fimbrii",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura uterului intră:",
+        "answers":  [
+                        {
+                            "text":  "endometrul - ce conține stratul funcțional, mai gros, și stratul bazal profund, mai subțire",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "seroasa - care se continuă cu mezoteliul ligamentului larg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stratul bazal endometrial - ce se elimină dacă fecundația nu are loc",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule foliculare ce asigură secreția hormonilor sexuali feminini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miometrul - care este stratul mijlociu al peretelui uterin și este format dintr-un strat gros de mușchi neted",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "uretra se deschide la nivelul spațiului delimitat de labile mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ligamentele largi înglobează și rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezovarium leagă ovarul de ligamentul larg al uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ureterul traversează ligamentul larg al uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "labiile mari delimitează vestibulul vaginal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ciclul menstrual se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este influențat de secrețiile hormonale ovariene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovulația separă cele două faze - menstruală de cea proliferativă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul bazal endometrial este cel din care se va dezvolta un nou strat funcțional",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovulația se produce - de obicei - la începutul ciclului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în primele 5 zile - se desprinde stratul îngroșat al endometrului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vagin, următoarele enunțuri sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "se poate destinde în sus și înspre anteriorul cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă calea de expulzare a nou- născutului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timpul actului sexual este lubrifiat de secreția glandelor Skene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "depozitează spermatozoizii depuși prin actul sexual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are aproximativ 9 cm lungime și este blocat de himen, după începerea activității sexuale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ovare se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "conține foliculi ce se transformă în corp galben, după ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt organe retroperitoneale, localizate abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă foliculi ai căror celule înconjoară oocitul primar care se maturează înainte de ovulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni sexuali feminini, de natură proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă procesul de ovulație prin care oocitele sunt eliberate la fiecare 14 zile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ciclul menstrual implică:",
+        "answers":  [
+                        {
+                            "text":  "faza proliferativă - când se formează glande tubulare și aportul sanguin scade",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovulația - determinată de creșterea bruscă a LH și a nivelului de estrogen și progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "faza menstruală - când se elimină stratul funcțional endometrial, secrețiile glandulare, mucus și sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "faza secretorie - când corpul galben secretă progesteron și cantități mici de estrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eliberarea oocitului și transformarea foliculului în corp alb",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "formarea foliculului vezicular necesită aproximativ 14 zile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LH controlează modificările structurale și biochimice ale foliculului, transformându-l în structură glandulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în cazul producerii fecundației, corpul alb secretă hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oocitul primar este eliberat în cavitatea peritoneală de unde este preluat de fimbriile trompei uterine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oogeneza este procesul de formare a ovulelor diploide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați enunțurile corecte privind glanda mamară:",
+        "answers":  [
+                        {
+                            "text":  "este situată anterior de fascia superficială a mușchiului pectoral mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este formată din lobi care se reunesc la nivelul mamelonului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce lapte, după naștere, sub controlul unui hormon secretat de lobul posterior al glandei hipofize",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o glandă de tip alveolar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă glande sebacee și sudoripare la nivelul mamelonului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre gonade se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "sunt organe intraperitoneale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sub acțiunea LH secretă hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă hormoni sintetizați din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizate în pelvis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt vascularizate de artere cu origine în artera aortă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La ambele sexe, aparatul reproducător:",
+        "answers":  [
+                        {
+                            "text":  "produce gameții la nivelul gonadelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă celule care se divid prin meioză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă glande cu secreție lichidiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură producerea, nutriția și transportul celulelor reproducătoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizat în totalitate la nivelul pelvisului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ovarul:",
+        "answers":  [
+                        {
+                            "text":  "este susținut de ligamentul suspensor și cel ovarian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ intraperitoneal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă estrogen și progesteron ce se cuplează cu receptorii de pe suprafața celulelor corpului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă foliculi a căror transformare în corp galben induce ovulația sub acțiunea FSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă mezovarium, ce îl leagă de ligamentul larg al uterului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Asemănările dintre gonada masculină și cea feminină sunt:",
+        "answers":  [
+                        {
+                            "text":  "localizare în pelvis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venos, se drenează în vena azygos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află sub controlul unor hormoni secretați de adenohipofiză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producția de hormoni sintetizați din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dimensiuni aproximativ egale - 2,5/5 cm",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierile corecte referitoare la glandele active la nivelul aparatului reproducător:",
+        "answers":  [
+                        {
+                            "text":  "glanda prostatică - 50% din volumul lichidului seminal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele vestibulare - lubrifierea uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele bulbo-uretrale - secreție alcalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande tubulare - faza proliferativă a ciclului menstrual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande apocrine - secreție lactată sub acțiunea oxitocinei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul testiculului sunt prezente următoarele structuri:",
+        "answers":  [
+                        {
+                            "text":  "mușchiul dartos care prin contracție este responsabil de încrețirea pielii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule sustentaculare cu rol în spermatogeneză, sub controlul LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent care ajunge pe fața posterioară a vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubi seminiferi în care spermatogoniile inițiază spermatogeneza sub control FSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule interstițiale a căror secreție se află sub control prin feed-back negativ",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

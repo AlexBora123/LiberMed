@@ -1,0 +1,2377 @@
+﻿[
+    {
+        "question":  "Identificați enunțul corect referitor la sistemul limfatic:",
+        "answers":  [
+                        {
+                            "text":  "se formează în țesuturi și se îndreaptă spre inimă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasele limfatice au numeroase valve, care favorizează curgerea limfei dinspre inimă spre țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură circulația bidirecțională a limfei, de la inimă și către inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înainte de a ajunge la inimă, toată limfa ajunge în vena subclaviculară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capilarele care aparțin acestui sistem sunt identice structural cu cele sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre lichidul care circulă prin vasele limfatice se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "se numește lichid interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se numește sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se numește ser sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traversează unul sau mai mulți noduli limfatici de pe traiectul unei vene mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se numește limfă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Lichidul care circulă prin vasele limfatice are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul tractului gastrointestinal are aspect și consistență lăptoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dacă vasele limfatice sunt blocate, limfa se reîntoarce în celulele care au produs-o",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține limfocite și monocite care sunt preluate din spațiul interstițial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are un conținut identic cu cel al sângelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa din vasele limfatice se varsă în artere și de acolo în inimă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nodulii limfatici pot fi localizați:",
+        "answers":  [
+                        {
+                            "text":  "în profunzimea parenchimului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe traiectul venelor din creier",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în profunzimea țesutului cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe traiectul vaselor limfatice mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de o parte și de alta a capilarului limfatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați enunțul corect referitor la nodulii limfatici:",
+        "answers":  [
+                        {
+                            "text":  "vasul limfatic care intră în nodul limfatic se numește eferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este locul în care celulele sistemului imun înglobează agenții patogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt organe care aparțin sistemului nervos autonom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o zonă centrală numită cortex în care găsim un număr mare de limfocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul lor se produce filtrarea sângelui înainte de a ajunge la inimă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Regiunea centrală a nodulului limfatic are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "se mai numește și zona medulară care conține mai puține limfocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extensii ale capsulei împart această zonă în lobuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele care predomină în această zonă sunt limfocitele T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține grupuri de limfocite organizate în foliculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este zona în care se controlează producția și maturarea limfocitelor T",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul este considerat o glandă endocrină, deoarece produce și secretă:",
+        "answers":  [
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tirozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timozine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prostaglandine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfocitele T au această denumire deoarece:",
+        "answers":  [
+                        {
+                            "text":  "se produc la nivelul timusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se maturizează și se specializează în tiroidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se maturizează și se specializează în timus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produc în tiroidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se maturizează și se specializează în talamus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Agregatele de țesut limfoid localizate sub osul palatin se numesc:",
+        "answers":  [
+                        {
+                            "text":  "plăcile lui Peyer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele linguale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele palatine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele faringiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele adenoide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul corect referitor la splină:",
+        "answers":  [
+                        {
+                            "text":  "este un organ pereche dispus de-a lungul marilor vase de sânge din cavitatea abdominală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol important în distrugerea hematiilor și recuperarea fierului din hemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria în care vasele mari intră și ies din splină se numește sinus limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este împărțită în lobuli, care conțin celule de suport și limfocite T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după vârsta de un an, splina începe să se atrofieze",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cele 2 tipuri principale de celule ale sistemului imun din nodulii limfatici sunt:",
+        "answers":  [
+                        {
+                            "text":  "eritrocitele și trombocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enterocitele și eritrocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele endoteliale și timocitele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neutrofilele și macrofagele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitele T și limfocitele B",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți enunțul corect referitor la sistemul limfatic:",
+        "answers":  [
+                        {
+                            "text":  "fibrele de reticulină din nodul limfatic reprezintă suportul pentru neutrofile și eritrocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasele limfatice aduc limfa la țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit din vase de sânge, plasmă și elemente figurate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "splina este un organ cu rol determinant în digestie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componentele sistemului imun sunt transportate atât prin sânge, cât și prin vasele limfatice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celula imună care se maturizează în timus este:",
+        "answers":  [
+                        {
+                            "text":  "monocitul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "leucocitul neutrofil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "leucocitul eozinofil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocitul T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitul B",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următoarele procese se produce în timus:",
+        "answers":  [
+                        {
+                            "text":  "controlează dezvoltarea și maturarea limfocitelor T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportul limfa de la țesuturile periferice către venele sistemului cardio-vascular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monitorizează compoziția limfei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă tiroxină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele imune înglobează agenții patogeni și generează un răspuns imun",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cea mai scăzută celularitate la nivelul nodulului limfatic o găsim în:",
+        "answers":  [
+                        {
+                            "text":  "folicul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capsulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortex",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hil",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care tip de țesut conjunctiv se găsește la nivelul nodului limfatic:",
+        "answers":  [
+                        {
+                            "text":  "țesut conjunctiv pigmentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilaj hialin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv dens",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cartilaj fibros",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut conjunctiv reticulat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Un nod limfatic cervical se poate tumefia datorită:",
+        "answers":  [
+                        {
+                            "text":  "unei infecții a amigdalelor palatine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unei mușcături de căpușe în zona capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unei infecții dentare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unei infecții la nivelul urechii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate variantele sunt corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Centrii germinativi ai foliculului limfatic conțin predominant:",
+        "answers":  [
+                        {
+                            "text":  "neutrofile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osteocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule endoteliale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfocite B",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritrocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasele limfatice au următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "cel mai mare vas limfatic din organism este ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "preiau cea mai mare parte a fluidelor filtrate în spațiile intercelulare pentru a le transporta în sistemul circulator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diametrul vaselor limfatice crește de la țesuturi către ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă limfă care este filtrată în nodul limfatic de pe traiectul vaselor mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "iau naștere ca o rețea de capilare limfatice în țesuturi",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele limfatice au următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "fluxul circulator prin capilarele limfatice este orientat dinspre capilare spre țesut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "preiau o mică parte din fluidul tisular drenat la nivel de capilar sanguin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din cauza permeabilității scăzute prin capilarele limfatice nu se transportă proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt mai puțin permeabile decât capilarul sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează o rețea de vase microscopice la nivelul fiecărui țesut",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre vasele limfatice sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "toate vasele limfatice se varsă în vena subclaviculară dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iau naștere la nivelul inimii de unde pleacă ductul toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul limfatic drept este vasul care drenează limfa din jumătatea supradiafragmatică dreaptă a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul toracic se formează în cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se numesc vase limfatice aferente cele care părăsesc nodulii limfatici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasele limfatice au următoarele caracteristici anatomice și funcționale:",
+        "answers":  [
+                        {
+                            "text":  "au pereții groși și impermeabili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ca și capilarele sanguine transportă limfă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe traiectul vaselor limfatice mari se găsesc noduli limfatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin în structura lor un strat endotelial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vasele limfatice care intră într-un nodul limfatic sunt vase aferente",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasele limfatice au următoarele caracteristici morfo-funcționale:",
+        "answers":  [
+                        {
+                            "text":  "vasele limfatice sunt adaptate pentru îndepărtarea moleculelor mici, în special a electroliților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția mușchilor striați exercită presiune asupra vaselor limfatice și ajută curgerea limfei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă valve care asigură curgerea limfei într-o singură direcție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul toracic preia limfa de la nivelul membrelor inferioare, abdomenului și jumătatea supradiafragmatică stângă a corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valvele din vasele limfatice previn refluarea limfei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asocierile corecte privitoare la locul de origine al limfei și vasul limfatic mare care o preia:",
+        "answers":  [
+                        {
+                            "text":  "hemitoracele stâng - ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrele inferioare - ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrul superior drept - ductul toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abdomen - ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "partea dreaptă a feței și a capului - ductul limfatic drept",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ductul toracic se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "primește limfa din zona subdiafragmatică și jumătatea stângă supradiafragmatică a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează în encefal și are traseu descendent în torace",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un vas limfatic mai mic decât ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își golește conținutul în vena subclaviculară dreapă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în cavitatea abdominală și are traseu ascendent în torace",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre ductul limfatic drept se pot face următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "drenează limfa din jumătatea dreaptă supradiafragmatică a organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "își golește conținutul în vena subclaviculară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este cel mai mare vas limfatic din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe măsură ce se apropie de gât se curbează spre stânga",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "își golește conținutul în sistemul cardiovascular la nivelul venei subclaviculare drepte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nodulii limfatici pot fi localizați:",
+        "answers":  [
+                        {
+                            "text":  "pe traiectul vaselor limfatice din zona laterală a gâtului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe traiectul vaselor limfatice din axilă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe traiectul vaselor limfatice din zonele inghinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în profunzimea parenchimului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în profunzimea țesutului cardiac",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În structura nodulilor limfatici găsim:",
+        "answers":  [
+                        {
+                            "text":  "lobuli delimitați de extensii ale capsulei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinusuri limfatice în zona medulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un număr mare de limfocite B care se formează la acest nivel",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o regiune externă numită cortex, care conține foliculi și centri germinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre de reticulină care formează o rețea de suport pentru limfocitele B și T",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nodulul limfatic de pe traiectul vaselor limfatice mari are următoarele funcții:",
+        "answers":  [
+                        {
+                            "text":  "monitorizează compoziția limfei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează proteine de tipul imunoglobulinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele sistemului imun de la acest nivel înglobează agenții patogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "generează celule ale sistemului imun din elemente stem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează dezvoltarea și maturarea limfocitelor T",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Principalele organe ale sistemului limfatic și funcțiile lor sunt:",
+        "answers":  [
+                        {
+                            "text":  "ganglionii de pe rădăcinile dorsale ale nervilor spinali cu funcție senzitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul limfatic de pe traiectul vaselor limfatice mari cu rol în controlul compoziției limfei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aglomerările de țesut limfatic din peretele tractului intestinal cu rol în imunitate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina cu rol de monitorizare a sângelui circulant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul este controlează dezvoltarea și maturarea limfocitelor B",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul este un organ:",
+        "answers":  [
+                        {
+                            "text":  "care aparține sistemului limfatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "care aparține și sistemului endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "localizat în mediastin, între plămâni și în spatele sternului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "format din celule de suport și limfocite B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "situat în partea superioară a faringelui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre timus sunt corecte următoarele enunțuri:",
+        "answers":  [
+                        {
+                            "text":  "în timpul dezvoltării fetale este un organ cu 2 lobi, mai mare decât la un copil de 3 ani",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are o structură foarte asemănătoare cu a splinei și a nodulilor limfatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la pubertate devine un organ cu dimensiuni foarte mici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din timus, majoritatea globulelor roșii migrează în nodulii limfatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel lui, limfocitele T primitive se transformă în limfocite T mature",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți formulările corecte despre structurile limfoide:",
+        "answers":  [
+                        {
+                            "text":  "amigdalele secretă hormoni care contribuie la maturarea limfocitelor T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "splina servește drept depozit de sânge și conține limfocite și eritrocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul este organul în care limfocitele T primitive se transformă în limfocite T mature",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aria în care vasele mari intră și ies din splină se numește hil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la adult, timusul este un organ relativ mare, bilobat, localizat ventral față de stern",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Întoarcerea limfei prin vasele limfatice este favorizată de:",
+        "answers":  [
+                        {
+                            "text":  "prezența valvelor care nu permit refluarea limfei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de contracția mușchilor striați din pereții vaselor limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diferența de presiune dintre capătul arterial și venos al circulației sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea scăzută din ventriculul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea exercitată de contracția mușchilor scheletici asupra pereților vaselor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre edem sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "apare și când mișcarea sângelui în vene este lacunară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reprezintă o acumulare a lichidului interstițial în spațiile intercelulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apare dacă vasele limfatice sunt blocate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tumefierea unei zone este semn de edem",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce când scade cantitatea de proteine din spațiul interstițial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemul are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "drenajul limfatic al excesului de lichid din spațiile intercelulare nu asigură dispariția tumefierii care însoțește edemul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare când vasele limfatice nu pot prelua excesul de lichid din spațiul interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inflamația sau infecția nu reprezintă cauze de edem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este însoțit de tumefierea zonei în care se acumulează lichid în spațiul interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o cauză posibilă a edemului este creșterea concentrației de proteine în spațiile intercelulare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele mecanisme sunt implicate în producerea edemului:",
+        "answers":  [
+                        {
+                            "text":  "scăderea presiunii sângelui din sistemul arterial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea presiunii sângelui din vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea numărului de eritrocite din sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "blocarea vaselor limfatice de un proces infecțios",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atragerea apei de către proteinele în exces care trec în spațiul interstițial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre amigdale sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă agregate de țesut limfoid localizate sub epiteliul ce căptușește cavitatea orală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt structuri limfoide cu morfologie asemănătoare splinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "constituie agregate de țesut limfoid localizate sub epiteliul ce căptușește faringele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate în partea superioară a faringelui în cazul plăcilor lui Peyer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate sub osul palatin în cazul amigdalelor adenoide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Plăcile lui Peyer sunt:",
+        "answers":  [
+                        {
+                            "text":  "agregate sau aglomerări de țesut limfoid localizate sub osul palatin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aglomerări de țesut limfoid digestiv, cu densitate mare în ileon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "agregate sau aglomerări de țesut limfoid situate în profunzimea limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "agregate sau aglomerări de țesut limfoid situate în partea superioară a faringelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aglomerări de țesut limfoid localizate în peretele tractului intestinal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele funcții aparțin splinei:",
+        "answers":  [
+                        {
+                            "text":  "este unul dintre sediile în care se produce distrugerea eritrocitelor îmbătrânite sau deteriorate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formarea rețelei de fibrină sub influența factorilor coagulării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sintetizează hemoglobină utilizând fierul rezultat din metabolizarea hemoglobinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un rezervor de limfocite pentru organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "realizează sinteză de eritropoietină care stimulează producția de eritrocite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre splină sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "reciclează fierul care este transportat în măduva osoasă pentru noi sinteze de hemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține limfocite B și T pentru răspunsul imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "servește drept depozit de sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată supradiafragmatic, în porțiunea inferioară stângă a toracelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capsula splenică pătrunde în interior sub forma unor septuri care delimitează lobulii splenici",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți variantele corecte din formulările de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "în amigdalele palatine se maturizează limfocitele T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timusul are și rol endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele B se maturizează în timus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulii limfatici se găsesc în profunzimea parenchimului organelor mari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "splina este un organ limfoid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați răspunsurile corecte din enunțurile de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "plăcile lui Peyer sunt situate în peretele tractului intestinal, în special în ileon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul este un rezervor de sânge, la fel ca și splina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul limfatic sintetizează timozină care stimulează dezvoltarea limfocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după ce se maturizează în timus, majoritatea limfocitelor T migrează în nodulii limfatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina este localizată subdiafragmatic, în porțiunea superioară stângă a cavității abdominale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre structurile sistemului limfatic se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "este format din structuri diferite în care se generează celule care ajung apoi în sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timus ajung anumite celule limfopoietice care se maturează și se specializează în limfocite T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva osoasă roșie furnizează eritrocite care ajung în acest sistem",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulii limfatici inghinali se pot tumefia într-o infecție din apropiere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în nodulii limfatici se formează limfocite printr-un proces asemănător cu cel din măduva osoasă roșie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul limfatic (SL) are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "celulele care circulă prin limfă se formează în măduva osoasă roșie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele care circulă prin limfă se numesc globule albe sau leucocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele SL iau naștere în nodulii limfatici, timus și amigdale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fluidul tisular care intră într-un vas limfatic învecinat constituie plasma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele care circulă prin limfă realizează răspunsul organismului la agresiunea unor agenți patogeni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nodulii limfatici prezintă următoarele caracteristici anatomice și funcționale:",
+        "answers":  [
+                        {
+                            "text":  "vasele limfatice eferente aduc limfa în nodul pentru a fi filtrată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au o regiune centrală numită cortex, unde limfocitele sunt în cantitate mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asigură filtrarea limfei înainte ca aceasta să se întoarcă în sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are și rol endocrin, deoarece sintetizează hormoni care contribuie la maturarea limfocitelor T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în secțiune transversală prezintă o zonă aferentă prin care intră limfa",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele caracteristici le întâlnim la organele sistemului limfatic:",
+        "answers":  [
+                        {
+                            "text":  "nodulii limfatici sunt distribuiți în tot organismul, de-a lungul căilor limfatice mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina primește sânge prin intermediul arterei splenice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în timus, limfocitele sunt organizate în foliculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nodulul limfatic este locul în care celulele înglobează agenții patogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în peretele tractului intestinal, în special în ileon, există aglomerări de țesut limfoid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nodulul limfatic este locul unde:",
+        "answers":  [
+                        {
+                            "text":  "se filtrează limfa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele înglobează agenții patogeni și se generează răspunsul imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "plachetele sanguine se activează și formează cheaguri de sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se distrug hematiile îmbătrânite sau defecte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "migrează majoritatea limfocitelor T după ce s-au maturizat în timus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele formulări despre sistemul limfatic sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "prin vasele limfatice se transportă sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa este alcătuită dintr-un lichid derivat din lichidul interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca urmare a lipsei de drenaj a lichidului din spațiul interstițial se produce edemul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul toracic se formează în cavitatea toracică și are traseu ascendent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu există legături structurale sau funcționale ale sistemului limfatic cu sistemul imun",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vasele limfatice care ies din nodulii limfatici sunt:",
+        "answers":  [
+                        {
+                            "text":  "perforante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "centrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aferente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ductul toracic colectează limfa de la:",
+        "answers":  [
+                        {
+                            "text":  "membrul inferior drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrul inferior stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrul superior drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrul superior stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "întregul torace",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În splină este un rezervor de:",
+        "answers":  [
+                        {
+                            "text":  "limfocite B",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocite T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hematii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trombocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eritrocite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre circulația limfei sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "limfa care traversează nodulii limfatici iliaci drepți poate fi colectată de ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa care traversează nodulii limfatici cervicali drepți poate fi colectată de ductul toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa care traversează nodulii limfatici inghinali stângi poate fi colectată de ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa care traversează nodulii limfatici iliaci stângi poate fi colectată de ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfa care traversează nodulii limfatici axilari stângi poate fi colectată de ductul toracic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele structuri conțin celule limfoide:",
+        "answers":  [
+                        {
+                            "text":  "plăcile lui Peyer",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglionii paravertebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele palatine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "splina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nodulii limfatici sunt adevărate urmtoarele:",
+        "answers":  [
+                        {
+                            "text":  "prezintă limfocite atât în cortex cât și în medulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă atât arteriole aferente cât și eferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc atât la nivelul membrelor cât și al trunchiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au atât secreție endocrină cât și exocrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin atât limfocite B cât și limfocite T",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În homeostazia eritrocitelor, funcția principală a splinei este:",
+        "answers":  [
+                        {
+                            "text":  "legarea oxigenului de celulele îmbătrânite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția de eritropoietină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza de hemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fagocitarea eritrocitelor îmbătrânite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "generarea de eritrocite mature",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfa se varsă în sistemul sanguin la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "arterelor subclaviculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aortei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venelor subclaviculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ventriculului stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "arterei pulmonare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Drenajul limfatic al jumătății stângi supradiafragmatice se realizează prin:",
+        "answers":  [
+                        {
+                            "text":  "vena jugulară internă dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena subclaviculară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena cavă superioară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fluxul limfatic este menținut unidirecțional prin:",
+        "answers":  [
+                        {
+                            "text":  "presiunea generată de atriul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valve și compresia musculară externă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diferența de presiune arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numai prin contracția diafragmului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracții proprii ale peretelui limfatic, similare miocardului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Predominanța limfocitelor B în nodul limfatic este caracteristică pentru zona:",
+        "answers":  [
+                        {
+                            "text":  "hilului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinusurilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medularei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrilor germinali corticali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vaselor aferente",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aspectul lăptos al limfei intestinale este consecința:",
+        "answers":  [
+                        {
+                            "text":  "prezenței bilirubinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stazei venoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorbției lipidelor reconstituite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterii numărului de leucocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemolizei locale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Artera splenică pătrunde în organ la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "amprentei gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "marginii anterioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centrului germinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hilului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "marginii convexe subdiafragmatice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri referitoare la sistemul limfatic sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "are rol în îndeplinirea reziduurlor metabolice de la nivelul țesuturilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol în transportul oxigenului prin eritrocitele vehiculate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un sistem bidirecțional, în care limfa formată în țesuturi se îndreaptă spre inimă și apoi se reîntoarce la țesuturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate vasele limfatice au traiect ascendent spre inimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa din țesuturi se varsă în circulația sângelui și se refolosește",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fluidul interstițial devine limfă atunci când:",
+        "answers":  [
+                        {
+                            "text":  "pătrunde în capilarele sanguine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se revarsă în splină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în capilarele limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este filtrat hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se combină cu bila",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele de reticulină din nodulul limfatic au rol de:",
+        "answers":  [
+                        {
+                            "text":  "suținere structurală a limfocitelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "drenaj limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreție hormonală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "producere a anticorpilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transport sanguin",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "După vârsta de un an, la nivelul timusului se produc următoarele modificări:",
+        "answers":  [
+                        {
+                            "text":  "formează limfocite T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "migrează în abdomen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "devine organ hematopoietic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe procesul de atrofie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește progresiv în dimensiune",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfa care traversează un nod limfatic prezintă următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "este filtrată și îmbogățită cu celule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se transformă în ultrafiltrat, înainte de a se reîntoarce în circulație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are aceeași compoziție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "devine lactescentă în toate organele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se transformă în plasmă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul este localizat în:",
+        "answers":  [
+                        {
+                            "text":  "craniu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pelvis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "abdomen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gât",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mediastin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Aglomerările de țesut limfoid care se găsesc în peretele ileonului sunt reprezentate de:",
+        "answers":  [
+                        {
+                            "text":  "amigdalele adenoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele linguale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plăcile lui Peyer",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele palatine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amigdalele faringiene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ductul toracic prezintă următoarele caracteristici anatomice:",
+        "answers":  [
+                        {
+                            "text":  "este situat anterior față de esofag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se varsă în subclaviculară dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în cavitatea abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are traiect ascendent în torace",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat dorsal față de esofag",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Drenajul limfatic al organismului se realizează astfel:",
+        "answers":  [
+                        {
+                            "text":  "zona subdiafragmatică este drenată de ductul limfatic drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "jumătatea stângă supradiafragmatică este drenată de ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zona subdiafragmatică este drenată de ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "jumătatea dreaptă supradiafragmatică este drenată de ductul limfatic drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "membrele inferioare sunt drenate de ramuri ale ductului limfatic drept",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Limfa diferă de plasma sanguină prin:",
+        "answers":  [
+                        {
+                            "text":  "absența substanțelor eliberate de celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "compoziția exclusiv lipidică a limfei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proveniența din filtrarea capilară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absența totală a celulelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezența în cantitate mai mare a microorganismelor reținute de celulele imune",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul fetal este caracterizat prin:",
+        "answers":  [
+                        {
+                            "text":  "structură bilobată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compartimentare în corticală și medulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atrofie marcată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "localizare de o parte și de alta a hipofizei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dimensiuni relativ mari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cortexul nodulului limfatic are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "predominanța limfocitelor B în centrii germinali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "densitate crescută de limfocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezența foliculilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "localizare centrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absența limfocitelor T",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre amigdale sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "sunt reminiscențe primare fără un rol specific",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate sub epiteliul cavității orale și al faringelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc mai multe tipuri de hormoni, ca timizina și tiroxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ formațiuni situate sub osul palatin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au o structură alveolară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reintegrarea limfei în circulația sanguină se realizează prin:",
+        "answers":  [
+                        {
+                            "text":  "vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera pulmonară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venele pulmonare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena subclaviculară dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductele limfatice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul limfatic are rol în:",
+        "answers":  [
+                        {
+                            "text":  "susținerea răspunsului imun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea leucocitelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea echilibrului lichidian al organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "îndepărtarea proteinelor din spațiul interstițial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglarea secreției endocrine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Comparativ cu capilarele sanguine, capilarele limfatice au următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "permit drenajul moleculelor proteice mai mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au perete muscular dezvoltat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu au perete endotelial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se interpun între o arteriolă și o venulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt mai permeabile",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la limfa de la nivelul intestinului se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "conține o cantitate mare de lipide reconstituite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se drenează direct în vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "revine în sânge prin ductul toracic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are un aspect lăptos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un lichid acelular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre chiliferul central sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "este un vas limfatic situat în centrul vilozității intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transportă sânge cu conținut mare de CO\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un vas limfatic care se varsă în venele din vecinătate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizat în mucoasa stomacului și preia chimul gastric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă limfă cu conținut mare de lipide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți rolurile splinei din enunțurile de mai jos:",
+        "answers":  [
+                        {
+                            "text":  "reciclează fierul și îl trimite la ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează și eliberează eritropoietină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un depozit de sânge cu conținut mare de eritrocite și limfocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "realizează maturarea și dezvoltarea limfocitelor T",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fagocitează eritrocitele îmbătrânite",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracteristicile generale ale sistemului limfatic includ:",
+        "answers":  [
+                        {
+                            "text":  "circulație închisă, cu o pompă centrală, asemănătoare inimii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "implicare în apărarea organismului împotriva agenților patogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flux unidirecțional, dinspre periferie spre centru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producție de globule albe, în special limfocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reintegrarea fluidului interstițial în circulație",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul inflamației, acumularea lichidiană - edemul - este favorizată de:",
+        "answers":  [
+                        {
+                            "text":  "atragerea osmotică a apei de către proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trecerea proteinelor în spațiile intercelulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea vitezei de circulație a sângelui în vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "accelerarea drenajului limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea permeabilității capilare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri referitoare la fibrele de reticulină din nodul limfatic sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "formează o rețea de suport pentru limfocitele B și T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează o rețea conjunctivă internă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează capsula externă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "delimitează centrii germinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă anticorpi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul limfatic este alcătuit din următoarele componente:",
+        "answers":  [
+                        {
+                            "text":  "artere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sânge",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vase limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele formulări constituie relații ale sistemului limfatic cu sistemul circulator:",
+        "answers":  [
+                        {
+                            "text":  "sistemul limfatic contribuie la menținerea volumului plasmatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu există nicio relație între cele două sisteme",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin limfa vehiculată, sistemul limfatic completează volumul circulator",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presiunea necesară circulației limfei este creată de un organ propulsor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfa vehiculată de sistemul limfatic revine în sânge",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemul apare în contextul:",
+        "answers":  [
+                        {
+                            "text":  "creșterii vitezei de reîntoarcere a sângelui prin marile vene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stazei venoase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scăderii permeabilității capilarelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "blocajului limfatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inflamației",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele sistemului imun sunt transportate prin:",
+        "answers":  [
+                        {
+                            "text":  "vase limfatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "căile biliare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Splina prezintă relații anatomice cu:",
+        "answers":  [
+                        {
+                            "text":  "ficatul prin fața convexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stomacul, prin partea concavă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intestinul gros, la acest nivel având formă convexă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragmul prin partea concavă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rinichiul stâng, prin partea concavă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Capsula splenică are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "conține centri germinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "delimitează splina la exterior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "compartimentează complet organul în lobuli independenți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuită din țesut conjunctiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trimite septuri scurte în interior",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele aspecte structurale și funcționale se regăsesc la nivelul splinei:",
+        "answers":  [
+                        {
+                            "text":  "este un depozit de celule sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este structurată în lobuli splenici, asemănător nodulului limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este localizată subdiafragmatic, în partea superioară stângă a cavității abdominale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe fața concavă prezintă amprenta hepatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine în formarea globulelor roșii prin sinteza de eritropoietină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Edemul poate fi explicat prin următoarele mecanisme:",
+        "answers":  [
+                        {
+                            "text":  "scăderea presiunii osmotice interstițiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea drenajului limfatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "blocaj limfatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "extravazarea proteinelor în inflamație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "încetinirea fluxului venos",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În cazul unei răni la nivelul regiunii superioare a coapsei, nodulii limfatici care se tumefiază și se pot palpa sunt situați:",
+        "answers":  [
+                        {
+                            "text":  "în grupul de noduli limfatici situați în amonte de rană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în fosa poplitee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivel inghinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în grupul de noduli limfatici situați în aval de rană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în fosa cubitală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Timusul este considerat și glandă endocrină deoarece:",
+        "answers":  [
+                        {
+                            "text":  "secretă hormoni implicați în maturarea limfocitelor T",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "filtrează sângele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă hormoni steroizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce timozine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ductul toracic are un traiect:",
+        "answers":  [
+                        {
+                            "text":  "anterior față de vertebre",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lateral față de stern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dorsal față de esofag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "exclusiv abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ascendent în torace",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

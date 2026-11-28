@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Despre mușchi este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "prin contracție izometrică, mușchiul efectuează lucru mecanic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "durata secusei variază proporțional cu intensitatea stimulului aplicat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul biceps brahial se află medial față de mușchiul semitendinos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "graficul tetanosului incomplet exprimă sumația secuselor la stimularea cu frecvența de 10–20 stimuli/secundă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul orbicular este un mușchi pereche",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alveola este tapetată de:",
+        "answers":  [
+                        {
+                            "text":  "epiteliu simplu pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epiteliu de tranziție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu simplu cubic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu pseudostratificat cilindric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliu simplu cilindric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "fasciculele gracilis și cuneat se pot observa la nivelul T9",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "25% din fibrele fasciculului piramidal au o viteză de conducere a impulsului nervos de 100 m/s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculele corticospinale influențează reflexul de defecație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fasciculul rubrospinal face sinapsă cu neuronii motori ipsilaterali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt false",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sternul:",
+        "answers":  [
+                        {
+                            "text":  "apendicele xifoid se articulează cu coastele false",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manubriul sternal se articulează cu claviculele și cu prima pereche de coaste",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un os nepereche, cartilaginos până în jurul vârstei de 40 de ani",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat pe linia medială a toracelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține măduvă roșie hematogenă numai la copil",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt eronate, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "pentru o persoană cu 12 g de hemoglobină/dL sânge, sângele arterial poate transporta maximum 1,6 dL O₂/L sânge",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfocitele B și T au rolul de a induce răspunsurile imune specifice cu ajutorul unor mecanisme interdependente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din reziduu uscat al plasmei sangvine, substanțele anorganice reprezintă 1%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "regula transfuziei interzice întâlnirea dintre aglutininele din plasma donatorului cu aglutinogenele din plasma primitorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "însumarea biocurenților de depolarizare și repolarizare reprezintă electrocardiograma",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Coeficientul de utilizare al oxigenului, în timpul efortului fizic, poate crește cu:",
+        "answers":  [
+                        {
+                            "text":  "15%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "10%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "12%",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5%",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nicio variantă corectă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ramura maxilară a nervului V se distribuie la următoarele structuri, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "musculatura feței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "musculatura extrinsecă a ochiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornee",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "posteriorul mucoasei nazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "jumătatea inferioară a scleroticii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu poate avea rol de transport epiteliul:",
+        "answers":  [
+                        {
+                            "text":  "pseudostratificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratificat pavimentos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cubic simplu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratificat cilindric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cilindric simplu",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele momente precede deschiderea valvelor atrio-ventriculare:",
+        "answers":  [
+                        {
+                            "text":  "faza de contracție izovolumetrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zgomotul sistolic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistola atrială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diastola izovolumetrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nicio variantă corectă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre reproducere:",
+        "answers":  [
+                        {
+                            "text":  "nașterea constă în expulzia produsului de concepție ajuns la termen, după aproximativ 180 de zile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "testiculul și medulosuprarenala au aceeași origine embrionară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fecundația propriu-zisă are loc în trompa uterină, în apropierea capătului ei dinspre ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru fecundarea ovocitului sunt necesari mai mulți spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pronucleul masculin este dat de flagelul spermatozoidului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nucleu este greșit să afirmăm că:",
+        "answers":  [
+                        {
+                            "text":  "formează cromozomi alcătuiți din proteine nonhistonice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dimensiunea nucleului poate fi în raport de 4/14 cu citoplasma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dimensiunile nucleului pot varia cu până la 17\u0026micro;",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana nucleară are o structură dilaminară, constituită din două foițe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "matricea citoplasmatică prezintă ribozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Menținerea unui echilibru între procesele de catabolism și cele de anabolism proteic este realizată de următorii factori, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "glandele endocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aportul alimentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cheltuiala energetică a organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "metabolismul energetic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre osteogeneză este corectă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "în jurul vârstei de 12–14 ani epifizele se sudează la diafize",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osificarea de membrană este encondrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilajul articular rămâne după ce procesul de creștere a încetat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea în lungime a osului se realizează prin osificare desmală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "punctele de osificare primară apar mai întâi în epifize",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre analizatorul olfactiv este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "axonii deutoneuronului se proiectează în lobul temporo-occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele bipolare au o dendrită scurtă și groasă, care se termină cu o veziculă, bulbul olfactiv, prevăzută cu cili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii fac parte din categoria chemoreceptorilor și ocupă partea antero-superioară a foselor nazale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dendritele deutoneuronului traversează lama ciuruită a etmoidului și fac sinapsă cu axonii protoneuronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nicio variantă corectă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre lipide este greșit să afirmăm că:",
+        "answers":  [
+                        {
+                            "text":  "secreția biliară nu are ca rezultat final acizi grași și glicerol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aportul de lipide variază între aproximativ 1–6,6 g/oră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o vitamină antixeroftalmică intră în alcătuirea miceliilor și se absoarbe împreună cu celelalte lipide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele, pentru a ajunge la inimă, trec prin vena cavă superioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trigliceridele, fosfolipidele și colesterolul se combină cu lipidele din epiteliul celulelor intestinale, constituind chilomicroni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonul de inhibare a secreției de MSH este secretat de:",
+        "answers":  [
+                        {
+                            "text":  "glanda pituitară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda pineală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroidă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "scăderea pH-ului plasmatic determină scăderea capacității hemoglobinei de a lega oxigenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presiunea parțială a CO₂ în sângele din capilarele pulmonare este de 40 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația gazelor în aerul alveolar nu este diferită de cea din aerul atmosferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare 100 ml de sânge eliberează la țesuturi, în repaus, câte 70 ml de O₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în mod normal, există 12–15 mg de hemoglobină/dl sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Durata totală a secusei musculare este de:",
+        "answers":  [
+                        {
+                            "text":  "0,04 s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,01 s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,1 s",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "0,5 s",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,05 s",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Numărul nervilor cranieni ce conțin fibre motorii cu originea reală în punte:",
+        "answers":  [
+                        {
+                            "text":  "6",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Infertilitatea masculină poate fi cauzată de:",
+        "answers":  [
+                        {
+                            "text":  "hiperprolactinemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "leziuni ale sistemului port hipotalamo-hipofizar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipocolesterolemie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sindromul Cushing",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este corect să se afirme:",
+        "answers":  [
+                        {
+                            "text":  "aparatul dioptric ocular funcționează ca o lentilă convergentă cu o putere maximă de refracție de 40 de dioptrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuronii bipolari (receptori tonici) se adaptează în timpul aplicării stimulului odorant",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "receptorii gustativi sunt stimulați chimic de excitanți care vin în contact cu dendritele lor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "când capul și corpul suferă accelerări liniare, forțele de inerție împing otolitele (mai dense decât endolimfa) în direcția vectorului gravitațional",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fasciculele ce traversează tot trunchiul cerebral sunt:",
+        "answers":  [
+                        {
+                            "text":  "lemniscul medial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fasciculele sensibilității termice și dureroase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fasciculele spinocerebeloase dorsale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculele sensibilității kinestezice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul conjunctiv în care predomină componenta fibrilară reticulată intră în structura unor organe care:",
+        "answers":  [
+                        {
+                            "text":  "produc gamma-globuline",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au rol de barieră în răspândirea infecțiilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intervin în metabolismul fierului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au acțiune antigonadotropă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sinartrozele prezintă următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "nu posedă cavitate articulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt articulații imobile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "execută mișcări foarte reduse",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt articulații fixe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre hormoni este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "catecolaminele favorizează glicogenoliza și lipogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH-ul are efecte lipolitice și, din punct de vedere protidic, favorizează procesele de anabolism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagonul stimulează gluconeogeneza și glicogenogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din punct de vedere protidic, cortizolul stimulează procesele de anabolism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru afecțiunea endocrină ce se prezintă cu tahicardie și exoftalmie se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "astenia fizică și intoleranța la frig sunt alte simptome caracteristice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produce alterarea statusului mintal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valoarea TSH-ului este scăzută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "consumul bazal de energie poate să depășească 3500 kcal/zi pentru o persoană ce cântărește 90 de kg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la lipide, este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "prin degradarea unui gram de lipide se eliberează 9,3 kcal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin degradarea unui gram de glucide sau proteine se eliberează 4,1 kcal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele au rol de izolator termic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipidele aflate în organism reprezintă o rezervă energetică de aproximativ 50.000 cal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O secțiune la nivelul tractului optic stâng va afecta:",
+        "answers":  [
+                        {
+                            "text":  "hemiretina stângă nazală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemiretina stângă temporală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "totalitatea ochiului stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hemiretina dreaptă nazală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii cranieni:",
+        "answers":  [
+                        {
+                            "text":  "fibrele parasimpatice ale nervilor VII culeg excitațiile gustative de la nivelul limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul III are toate componentele cu originea în mezencefal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele senzoriale ale nervilor pneumogastrici se termină în nucleul solitar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componenta motorie a perechii IX are originea în nucleul ambiguu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele ganglionare din structura retinei fac sinapsă cu:",
+        "answers":  [
+                        {
+                            "text":  "celulele orizontale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele bipolare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele amacrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele fotoreceptoare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Accelerarea activității osteoclastice poate fi determinată de:",
+        "answers":  [
+                        {
+                            "text":  "diabet insipid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipersecreție corticosuprarenaliană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipertiroidism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipersecreția estrogenilor și testosteronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre glicoliză sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "prin desfacerea a 7 molecule de glucoză se obțin 14 molecule de acid piruvic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în urma glicolizei unei molecule de glucoză rezultă 34 molecule de ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în urma ciclului acizilor tricarboxilici rezultă și hidrogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "66% din energia furnizată de un mol de glucoză se transformă în căldură",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Avortul spontan desemnează pierderea sarcinii, cel mai adesea în primul trimestru. Cauzele pot fi:",
+        "answers":  [
+                        {
+                            "text":  "utilizarea contraceptivelor înainte de sarcină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "a doua sarcină a mamei Rh- cu fătul Rh+",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovocitul nu a fost nidat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vârsta mamei înaintată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubilor uriniferi se secretă:",
+        "answers":  [
+                        {
+                            "text":  "calciu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sodiu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amoniac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "PTH:",
+        "answers":  [
+                        {
+                            "text":  "în hipersecreție determină tulburări ale tractului genito-urinar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produce hiperfosfatemie cauzată de reabsorbția Ca\u003csup\u003e2+\u003c/sup\u003e în tubii distali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "induce la nivel renal creșterea activării vitaminei D₃",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hipercalcemia este rezultatul efectelor conjugate ale PTH prin activarea osteoblastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la câmpul vizual binocular:",
+        "answers":  [
+                        {
+                            "text":  "imaginile formate pe retina fiecărui ochi formează o imagine unică pe scoarță",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "orice obiect aflat în câmpul vizual formează câte o imagine pe retina fiecărui ochi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul de fuziune corticală este posibil numai dacă imaginile retiniene se formează în punctele corespondente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul de fuziune a imaginii începe la nivelul corpilor geniculați mediali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stomacul are raport cu următoarele organe:",
+        "answers":  [
+                        {
+                            "text":  "splină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "jejun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rinichiul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre analizatorul vizual este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "pentru ochiul miop, imaginea se formează în fața retinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pentru ochiul hipermetrop, imaginea se formează posterior de retină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ochiul emetrop poate vedea clar la infinit fără efort de acomodare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "imaginea formată pe retină este reală, micșorată și răsturnată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre enzimele tubului digestiv și produsele rezultate nu se poate afirma:",
+        "answers":  [
+                        {
+                            "text":  "maltoza acționează asupra maltazei, rezultând glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "labfermentul transformă cazeinogenul insolubil în paracazeinat de calciu solubil, în prezența Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ptialina acționează asupra amidonului preparat, rezultând maltază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în urma acțiunii fiecărei lipaze gastrice, lipazei din sucul pancreatic sau din cel subțire, rezultă întotdeauna acizi grași și glicerol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pentru ca o persoană să fie fertilă, trebuie:",
+        "answers":  [
+                        {
+                            "text":  "ca la 9,5 mL spermă să se afle minimum 180 de milioane de spermatozoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca la 3,5 mL spermă să se afle minimum 70 de milioane de spermatozoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca la 5 mL spermă să se afle minimum 100 de milioane de spermatozoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca la 8 mL spermă să se afle maximum 160 de milioane de spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oul reprezintă o sursă pentru următoarele vitamine:",
+        "answers":  [
+                        {
+                            "text":  "cobalamină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tocoferol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "retinol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calciferol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În 24 de ore se elimină:",
+        "answers":  [
+                        {
+                            "text":  "300 mg HCO₃⁻",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1,8 L de apă, în prezența ADH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "20–25 L de apă, în absența ADH-ului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "200 mg Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la fasciculii măduvei spinării, următoarele afirmații sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "fasciculul rubrospinal are raport cu fasciculul spinocerebelos direct",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculul spinotalamic ventral are raport cu fasciculul tectospinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculul spinotalamic lateral are raport cu alte 5 fascicule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fasciculul reticulospinal se află medial față de fasciculul cuneat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la țesuturi, sunt adevărate următoarele afirmații, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "aponevroza lombară este alcătuită din țesut conjunctiv moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana alveolo-capilară prezintă epiteliu alveolar și capilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pavilionul urechii prezintă țesut conjunctiv moale elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din structura oseinei fac parte și proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Perioada refractară absolută:",
+        "answers":  [
+                        {
+                            "text":  "cuprinde depolarizarea, ieșind astfel K\u003csup\u003e+\u003c/sup\u003e din celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se datorează activării canalelor pentru Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde panta ascendentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cuprinde panta descendentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la valorile elementelor figurate este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "45×10⁹ hematii/mL la femei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "15×10⁸ – 30×10⁸ plachete sangvine/mL",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5×10⁶-10⁷ leucocite/mL",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "50×10⁹ hematii/mL la bărbați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre gonada feminină este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "venele ovariene sunt drenate de vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe suprafața superioară și inferioară se prind o serie de ligamente, prin care este legată de organele vecine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fața mediană este acoperită de pavilionul trompei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la ovulație elimină ovocitul de ordinul 2",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următorii nervi cranieni inervează limba:",
+        "answers":  [
+                        {
+                            "text":  "nervii vagi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii hipogloși",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii glosofaringieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervii faciali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat că există:",
+        "answers":  [
+                        {
+                            "text":  "în SNV sinapse de tip chimic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în SNC sinapse de tip electric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în mușchiul neted sinapse de tip chimic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în miocard sinapse de tip electric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fibrele vegetative parasimpatice inervează următoarele organe:",
+        "answers":  [
+                        {
+                            "text":  "esofagul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o mică parte din mușchii striați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glanda lacrimală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandele submandibulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tonusul musculaturii netede a pereților arterelor depinde de:",
+        "answers":  [
+                        {
+                            "text":  "activitatea nervilor parasimpatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presiunea arterială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activitatea unor mediatori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "concentrația locală a unor metaboliți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cu privire la aparatul genital feminin, este greșit să afirmăm că:",
+        "answers":  [
+                        {
+                            "text":  "ovulul eliminat la ovulație poate fi fecundat până în 72 de ore",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maturarea foliculului este stimulată de FSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele Leydig secretă hormoni androgeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glanda mamară reprezintă mamela",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesutul fibros este:",
+        "answers":  [
+                        {
+                            "text":  "țesut semidur",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesut dur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut muscular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesut moale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Electromiograma se obține prin înregistrarea:",
+        "answers":  [
+                        {
+                            "text":  "activității electrice a unui mușchi întreg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activității electrice a unităților motorii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "componentelor secusei musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lucrului mecanic realizat de fibra musculară striată în timpul contracției izometrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Necesită hidroliza ATP-ului:",
+        "answers":  [
+                        {
+                            "text":  "intrarea K\u003csup\u003e+\u003c/sup\u003e în celulă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "una dintre acțiunile PTH-ului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intrarea predecesorului hormonilor CSR în celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intrarea Na\u003csup\u003e+\u003c/sup\u003e în celulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ajung în girul postcentral al lobului parietal:",
+        "answers":  [
+                        {
+                            "text":  "fasciculele corticonucleare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele fascicule ale sensibilității protopatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculele sensibilității epicritice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fasciculele sensibilității tactile grosiere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul somnului:",
+        "answers":  [
+                        {
+                            "text":  "scade funcția renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "datorită întreruperii stării de veghe din cauza scăderii aferențelor, somnul este un fenomen pasiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scade frecvența respiratorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "iradierea, concentrarea și inducția proceselor corticale se opresc",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asupra cordului, sistemul nervos vegetativ parasimpatic acționează prin:",
+        "answers":  [
+                        {
+                            "text":  "creșterea consumului de O₂",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea depolarizării diastolice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea debitului cardiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea puterii contracțiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nucleii pontini sunt reprezentați de:",
+        "answers":  [
+                        {
+                            "text":  "nucleul salivator inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleii cohleari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleul salivator superior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleii vestibulari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "SNV:",
+        "answers":  [
+                        {
+                            "text":  "parasimpatic determină contracția mușchilor striați ai vezicii urinare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simpatic provoacă peristaltismul secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simpatic acționează la nivelul rinichiului prin eferențele marelui nerv splahnic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parasimpatic determină secreție salivară vâscoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

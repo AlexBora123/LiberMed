@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Articulația întâlnită la nivelul primelor 7 perechi de coaste intervine în:",
+        "answers":  [
+                        {
+                            "text":  "atașarea doar a perechilor de coaste 11 și 12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea flexibilității acestora",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amortizarea șocurilor asupra cavității pelvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atașarea următoarelor 5 perechi de coaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea într-o poziție fixă a acestora",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Zona cavitară cu care se articulează capul rotund al femurului se numește:",
+        "answers":  [
+                        {
+                            "text":  "spină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foramen obturat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gaura obturată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ischion",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul membrelor va fi constituit din:",
+        "answers":  [
+                        {
+                            "text":  "24 de coaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cele inferioare, din 10 metacarpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "88 de oase lungi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "55 de falange",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre oasele coxale este corect că:",
+        "answers":  [
+                        {
+                            "text":  "conțin gaura obturată, cel mai larg foramen al scheletului, permițând pasajul unui mănunchi vasculonervos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la femei sunt mai ușoare, iar la bărbați mai subțiri",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "distanțele dintre spinele ischiadice și tuberozitățile ischiadice sunt mai mari la bărbat decât la femeie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gaura obturată și acetabulul sunt mai îndepărtate între ele la bărbați comparativ cu femeile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă singure la formarea pereților bazinului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul humerusului, la capătul distal, găsim:",
+        "answers":  [
+                        {
+                            "text":  "tuberculul mic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza coronoidă și olecranul, care împreună formează cotul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șanțul intertubercular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trohleea și capitulum",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proeminență destinată olecranului radiusului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Articulațiile centurii pelvine sunt:",
+        "answers":  [
+                        {
+                            "text":  "gomfoze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sindesmoze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diartroze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amfiartroze",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sinusurile care comunică cu cavitatea nazală este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "unul dintre ele se află în osul care adăpostește hipofiza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc greutatea craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc doar la nivelul osului maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt spații pline cu lichid în oasele craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scolioza/lordoza sunt afecțiuni care pot fi descrise astfel:",
+        "answers":  [
+                        {
+                            "text":  "lordoza – curbură laterală normală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lordoza – exagerarea curburii posterioare toracice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scolioza – curbură laterală anormală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scolioza – exagerarea curburii posterioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la extremitatea inferioară a humerusului este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "fosa olecraniană este o depresiune localizată pe fața posterioară a humerusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "șanțul intertubercular este situat între cei doi tuberculi humerali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epicondilul medial și lateral se articulează cu radiusul și ulna",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tuberculul mare și mic reprezintă zone de inserții musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe tuberozitatea deltoidă se inseră mușchiul deltoid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Formarea osului coxal rezultă prin fuziunea:",
+        "answers":  [
+                        {
+                            "text":  "a două oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oaselor: ileon, ischion și pubis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oaselor sacrum și pubis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "a trei oase",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oaselor: ileon, ischion și coccis",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul policelui întâlnim:",
+        "answers":  [
+                        {
+                            "text":  "2 tarsiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trei falange",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aceeași așezare a falangelor ca a degetului mare de la picior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2 carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un metatarsian",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt oase ale antebrațului:",
+        "answers":  [
+                        {
+                            "text":  "clavicula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerus și radius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scapula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul denumit „fluierul piciorului” se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "este dispus în partea laterală a gambei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la capătul distal se află maleola laterală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe marginea sa posterioară se află locul de inserție pentru ligamentul patelar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă 2 condili (median și lateral)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă șanțul maleolar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Apofiza stiloidă a craniului:",
+        "answers":  [
+                        {
+                            "text":  "este o proeminență rotunjită, fiind locul de atașare pentru mulți dintre mușchii gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește anterior față de apofiza mastoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o proeminență a osului temporal, care formează pomeții obrajilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește deasupra fiecărui meat auditiv, fiind o proeminență ascuțită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este locul unde se atașează mușchii laringelui și ai limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ceea ce privește osul a cărui lamă orizontală conține numeroase orificii mici penetrate de fibrele nervilor olfactivi, putem afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conține sinusul sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă crista galli, care este o proeminență triunghiulară extinsă inferior de lama ciuruită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peretele său posterior conturează șaua turcească",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă la nivelul său orificiul acustic intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împreună cu vomerul formează septul nazal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sutura lambdoidă este adevărat că: \u003cbr\u003e\n1. unește oasele parietale de cel occipital, 2. se găsește atât pe fața internă cât și pe fața externă a craniului, 3. se găsește pe viscerocraniu, 4. unește osul frontal de cel occipital, 5. poate prezenta oase wormiene, 6. este situată posterior față de sutura coronară, 7. este situată anterior de sutura scuamoasă, 8. capetele osoase din alcătuirea sa sunt separate de o cantitate redusă de țesut fibros",
+        "answers":  [
+                        {
+                            "text":  "5, 6, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 4, 5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 6, 7, 8",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 5, 6, 8",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre orificiul acustic extern se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este situat anterior de ramul mandibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat posterior de procesul mastoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține osului sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat deasupra apofizei de care sunt atașați mușchii limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat anterior de procesul zigomatic al temporalului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La examinarea craniului – vedere laterală (aspect exterior) nu se observă:",
+        "answers":  [
+                        {
+                            "text":  "foramenul mandibular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "procesul mastoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sutura scuamoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sutura coronară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "incizura mandibulară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "osul palatin situat anterior de apofiza palatină a maxilei formează palatul dur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gaura jugulară este situată anterior de orificiul acustic intern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza stiloidă este situată posterior de apofiza mastoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șaua turcească a osului temporal este situată anterior de foramen magnum",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "osul lacrimal participă la formarea orbitei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capitulum se articulează cu capul radiusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "patela se articulează cu fața anterioară a epifizei distale a femurului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cornetul nazal inferior al osului etmoid este vizibil la nivelul cavității nazale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spina scapulei este vizibilă pe fața posterioară a scapulei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La examinarea craniului – vedere anterioară nu se observă:",
+        "answers":  [
+                        {
+                            "text":  "vomerul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul zigomatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mandibula",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fontanele nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "sunt osificate complet la naștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "constituie moalele capului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt zone membranoase la nivelul craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se descriu la nou-născut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervin în timpul nașterii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fisura orbitală superioară este descrisă la nivelul osului:",
+        "answers":  [
+                        {
+                            "text":  "maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zigomatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfenoid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți caracteristicile care corespund osului etmoid:\u003cbr\u003e\n1. separă cavitatea nazală de cea bucală, 2. prezintă orificiul acustic intern, 3. dă trecere fibrelor nervilor oftalmici, 4. prezintă o lamă osoasă orizontală subțire, 5. participă la formarea cavității nazale, 6. prezintă cornetul nazal mijlociu, 7. separă cavitatea nazală de cea craniană",
+        "answers":  [
+                        {
+                            "text":  "3, 4, 5, 6, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2, 3, 5, 6, 7",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 3, 5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4, 5, 6, 7",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre scheletul coloanei vertebrale nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "face parte din scheletul axial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are 12 vertebre toracale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține coccisul format din fuziunea a 4 vertebre",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține discuri intervertebrale care separă vertebrele între ele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are 7 vertebre lombare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Vertebra conține următoarele elemente anatomice cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "foramen magnum",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arc vertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiză transversă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiză spinoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofize articulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii cu originea la nivelul măduvei spinării trec prin:",
+        "answers":  [
+                        {
+                            "text":  "foramenul infravertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orificiile formate de incizurile pediculilor vertebrali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foramenul supravertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orificiile formate de incizurile lamelor vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "corpul vertebral este situat anterior de arcul vertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "atlasul are o structură numită apofiză odontoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva spinării este situată în canalul vertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vertebra a doua cervicală se numește axis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pediculii vertebrali formează părțile laterale ale arcului vertebral",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre a 11-a pereche de coaste nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "are aceleași caracteristici ca și a 12-a pereche de coaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu are cartilaj",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu se articulează cu coloana vertebrală toracală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu se articulează cu sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din categoria de coaste false",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cușca toracică nu este compusă din:",
+        "answers":  [
+                        {
+                            "text":  "sternul, care prezintă superior manubriul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 perechi de coaste flotante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastele 8, 9, 10 care fuzionează cu cartilajul coastei a 7-a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "12 perechi de coaste",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7 perechi de coaste false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scapula nu prezintă:",
+        "answers":  [
+                        {
+                            "text":  "fosa glenoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spina scapulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza coronoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o suprafață posterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acromionul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unghiul sternal corespunde:",
+        "answers":  [
+                        {
+                            "text":  "apofizei xifoide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastei a 3-a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastei a 7-a",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "claviculei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coastei a 2-a",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "fosa glenoidă a scapulei se articulează cu humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manubriul sternal se continuă inferior cu apofiza xifoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "clavicula se articulează cu sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spina scapulei se continuă cu acromionul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "10 perechi de coaste au atașate cartilaje costale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Apofiza zigomatică este o protuberanță a osului:",
+        "answers":  [
+                        {
+                            "text":  "mandibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfenoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Apofiza mastoidă aparține osului:",
+        "answers":  [
+                        {
+                            "text":  "etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mandibular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfenoid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aparține osului frontal unul dintre următoarele elemente:",
+        "answers":  [
+                        {
+                            "text":  "foramenele supraorbitale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "orificiul acustic extern",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foramen magnum",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza stiloidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șaua turcească",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre scheletul axial nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "cuprinde și craniul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde și sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este format din 80 de oase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde și coloana vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprinde și 26 coaste",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următoarele oase nu intră în constituția scheletului periferic:",
+        "answers":  [
+                        {
+                            "text":  "humerus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radius",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coccis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tibia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Femurul nu se articulează cu:",
+        "answers":  [
+                        {
+                            "text":  "talusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul numit fluierul piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "patela",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coxalul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre vomer nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "participă la formarea septului nazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se articulează cu lama perpendiculară a etmoidului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un os pereche",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un os vertical",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este acoperit de mucoasă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Meatul mijlociu:",
+        "answers":  [
+                        {
+                            "text":  "este situat în cavitatea nazală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o cavitate în osul etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o cavitate a osului maxilar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o adâncitură pe suprafața sfenoidului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații caracterizează tibia cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este situată în partea medială a coapsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă doi condili care se articulează cu condilii femurali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este mai mare decât fibula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă maleola medială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul său se inseră ligamentul patelar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele tarsiene nu includ:",
+        "answers":  [
+                        {
+                            "text":  "pisiform",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "talusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuneiform lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "navicular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuneiform medial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele carpiene nu includ:",
+        "answers":  [
+                        {
+                            "text":  "cuboidul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "semilunar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hamatum",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scafoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trapez",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele tarsiene se articulează distal cu:",
+        "answers":  [
+                        {
+                            "text":  "5 metatarsiene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "partea superioară a tibiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "11 falange",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "partea superioară a fibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "7 tarsiene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul subțire aflat în partea laterală a gambei se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "are un cap mare rotund",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dă inserție ligamentului patelar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă maleola medială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se articulează cu ischionul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă, la capătul său distal, maleola laterală pentru inserții ligamentare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul membrului superior nu cuprinde:",
+        "answers":  [
+                        {
+                            "text":  "trapezoidul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trapezul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "navicularul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "14 falange",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Extremitatea proximală a radiusului prezintă:",
+        "answers":  [
+                        {
+                            "text":  "procesul stiloid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tuberozitate pentru inserția mușchiului biceps brahial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiza coronoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suprafață articulară pentru scafoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capitulum",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scheletul periferic este constituit din următoarele oase cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "falange",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tarsiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vertebre",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Gaura obturată se află între:",
+        "answers":  [
+                        {
+                            "text":  "corpurile ischionului și trohanterului mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ilion și sacrum",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurile ischionului și pubisului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corpurile pubisului și trohanterului mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpurile pubisului și ilion",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

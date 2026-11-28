@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "În cavitatea bucală se găsesc:",
+        "answers":  [
+                        {
+                            "text":  "8 molari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "6 canini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "36 de dinți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "8 incisivi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "12 premolari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre configurația peretelui stomacului, este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "stratul muscular longitudinal se găsește între mucoasă și submucoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "submucoasa se află profund față de mucoasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul muscular longitudinal îl acoperă pe cel circular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "musculara are două straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pliurile mucoasei se găsesc superficial față de stratul muscular circular",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți perechea de structuri anatomice ale intestinului care se află în continuitate:",
+        "answers":  [
+                        {
+                            "text":  "colonul descendent și rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colonul transvers și colonul descendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cecul și apendicele vermiform",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexura colică stângă și colonul ascendent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colonul sigmoid și flexura colică stângă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Primul segment al colonului este:",
+        "answers":  [
+                        {
+                            "text":  "colonul descendent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colonul transvers",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colonul ascendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cecul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre masticație:",
+        "answers":  [
+                        {
+                            "text":  "asigură eliberarea de substanțe odorante",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este singura activitate motorie a cavității bucale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se desfășoară în trei timpi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează chimul gastric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este în întregime un act automat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu este un rol al salivei:",
+        "answers":  [
+                        {
+                            "text":  "menținerea echilibrului hidroelectrolitic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia chimică a amidonului preparat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "răcirea alimentelor fierbinți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "umectarea mucoasei bucale și facilitarea vorbirii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excreția substanțelor exogene, precum ureea",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul faringian al deglutiției are loc:",
+        "answers":  [
+                        {
+                            "text":  "declanșarea peristaltismului secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea centrului respirator bulbar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "regurgitarea bilei în cavitatea bucală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorbția apei și a electroliților",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea bolului alimentar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Legat de peristaltismul esofagian secundar, este falsă afirmația:",
+        "answers":  [
+                        {
+                            "text":  "este coordonat de sistemul nervos enteric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este datorat prezenței alimentelor în esofag",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este declanșat de deglutiție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuă până când alimentele sunt propulsate în stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unda peristaltică este precedată de o undă de relaxare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este adevărat despre glandele pilorice:",
+        "answers":  [
+                        {
+                            "text":  "secretă factor intrinsec",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă HCl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin celule G",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă pepsinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizate în regiunea fundului gastric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În secreția gastrică, HCl nu are rol în:",
+        "answers":  [
+                        {
+                            "text":  "reducerea Fe\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e+\u003c/sup\u003e la Fe\u003csub\u003e2\u003c/sub\u003e\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "activarea pepsinogenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "protecția chimică a mucoasei gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "digestia proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "împiedicarea proliferării unor bacterii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este fals despre secreția pancreatică de HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e:",
+        "answers":  [
+                        {
+                            "text":  "este în cantitate de 1200–1500 mL pe zi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "concentrația este mai mare decât în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rol în neutralizarea acidității gastrice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este produsă de celulele exocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reglează pH-ul în intestinul superior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Bila nu este secretată:",
+        "answers":  [
+                        {
+                            "text":  "de către celulele ductale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "continuu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de către hepatocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în cantitate de 250–1100 mL/zi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de către vezica biliară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pigmenții biliari nu sunt:",
+        "answers":  [
+                        {
+                            "text":  "responsabili pentru culoarea galbenă a bilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excretați biliar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esențiali în emulsionarea lipidelor din alimente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "metaboliți ai hemoglobinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezentați de bilirubină și biliverdină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asupra lipidelor, prezența sărurilor biliare în intestin previne:",
+        "answers":  [
+                        {
+                            "text":  "reducerea tensiunii superficiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "emulsionarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fragmentarea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorbția produșilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pierderea în materiile fecale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu este o dizaharidază asociată cu microvilii celulelor epiteliale intestinale:",
+        "answers":  [
+                        {
+                            "text":  "izomaltaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "zaharaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maltaza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este un produs final al digestiei glucidelor:",
+        "answers":  [
+                        {
+                            "text":  "amidonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "galactoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sucroza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celuloza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați asocierea corectă între enzimă și produsul rezultat în urma acțiunii acesteia:",
+        "answers":  [
+                        {
+                            "text":  "maltaza – maltoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pepsina – gelatină hidrolizată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peptidazele intestinale – tripeptide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ptialina – lipide emulsionate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipaza gastrică – glicerol",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Absorbția fierului este stimulată de vitamina:",
+        "answers":  [
+                        {
+                            "text":  "E",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "C",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "A",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu se absorb prin mecanism Na-dependent:",
+        "answers":  [
+                        {
+                            "text":  "aminoacizii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitaminele liposolubile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "galactoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripeptidele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Haustrele sunt:",
+        "answers":  [
+                        {
+                            "text":  "rezultatul contracțiilor musculaturii longitudinale colice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcări în masă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "proiecții sub formă de saci ale unor zone din peretele colic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mișcări de amestec ale colonului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultatul contracțiilor musculaturii circulare colice",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Superficial de mușchiul circular al stomacului se găsește:",
+        "answers":  [
+                        {
+                            "text":  "mucoasa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchiul longitudinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adventicea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "submucoasa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Intestinul gros este alcătuit din:",
+        "answers":  [
+                        {
+                            "text":  "cec",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sigmoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colon ascendent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rect",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este o glandă anexă a tubului digestiv:",
+        "answers":  [
+                        {
+                            "text":  "parotida",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Activitatea motorie a cavității bucale constă în:",
+        "answers":  [
+                        {
+                            "text":  "secreția ptialinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "elaborarea senzației gustative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timpul bucal al deglutiției",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "masticație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În salivă, concentrația următorului electrolit este mai mică decât în plasmă:",
+        "answers":  [
+                        {
+                            "text":  "Cl\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Ca\u003csup\u003e2+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Printre funcțiile digestive ale salivei se enumeră:",
+        "answers":  [
+                        {
+                            "text":  "răcirea alimentelor fierbinți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excreția de uree",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "menținerea echilibrului hidroelectrolitic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia chimică a amidonului preparat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de deglutiție include un timp:",
+        "answers":  [
+                        {
+                            "text":  "bucal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esofagian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "voluntar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "faringian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este caracteristic timpului faringian al deglutiției:",
+        "answers":  [
+                        {
+                            "text":  "implicarea în contracție a unor arii din trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peristaltism coordonat de sistemul nervos enteric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "relaxarea stomacului și parțial a duodenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea centrului respirator bulbar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Este caracteristic sfincterului esofagian:",
+        "answers":  [
+                        {
+                            "text":  "este reprezentat de musculatură circulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are contracție tonică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află deasupra joncțiunii cu stomacul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "previne refluxul gastro-esofagian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Chimul gastric este obținut:",
+        "answers":  [
+                        {
+                            "text":  "ca urmare a activității secretorii gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ca urmare a activității motorii gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în stomac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin transformarea în bol alimentar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mișcările gastrice de retropulsie presupun:",
+        "answers":  [
+                        {
+                            "text":  "un sfincter piloric închis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amestecul alimentelor cu secrețiile gastrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o durată a întregului proces de 1–2 secunde",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mișcări de du-te-vino",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele pilorice sunt localizate în regiunea gastrică:",
+        "answers":  [
+                        {
+                            "text":  "pilorică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corporeală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fundică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele oxintice secretă:",
+        "answers":  [
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "HCl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factor intrinsec",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Inhibă secreția de HCl gastric:",
+        "answers":  [
+                        {
+                            "text":  "acetilcolina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "somatostatina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mucina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel gastric se poate absorbi:",
+        "answers":  [
+                        {
+                            "text":  "potasiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sodiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Activarea pepsinogenului se realizează:",
+        "answers":  [
+                        {
+                            "text":  "într-un pH optim de 1,8–3,5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în vederea hidrolizării lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin contact cu pepsina anterior formată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin transformarea cazeinogenului solubil",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel intestinal, chimul se deplasează:",
+        "answers":  [
+                        {
+                            "text":  "în direcție anală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mai lent în intestinul proximal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mai rapid în intestinul terminal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ca urmare a peristaltismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enzimele produse la nivel pancreatic:",
+        "answers":  [
+                        {
+                            "text":  "au rol de a neutraliza aciditatea gastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt secretate de celulele ductale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot digera acizi nucleici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt eliberate de celule organizate în acini",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația adevărată despre concentrația electroliților:",
+        "answers":  [
+                        {
+                            "text":  "Cl\u003csup\u003e-\u003c/sup\u003e este mai concentrat în secreția salivară decât în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e este mai concentrat în plasmă decât în secreția pancreatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "Na\u003csup\u003e+\u003c/sup\u003e este mai concentrat în secreția pancreatică decât în salivă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "K\u003csup\u003e+\u003c/sup\u003e este mai concentrat în secreția salivară decât în cea pancreatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Enzima pancreatică secretată în formă activă este:",
+        "answers":  [
+                        {
+                            "text":  "chimotripsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "\u0026alpha;-amilaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosfolipaza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Substratul asupra căruia acționează \u0026alpha;-amilaza pancreatică este:",
+        "answers":  [
+                        {
+                            "text":  "glicogenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amidonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celuloza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esterii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt substanțe insolubile:",
+        "answers":  [
+                        {
+                            "text":  "colesterolul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bilirubina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "paracazeinatul de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cazeinogenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția biliară este formată:",
+        "answers":  [
+                        {
+                            "text":  "în cantitate de până la peste 1 L pe zi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de către celulele ductale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de către hepatocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acizii biliari sunt sintetizați:",
+        "answers":  [
+                        {
+                            "text":  "din colesterol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin combinarea cu pigmenți biliari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin combinarea cu Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în hepatocite",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sărurile biliare au rolul de a:",
+        "answers":  [
+                        {
+                            "text":  "conferi bilei culoarea galbenă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înlocui acțiunea lipazei pancreatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește tensiunea superficială a lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajuta la absorbția monogliceridelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sărurile biliare pot avea rol:",
+        "answers":  [
+                        {
+                            "text":  "de emulsionare a lipidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de stimulare a motilității intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de a facilita absorbția colesterolului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bacteriostatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți mecanismul care intervine în evacuarea bilei:",
+        "answers":  [
+                        {
+                            "text":  "secreția de colecistokinină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "relaxarea sfincteriană prin stimulare simpatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea stimulării vagale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "contracția musculaturii veziculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secrețiile intestinului subțire includ:",
+        "answers":  [
+                        {
+                            "text":  "apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maltază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipază",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mucus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce glande produc mucus?",
+        "answers":  [
+                        {
+                            "text":  "oxintice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pilorice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "Brunner",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pancreas",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați perechea corectă de substrat–produs rezultat în cadrul digestiei:",
+        "answers":  [
+                        {
+                            "text":  "gelatină – glicerol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "izomaltoză – maltoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amidon – dizaharide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripeptid – aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați produșii care pot fi obținuți în urma acțiunii enzimelor digestive în stomac:",
+        "answers":  [
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acizi grași",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipide emulsionate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "paracazeinat de calciu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În urma digestiei, din lactoză se obține:",
+        "answers":  [
+                        {
+                            "text":  "galactoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maltoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Aminoacizii pot fi obținuți prin acțiunea enzimei:",
+        "answers":  [
+                        {
+                            "text":  "peptidază intestinală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "chimotripsină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul intestinului subțire, absorbția moleculelor este favorizată de:",
+        "answers":  [
+                        {
+                            "text":  "suprafața mare de contact",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rețeaua vasculară bogată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "grosimea mare a peretelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dimensiunea mare a moleculelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "O dietă normală include:",
+        "answers":  [
+                        {
+                            "text":  "0,5–0,7 g proteine per kilogram corp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "250–800 g glucide pe zi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "50–60% glucide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "25–160 g lipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nu se absorb prin transport facilitat:",
+        "answers":  [
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitaminele hidrosolubile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dipeptidele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În axul unei vilozități intestinale se află:",
+        "answers":  [
+                        {
+                            "text":  "vasul chilifer central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rețeaua capilară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena portă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o criptă Lieberkühn",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin difuziune pasivă se realizează absorbția:",
+        "answers":  [
+                        {
+                            "text":  "sodiului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripeptidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "galactozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În urma absorbției ajung la ficat prin vena portă:",
+        "answers":  [
+                        {
+                            "text":  "lipidele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În cadrul activității motorii a intestinului gros pot să apară:",
+        "answers":  [
+                        {
+                            "text":  "mișcări în masă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracții lente în direcție anală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracții haustrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "haustrații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

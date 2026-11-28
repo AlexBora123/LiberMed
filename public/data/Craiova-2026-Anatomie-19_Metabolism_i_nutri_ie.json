@@ -1,0 +1,877 @@
+﻿[
+    {
+        "question":  "Ce reprezintă catabolismul din punct de vedere metabolic?",
+        "answers":  [
+                        {
+                            "text":  "stocarea energiei în celule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "absorbția apei în organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "degradarea moleculelor complexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinteza moleculelor complexe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formarea de noi țesuturi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care este principala glucidă disponibilă ca sursă de energie în corpul uman?",
+        "answers":  [
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amidonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zaharoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "galactoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoza",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ce parte a celulei are loc procesul biochimic de glicoliză?",
+        "answers":  [
+                        {
+                            "text":  "în ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în interiorul mitocondriei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în nucleul celular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în aparatul Golgi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în citoplasma celulei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Câte molecule de ATP reprezintă câștigul net în urma procesului de glicoliză a unei molecule de glucoză?",
+        "answers":  [
+                        {
+                            "text":  "4 molecule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "36 molecule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 molecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "34 molecule",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "38 molecule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce enzimă folosește energia protonilor pentru a genera efectiv ATP în procesul de chemiosmoză?",
+        "answers":  [
+                        {
+                            "text":  "dezaminaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilaza salivară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citocrom-oxidaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ATP-sintetaza",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce hormon facilitează trecerea moleculelor de glucoză prin membrana celulelor pentru a fi utilizate?",
+        "answers":  [
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizolul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sub ce formă sunt stocate moleculele de glucoză în ficat atunci când nivelul glicemiei este ridicat?",
+        "answers":  [
+                        {
+                            "text":  "celuloză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trigliceride",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amidon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colesterol",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce deficiență de vitamină hidrosolubilă provoacă boala numită scorbut?",
+        "answers":  [
+                        {
+                            "text":  "deficiența de vitamina K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deficiența de vitamina A",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deficiența de vitamina D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deficiența de vitamina B12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "deficiența de vitamina C",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care moleculă este acceptorul final de electroni în lanțul transportor de electroni, formând apa la finalul procesului?",
+        "answers":  [
+                        {
+                            "text":  "monoxidul de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxigenul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dioxidul de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acidul piruvic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum se numește procesul prin care căldura corpului este transferată prin contact direct între două obiecte cu temperaturi diferite?",
+        "answers":  [
+                        {
+                            "text":  "conducție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "convecție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "evaporare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transpirație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații descriu corect procesul de anabolism?",
+        "answers":  [
+                        {
+                            "text":  "eliberează masiv energie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă sinteza moleculelor mari din cele simple",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "necesită consum de energie de obicei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "duce la formarea de molecule complexe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un proces strict de degradare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele procese fac parte integrantă din metabolismul și respirația celulară a glucidelor?",
+        "answers":  [
+                        {
+                            "text":  "chemiosmoza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul ureei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul Krebs",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lanțul transportor de electroni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce se întâmplă cu acidul piruvic în condiții anaerobe în celulele musculare?",
+        "answers":  [
+                        {
+                            "text":  "este transformat în acid lactic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este oxidat până la stadiul final de dioxid de carbon și apă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în ciclul Krebs",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reacția eliberează NAD\u003csup\u003e+\u003c/sup\u003e pentru a fi refolosit în glicoliză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este eliminat prin respirație pulmonară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele substanțe sunt coenzime majore cu rol de transport de electroni în respirația celulară umană?",
+        "answers":  [
+                        {
+                            "text":  "acetil-CoA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ATP",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FAD",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "NAD\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele etape ale metabolismului energetic au loc în interiorul mitocondriei?",
+        "answers":  [
+                        {
+                            "text":  "formarea acetil-CoA din acid piruvic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ciclul Krebs (2 cicluri)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportul electronilor pe membrana internă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sinteza acidului lactic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt produșii principali rezultați din parcurgerea ciclului Krebs de către moleculele de acetil-CoA (pe parcursul respirației celulare)?",
+        "answers":  [
+                        {
+                            "text":  "molecule de FADH\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "molecule de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "molecule de dioxid de carbon (CO\u003csub\u003e2\u003c/sub\u003e)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "molecule de ATP (sub formă inițială de GTP)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "molecule de NADH cu nivel energetic ridicat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce tipuri de lipoproteine sunt enumerate ca fiind importante pentru sănătate, cu rol de transport al lipidelor?",
+        "answers":  [
+                        {
+                            "text":  "HDL (lipoproteine cu densitate mare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LDL (lipoproteine cu densitate mică)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "VLDL (lipoproteine cu densitate foarte mică)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "chilomicroni",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații despre lipoproteinele cu densitate mare (HDL) sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "conțin aproximativ 50% colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o concentrație mare este asociată cu un risc mai scăzut de boală coronariană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conțin aproximativ 50% proteine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul lor ridicat în sânge semnifică mult colesterol depus cu risc crescut de boli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă colesterolul de la țesuturi la ficat pentru a fi metabolizat și eliminat",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt factorii sau stările care pot declanșa cetoacidoza, ca urmare a producerii de cantități mari de corpi cetonici?",
+        "answers":  [
+                        {
+                            "text":  "diabetul zaharat netratat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "starea de înfometare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția excesivă de insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o dietă bogată în lipide și foarte săracă în glucide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o dietă foarte bogată în glucide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre vitaminele de mai jos fac parte din categoria vitaminelor liposolubile (absorbite odată cu lipidele)?",
+        "answers":  [
+                        {
+                            "text":  "vitamina C (acid ascorbic)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina K",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina E (tocoferol)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D (calciferol)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina A (retinol)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce roluri esențiale îndeplinește calciul în organism, conform datelor despre minerale?",
+        "answers":  [
+                        {
+                            "text":  "are rol în activitatea musculară și nervoasă normală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intră direct în structura hormonilor tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este necesar pentru coagularea normală a sângelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este element de bază în formarea oaselor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este important pentru formarea dinților",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce caracteristici sunt specifice stării metabolice de absorbție (stare postprandială)?",
+        "answers":  [
+                        {
+                            "text":  "nivelul de insulină din sânge este ridicat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul glucagonului este foarte ridicat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excesul de glucide este depozitat în ficat ca glicogen și în țesutul adipos ca lipide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza este utilizată ca sursă principală de energie de către organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "organismul consumă intens rezervele de grăsime pentru a supraviețui",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce mecanisme fizice contribuie corpul la pierderea de căldură către mediul înconjurător?",
+        "answers":  [
+                        {
+                            "text":  "frisonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conducția (transfer direct de energie)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "evaporarea (în timpul transpirației)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "convecția (prin curenți de aer)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "radiația (sub forma radiațiilor infraroșii)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt caracteristicile febrei din punct de vedere al termoreglării?",
+        "answers":  [
+                        {
+                            "text":  "reprezintă o creștere a temperaturii corporale peste nivelul normal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pirogenele setează termostatul hipotalamic la o temperatură mai înaltă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este rezultatul acțiunii substanțelor numite pirogene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "frisoanele care apar reflectă încercarea organismului de a atinge noua temperatură crescută",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se produce mereu exclusiv din cauza frigului extrem din mediul extern",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce trăsături definesc rata metabolismului bazal (RMB)?",
+        "answers":  [
+                        {
+                            "text":  "reprezintă energia minimă necesară pentru menținerea funcțiilor vitale în stare de veghe",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este influențată semnificativ de nivelul hormonilor tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scade odată cu înaintarea în vârstă la adulți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este în mod obișnuit mai crescută la bărbați comparativ cu femeile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o valoare constantă și nu este influențată de dimensiunea suprafeței corporale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cum pot fi utilizați aminoacizii în interiorul organismului uman?",
+        "answers":  [
+                        {
+                            "text":  "pentru a sintetiza noi molecule de proteine structurale sau enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi stocați sub formă de glicogen fără nicio transformare chimică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ca surse de energie, după ce trec prin procesul de dezaminare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot participa la formarea ureei în vederea eliminării azotului rezidual",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi transformați în compuși precum acidul piruvic pentru a intra în glicoliză sau ciclul Krebs",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce simptome sau afecțiuni se asociază cu deficiența de vitamina B12 (ciancobalamină)?",
+        "answers":  [
+                        {
+                            "text":  "scorbut sever",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anemie pernicioasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fragilitate osoasă extremă cu sângerare excesivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rahitism la copii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dificultate în procesul de maturare a eritrocitelor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele procese fac parte din metabolismul lipidelor?",
+        "answers":  [
+                        {
+                            "text":  "sinteza proteinelor complexe din acizi grași esențiali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transformarea glicerolului într-un compus intermediar al glicolizei (DHAP)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "convertirea acizilor grași în fragmente de acetil-CoA (beta-oxidare)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipogeneza (sinteza lipidelor din excesul de glucide prin intermediul acetil-CoA)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "descompunerea trigliceridelor în molecule de glicerol și acizi grași (lipoliza)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre mineralele de mai jos sunt menționate ca având un rol structural sau funcțional esențial pentru hemoglobina din eritrocite?",
+        "answers":  [
+                        {
+                            "text":  "calciul (esențial oaselor)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "iodul (necesar tiroidei)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fierul (component al hemoglobinei, mioglobinei)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sodiul (cationul extracelular principal)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cuprul (utilizat în producția hemoglobinei)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre substanțele enumerate reprezintă vitamine hidrosolubile?",
+        "answers":  [
+                        {
+                            "text":  "vitamina K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina C (acidul ascorbic)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina B1 (tiamina)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vitamina D (calciferol)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitamina B3 (niacina)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre insulină ca reglator metabolic important al organismului uman se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "previne degradarea lipidelor prin inhibarea enzimelor numite lipaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "accelerează puternic glicogenoliza (descompunerea glicogenului)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează trecerea moleculelor de glucoză din sânge în interiorul celulelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în lipsa ei, celulele nu mai răspund adecvat, putându-se instala diabetul zaharat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "declanșează degradarea masivă a proteinelor în celule",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre hormonii de mai jos stimulează lipoliza, eliberând acizii grași din țesutul adipos?",
+        "answers":  [
+                        {
+                            "text":  "glucagonul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epinefrina (adrenalina)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul de creștere",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la procesul de gluconeogeneză sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "poate folosi anumiți aminoacizi ca sursă de sinteză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se desfășoară cu precădere la nivelul ficatului (hepatocitelor)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate folosi molecule de glicerol și acid lactic ca precursori pentru glucoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este, de fapt, denumirea dată formării glicogenului din molecule de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este procesul prin care se sintetizează glucoză din surse neglucidice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În care dintre următoarele etape ale metabolismului glucidelor se produce efectiv ATP?",
+        "answers":  [
+                        {
+                            "text":  "glicoliza (se câștigă direct 2 molecule nete de ATP)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul Krebs (se formează câte 1 ATP pentru fiecare moleculă de acetil-CoA care intră în ciclu)",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trecerea electronilor între citocromi (transportul propriu-zis, înainte de acțiunea ATP-sintetazei produce direct ATP)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pasul intermediar de transformare a acidului piruvic în acetil-CoA",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "chemiosmoza (unde are loc cea mai mare producție, folosind ATP-sintetaza)",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmații descriu corect funcția hipotalamusului în reglarea temperaturii corpului?",
+        "answers":  [
+                        {
+                            "text":  "primește și integrează stimuli de la receptorii termici periferici din piele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "găzduiește centrul termoreglator al corpului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "funcționează practic ca un termostat setat la o temperatură normală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmite impulsuri nervoase pentru conservarea căldurii corporale când organismul este expus la frig",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este locul principal unde sunt digerate glucidele",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

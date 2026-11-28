@@ -1,0 +1,2002 @@
+﻿[
+    {
+        "question":  "Despre glandele salivare sunt corecte următoarele asocieri:",
+        "answers":  [
+                        {
+                            "text":  "sublinguala - în planșeul bucal, sub limbă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "submaxilara - enzime proteolitice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "submandibulara - ducte multiple sublinguale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parotida - duct deschis în dreptul molarului 2 superior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parotida - în vecinătatea urechilor",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "cavitatea bucală asigură digestia mecanică a alimentelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în prima etapă a deglutiției, bolul alimentar este împins din cavitatea orală către esofag cu ajutorul limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pH-ul influențează activitatea enzimatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii secretați de celulele enteroendocrine reglează activitatea secretorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aglomerările de țesut limfoid din peretele intestinului subțire facilitează absorbția",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile privind duodenul sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "cuprinde în concavitatea sa coada pancreasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul lui se varsă sucul pancreatic și bila",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este despărțit de stomac prin sfincterul piloric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul lui se deschid ductul cistic al vezicii biliare și ductul pancreatic accesoriu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține glandele lui Brunner care secretă mucus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la componentele sucului gastric sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "acidul clorhidric, secretat de celulele principale ale glandelor gastrice, activează pepsinogenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucusul protejează peretele stomacului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la sugari, labfermentul facilitează digestia laptelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "factorul intrinsec este necesar pentru absorbția gastrică a vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pepsina descompune toate tipurile de proteine în peptide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "mișcările peristaltice gastrice realizează evacuarea chimului gastric în duoden",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul vag crește secreția gastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele parietale ale glandelor gastrice secretă pepsinogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul mucoasei gastrice se pot absorbi: cantități mici de apă, glucoză, peptide, ioni și alcool",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrina controlează secreția gastrică de pepsinogen, acid clorhidric și mucus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații privind acțiunile unor enzime digestive sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "amilaza pancreatică transformă amidonul în maltoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsina degradează proteinele și peptidele în dipeptide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lactaza descompune lactoza în glucoză și fructoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminopeptidaza pancreatică degradează proteinele și peptidele în aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărurile biliare emulsionează picăturile mari de grăsime",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare Ia absorbția intestinală a lipidelor sunt adevărate?",
+        "answers":  [
+                        {
+                            "text":  "acizii grași cu lanț scurt de carbon sunt absorbiți în capilarele sanguine ale vilozităților intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași cu lanț lung sunt absorbiți pe cale limfatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un proces care se realizează în principal fără consum de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trigliceridele intră în compoziția chilomicronilor și ajung în chiliferul central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "monogliceridele se combină cu sărurile biliare în celulele epiteliale intestinale, formând micelii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Precizați care dintre următoarele afirmații caracterizează bila:",
+        "answers":  [
+                        {
+                            "text":  "pigmenții biliari sunt derivați din hemoglobină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este stocată și concentrată în vezica biliară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține enzime digestive",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este necesară digestiei și absorbției lipidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține săruri biliare, colesterol, lecitină și pigmenți biliari",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte privind sucul pancreatic:",
+        "answers":  [
+                        {
+                            "text":  "conține enzime care digeră dizaharidele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține insulină și glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține substanțe organice: săruri și ioni de bicarbonat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține proteaze: tripsină și chimotripsină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține lipaza pancreatică care descompune lipidele emulsionate",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În ficat intră:",
+        "answers":  [
+                        {
+                            "text":  "artera hepatică, ramură din trunchiul celiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena hepatică, care se varsă în vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera hepatică, ramură din trunchiul celiac, care aduce la ficat oxigen și substanțe nutritive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul hepatic comun, care conține bila produsă de hepatocite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena portă, care aduce substanțe nutritive absorbite de la nivelul intestinului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la tunicile tractului gastrointestinal se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "tunica musculară este formată la nivelul tuturor segmentelor din mușchi netezi dispuși circular la interior și longitudinal la exterior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peritoneul visceral prezintă celule care secretă un lichid ce conține mucus și enzime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tunica mucoasă este formată dintr-un epiteliu ce acoperă un țesut conjunctiv care conține mari cantități de muchi neted",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "musculatura longitudinală, prin contracție, scurtează lungimea tubului digestiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "submucoasa conține doar vase de sânge și nervi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele salivare:",
+        "answers":  [
+                        {
+                            "text":  "secretă și mucus care este un lichid apos care leagă particulele alimentare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductele submandibulare se deschid anterior de frâul limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parotide sunt situate în țesuturile superficiale din regiunea feței",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "submandibulare sunt situate posterior de cele sublinguale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductele parotidiene se deschid în dreptul celui de-al doilea molar inferior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stomacul:",
+        "answers":  [
+                        {
+                            "text":  "prezintă un strat muscular oblic situat între submucoasă și stratul longitudinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se continuă cu duodenul la nivelul cardiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vine în raport cu fața convexă a splinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă factorul intrinsec necesar pentru absorbția în colon a vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă pepsinogen de către celulele principale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul digestiv este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "amilaza descompune amidonul în compuși absorbabili",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul accesoriu pancreatic intră în duoden la aproximativ 2,5 cm distal de ampula hepatopancreatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fructoza se poate obține din descompunerea zaharozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul poate sintetiza glucoză din acizi grași și unii aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele parietale gastrice produc pepsinogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre sistemul digestiv sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ficatul stochează fier și cupru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "flexura splenică a colonului se găsește în hipocondrul stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din dezaminarea în ficat a aminoacizilor se poate forma un compus care la nivelul tubului colector renal poate părăsi lumenul acestuia în porțiunea lui profundă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul hepatic comun se deschide în duoden împreună cu ductul Wirsung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "feritina se combină cu ionii de fier pentru a forma apoferitina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre sistemul digestiv nu sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "pentru lipide, difuziunea reprezintă principalul mecanism de absorbție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nervul vag stimulează eliberarea sucului pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrina se eliberează în sucul gastric și stimulează producția de enzime proteolitice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași cu lanț scurt trec în chiliferul central al vilozității intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele enteroendocrine pot produce un hormon care controlează secreția de pepsinogen",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul digestiv se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "sucul pancreatic are un pH alcalin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sfincterul esofagian inferior sau piloric permite trecerea alimentelor din esofag în stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bila conține și bicarbonat, săruri biliare, bilirubină și enzime pentru emulsionarea lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucoasa duodenului conține și plăci Peyer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maltoza se descompune în stomac în două molecule de glucoză",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul digestiv nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "nervul vag determină contracția musculaturii netede a rectului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ileonul este irigat de artera mezenterică superioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul intestinului gros se absorb zilnic aproximativ 3000-4000 ml apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminopeptidaza acționează la un pH acid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "limfa duodenală ajunge în ductul toracic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre sistemul digestiv sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ileonul prezintă haustrații",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "eliberarea sucului pancreatic se face și reflex prin secretină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucusul secretat de glandele mucoase gastrice este alcalin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pigmenții biliari au rol în emulsionarea lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apendicele vermiform este situat caudal față de valva ileocecală",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre sistemul digestiv sunt incorecte:",
+        "answers":  [
+                        {
+                            "text":  "ligamentul falciform se află pe fața superioară a ficatului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "flexura hepatică a colonului se află în regiunea iliacă dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bila are un pH alcalin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistochinina stimulează sinteza bilei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bilirubina rezultată din degradarea lanțurilor de globină se poate transforma în urobilinogen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre structura pancreasului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "este o glandă alungită, de aproximativ 13 cm lungime și 2,5 mm grosime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta endocrină secretă doi hormoni cu rol în reglarea metabolismului glucidic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul prezintă atât secreție endocrină cât și exocrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "componenta exocrină este o glandă tubulo-acinoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat prin fibre parasimpatice din nervul vag",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre cea mai lungă porțiune a intestinului subțire sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "prezintă celule ce produc factor intrinsec",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul lui au loc doar procese de absorbție intestinală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține în perete și glande Brunner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă la capătul distal un mușchi neted cu dispoziție circulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă vilozități intestinale ce sunt acoperite de epiteliul intestinal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre absorbția la nivelul intestinului subțire sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "vitaminele sunt absorbite în capilarele sanguine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucoza trece din lumenul intestinal în celula intestinală pe un cărăuș comun cu sodiul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbția glucozei necesită consum de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași cu lanț lung de atomi de carbon se absorb fără consum de energie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași cu lanț lung de atomi de carbon se absorb în chiliferul central al vilozităților intestinale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre digestia la nivelul intestinului subțire sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "dipeptidaza acționează asupra tuturor peptidelor și le transformă în aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carboxipeptidaza transformă proteinele în produși finali de metabolism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactaza transformă lactoza în glucoză și galactoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsina transformă proteinele în peptide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminopeptidaza transformă peptidele în produși finali absorbabili",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre enzimele secretate de glande anexe ale tractului digestiv sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "maltaza transformă maltoza în două molecule de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripsina transformă proteinele și peptidele în dipeptide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amilaza salivară și pancreatică pot transforma amidonul în maltoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "labfermentul are acțiune doar la sugar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărurile biliare emulsionează grăsimile",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre absorbția intestinală sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "ionii de sodiu se absorb din intestinul subțire cu consum de ATP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fructoza ajunge după absorbția intestinală în capilarele sanguine de la nivelul vilozității intestinale și ajunge la ficat pe calea venei porte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trigliceridele intră în constituția chilomicronilor, care trec din celula intestinală în chiliferul limfatic central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii sunt absorbiți din intestin prin transport activ sau difuziune facilitată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipaza transformă lipidele în acizi grași și glicerol",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre enzimele secretate de celulele intestinului subțire sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "chimotripsina transformă proteinele în peptide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amilaza salivară digeră chimic atât amidonul cât și glicogenul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zaharaza transformă zaharoza în glucoză și fructoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsina și carboxipeptdidaza pot digera proteine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleaza transformă acizii nucleici în nucleotide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul intestinului gros se absorb doar apa și ionii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sodiul și apa se absorb atât în colon cât și în intestinul subțire",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "defecația este un act reflex medular facilitat de contracțiile voluntare ale unor mușchi striați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peretele colonului prezintă două straturi musculare: intern circular și extern longitudinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele epiteliului intestinului gros nu produc enzime",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre bilă sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "se elimină în duoden la nivelul ampulei hepatopancreatice împreună cu secreția acinilor pancreatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are un pH alcalin cuprins între 7,6 si 8,6",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este produsul de secreție al celulelor hepatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "două dintre componentele sale intră și în constituția membranelor celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica biliară are o formă de pară și este localizată pe suprafața viscerală a ficatului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre funcțiile ficatului sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "stochează toate vitaminele liposolubile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele procese din metabolismul proteic, cum este dezaminarea aminoacizilor, se desfășoară la nivelul celulelor hepatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă bila ce nu conține enzime",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă și excretă bila",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ficatul este divizat în patru lobi: drept, stâng, caudat și pătrat",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind glandele salivare sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "își varsă produsul de secreție exocrină în vecinătatea celui de-al doilea molar superior - glanda submaxilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt glande mari, nepereche, care participă la formarea salivei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc enzime care inițiază digestia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt inervate parasimpatic de fibre ale nervilor cranieni facial și glosofaringian",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi situate în vecinătatea urechii - glanda parotidă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Hidroxiapatita se găsește în structura:",
+        "answers":  [
+                        {
+                            "text":  "celui mai dur țesut al organismului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "smalțului dentar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesutului osos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalului radicular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulpei dentare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul rădăcinii dintelui întâlnim:",
+        "answers":  [
+                        {
+                            "text":  "cement - dispus între dentină și membrana periodontală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dentină - cu o duritate superioară smalțului dental",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitatea pulpară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "smalț - cea mai dură substanță din organism",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul radicular care conține vase sanguine și fibre nervoase aparținând nervului trigemen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați relațiile corecte dintre dinți și rolurile lor:",
+        "answers":  [
+                        {
+                            "text":  "molarii - mărunțesc alimentele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "premolarii - sunt bicuspizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "caninii - mărunțesc alimentele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "incisivii - taie alimentele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "premolari - sfâșie alimentele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul planșeului oral se deschide ductul:",
+        "answers":  [
+                        {
+                            "text":  "parotidian, submandibular și sublingual",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandelor submandibulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandelor parotide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandelor sublinguale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tuturor glandelor salivare mari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile corecte referitoare la deglutiție sunt corecte?",
+        "answers":  [
+                        {
+                            "text":  "după împingerea bolului alimentar spre faringe cu ajutorul limbii, devine un proces involuntar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bolul alimentar nu poate pătrunde în căile respiratorii datorită închiderii epiglotei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presupune trecerea bolului alimentar din cavitatea orală, prin laringe și esofag spre stomac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în prima etapă, bolul alimentar este comprimat de palatul dur prin ridicarea limbii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe parcursul etapei esofagiene, au loc contracții musculare peristaltice declanșate exclusiv de sistemul nervos somatic",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte referitoare la celulele parietale ale glandelor gastrice:",
+        "answers":  [
+                        {
+                            "text":  "produc acid clorhidric, implicat în activarea pepsinogenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă labferment, cu rol în digestia laptelui la sugari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă acid clorhidric și factor intrinsec, dar nu și precursorul pepsinei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc o substanță anorganică cu rol în digestia proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă factorul intrinsec, cu rol în absorbția intestinală a vitaminei B\u003csub\u003e2\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații privind fibrele musculare netede de la nivelul tubului digestiv sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul stomacului, tunica musculară prezintă trei straturi de fibre musculare dispuse, în ordine, de la interior spre exterior: oblice, circulare, longitudinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin contracția fibrelor musculare netede circulare se reduce diametrul tubului digestiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul intestinului gros, fibrele musculare netede longitudinale sunt dispuse între submucoasă și stratul muscular circular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul tunicii musculare a intestinului subțire există fibre musculare circulare la exterior și longitudinale la interior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul tunicii mucoase se găsește și o cantitate redusă de mușchi neted",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Trecerea bolului alimentar din esofag în stomac presupune relaxarea sfincterului:",
+        "answers":  [
+                        {
+                            "text":  "piloric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cardial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "esofagian inferior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ileocecal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "esofagian superior",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel gastric se pot absorbi:",
+        "answers":  [
+                        {
+                            "text":  "ioni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "unele monozaharide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alcool",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "proteine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Funcția de apărare imună a sistemului digestiv este asigurată de:",
+        "answers":  [
+                        {
+                            "text":  "amigdalele palatine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția glandelor Brunner",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plăcile Peyer ileale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amigdalele linguale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "structuri limfoide nodulare ileale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Neutralizarea acidității chimului gastric bogat în HCI este realizată prin intermediul:",
+        "answers":  [
+                        {
+                            "text":  "produsului de secreție a glandelor Brunner",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sistemelor tampon existente în secreția exocrină a pancreasului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ionilor HCO\u003csub\u003e3\u003c/sub\u003e\u003csup\u003e-\u003c/sup\u003e  ajunși în lumenul gastric din sucul pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucusului secretat de glande de la nivelul duodenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "peptidazelor secretate de celulele intestinale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Emulsionarea lipidelor din chim se realizează sub acțiunea:",
+        "answers":  [
+                        {
+                            "text":  "sărurilor biliare produse de ficat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "enzimelor lipolitice din sucul pancreatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dizaharidazelor intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vitaminelor liposolubile A, D, și K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unor componente ale bilei",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sub acțiunea enzimelor pancreatice se formează:",
+        "answers":  [
+                        {
+                            "text":  "peptide - sub acțiunea aminopeptidazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dipeptide - din digestia proteinelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizi grași - prin intervenția lipazei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizi - sub acțiunea tripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dizaharide - sub acțiunea amilazei salivare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În capilarele sanguine ale vilozităților intestinale se absorb:",
+        "answers":  [
+                        {
+                            "text":  "acizi grași cu lanț lung de atomi de carbon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizi grași cu lanț scurt de atomi de carbon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maltoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoză",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul membranei luminale a celulelor epiteliale intestinale:",
+        "answers":  [
+                        {
+                            "text":  "glucoza se absoarbe pasiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucoza se absoarbe activ, împreună cu ionii de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbția glucozei este accelerată de suprafața mare de schimb creată de vilozități și microvilozități",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbția activă a glucozei nu necesită proteină transportor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "monozaharidele sunt absorbite direct în capilarele sanguine",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul intestinului gros:",
+        "answers":  [
+                        {
+                            "text":  "are loc și absorbția de apă și ioni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intrarea alimentelor nedigerate este controlată de valva ileocecală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat ionul Na\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate realiza absorbția vitaminelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează materiile fecale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul ampulei hepatopancreatice se varsă atât bila cât și produsul de secreție endocrină a pancreasului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul biliar se formează prin unirea ductelor hepatic drept și stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezica biliară este situată Ia nivelul suprafeței viscerale a ficatului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capul pancreasului este situat în concavitatea duodenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductul Santorini se varsă în duoden proximal față de ampula hepatopancreatică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ficatul are următoarele roluri metabolice:",
+        "answers":  [
+                        {
+                            "text":  "stochează vitamine hidrosolubile: A, B\u003csub\u003e12\u003c/sub\u003e, D, E și K",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intervine în metabolismul glucidic exclusiv prin glicogenogeneză și glicogenoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este sediul dezaminării unor aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la stocarea fierului sub formă de feritină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sintetizează unele proteine care intervin în coagularea sângelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Activitatea secretorie a stomacului este reglată de:",
+        "answers":  [
+                        {
+                            "text":  "gastrină, care influențează secreția de pepsinogen dar nu și cea de acid clorhidric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre nervoase aparținând sistemului nervos somatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre nervoase parasimpatice aparținând nervului vag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un hormon produs de celule enteroendocrine din mucoasa gastrică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibre nervoase simpatice inhibitoare cu originea în ganglionul celiac",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "nucleaza acționează pe ADN și ARN pe care le transformă în nucleotide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pH-ul nu influențează activitatea enzimatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "principala modalitate de absorbție la nivel intestinal este fagocitoza și pinocitoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionii de bicarbonat neutralizează aciditatea chimului gastric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul secretat de celulele enteroendocrine din mucoasa gastrică reglează secreția de mucus, acid clorhidric și pepsinogen",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre activitatea stomacului se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "participă la protecția tractului digestiv prin secreția principalelor celule parietale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stochează alimentele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "asigură descompunerea chimică a unor molecule",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează chimul gastric de consistență solidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mixează și desface bolul alimentar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Vilozitatea de la nivelul jejunului:",
+        "answers":  [
+                        {
+                            "text":  "conține chiliferul central unde se absorb miceliile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține glande Brunner ce secretă mucus alcalin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la creșterea suprafeței intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite absorbția glucozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă celule submucoase cu microvilozități",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele principale din glandele gastrice:",
+        "answers":  [
+                        {
+                            "text":  "se drenează în criptele profunde ale mucoasei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt localizate în submucoasa gastrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt stimulate de gastrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă și o enzimă care digeră glucoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secretă factor intrinsec necesar absorbției vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glanda submandibulară:",
+        "answers":  [
+                        {
+                            "text":  "secretă enzime ce inițiază degradarea proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin secreția celulelor seroase participă la formarea maltozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este drenată deasupra planșeului oral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este localizată aproape de suprafața externă a mandibulei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este drenată prin ducte sublinguale, lateral de frâul lingual",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secrețiile digestive transformă:",
+        "answers":  [
+                        {
+                            "text":  "lactoza în glucoză și fructoză - lactaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipidele în grăsimi emulsionate - lipaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dipeptidele în aminoacizi - carboxipeptidaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amidonul în maltoză - amilaza pancreatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "alimentele în unități mici - doar în prezența acidului clorhidric",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucidele sunt digerate prin acțiunea:",
+        "answers":  [
+                        {
+                            "text":  "amilazei salivare ce desface amidonul în maltoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "amilazei pancreatice - a cărei secreție este stimulată și hormonal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lactozei ce desface lactaza în glucoză și galactoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carboxipeptidazei ce determină formarea peptidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dizaharidazelor ce desfac dizaharidele în monozaharide",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Esofagul:",
+        "answers":  [
+                        {
+                            "text":  "se întinde între faringe și sfincterul cardial (sfincterul gastric inferior)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "traversează diafragma",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "în 1/3 inferioară prezintă musculatură netedă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o structură tubulară cu musculatura dispusă în trei straturi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în 1/3 superioară prezintă musculatură striată",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Apendicele vermiform:",
+        "answers":  [
+                        {
+                            "text":  "este localizat în hipocondrul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trebuie îndepărtat chirurgical în caz de inflamare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este un organ vestigial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la digestia chimică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este fixat de cec, primul segment al intestinului gros",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre structura dinților sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "smalțul conține hidroxiapatită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dentina - înconjoară smalțul, țesut de consistență mai moale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cementul conține vase și nervi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesuturile conjunctive sunt localizate la nivelul smalțului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pulpa dentară conține vase de sânge, nervi și țesuturile conjunctive ale dintelui",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ileonul:",
+        "answers":  [
+                        {
+                            "text":  "conține plăci Peyer, aglomerări de țesut limfoid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "comunică cu intestinul gros prin valva ileo-cecală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă o seroasă secretantă de lichid peritoneal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prin acțiunea factorului intrinsec asigură absorbția vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aparține tractului digestiv, ca și pancreasul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asupra lipidelor se acționează la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "intestinului subțire - prin acțiunea sărurilor biliare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gastric - prin acțiunea mucusului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intestinului gros - prin acțiunea florei intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "duodenului - prin acțiunea lipazei pancreatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cavității bucale - prin acțiunea lipazei salivare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "prin fața diafragmatică, ficatul are raport cu vezica biliară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cea mai mare glandă din organism este localizată în hipocondrul stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul primește sânge portal și arterial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sângele hepatic este drenat de vena hepatică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lobulii hepatici conțin hepatocite și celule Kupfer (mastocite)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția biliară traversează:",
+        "answers":  [
+                        {
+                            "text":  "ductul cistic, care se formează din unirea ductului hepatic drept și stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul biliar și apoi ampula hepatopancreatică, care se deschide prin papilă la nivelul duodenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductele hepatice drept și stâng care se unesc în ductul hepatic comun",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezica biliară aflată pe fața anterioară a ficatului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul cistic care asigură legătura cu vezica biliară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre conformația stomacului se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "corpul - partea principală, localizată în continuarea fornixului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "antrul piloric - porțiunea dilatată, distală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "antrul piloric - localizat proximal de sfincterul piloric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cardia - în apropierea cordului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "curbura mică de la care pleacă marele epiplon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre duoden se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "prezintă deschiderea ampulei hepatopancreatice, la nivelul căreia se varsă bila și sucul pancreatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține glande intestinale ce se deschid în criptele Lieberkühn",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se întinde între sfincterul piloric și valva ileocecală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă glande Brunner ce secretă enzime intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă aglomerări de țesut limfoid nodular",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "toate vitaminele din tractul digestiv provin din alimentație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul participă la activarea vitaminei D care va fi utilizată în organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "drogurile și toxinele sunt eliminate hepatic din sânge, prin excreția lor biliară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul membranei enterocitelor, difuziunea asigură transportul moleculelor lipidice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele epiteliale desprinse din tractul digestiv se desfac sub acțiunea enzimelor digestive",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre structurile digestive abdominale se pot afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "ansele jejun-ileale sunt acoperite de micul epiplon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "faringele se continuă cu esofagul, structură tubulară ce trece posterior de trahee",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul prezintă pe fața viscerală vezica biliară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colonul transvers este cuprins între colonul ascendent - situat la stânga - și colonul descendent - situat la dreapta",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreasul este localizat posterior de stomac și peritoneu",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pancreasul:",
+        "answers":  [
+                        {
+                            "text":  "este localizat posterior de curbura mică a stomacului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul duodenului, prezintă orificiile de deschidere ale ductelor sale, aflate la o distanță de 2,5 cm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este organizat sub formă de acini care formează 99% din structura sa",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fagocitează celulele albe și roșii îmbătrânite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o secreție enzimatică controlată de secretină și colecistokinină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre dinți și componentele lor sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "smalțul este cea mai dură substanță din organism",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dentina formează cea mai mare parte a dintelui",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pulpa dentară, situată între smalț și dentină, conține vase de sânge, nervi și țesut conjunctiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi deciduali sau temporari, în număr de 32",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați din coroană, gât și rădăcină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre glandele salivare sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "ductul parotidian se deschide lateral de frâul limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda sublinguală este denumită și glandă submandibulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe anexe ale tubului digestiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produc enzime care inițiază procesul de digestie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ductele sublinguale se deschid la nivelul planșeului oral",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre enzimele digestive sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "amilaza salivară este o enzimă proteolitică ce digeră moleculele de amidon și glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleaza acționează asupra picăturilor mari de grăsime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labfermentul are rol în digestia laptelui la adulți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripsina transformă proteinele în peptide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsina se formează din pepsinogen în prezența acidului clorhidric",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele parietale din stomac produc:",
+        "answers":  [
+                        {
+                            "text":  "mucus ce asigură protecție împotriva autodigestiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid clorhidric necesar digestiei lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "factor intrinsec necesar absorbției intestinale a vitaminei B\u003csub\u003e12\u003c/sub\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pepsină ce descompune proteinele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acid clorhidric ce activează pepsinogenul în pepsină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Gastrina:",
+        "answers":  [
+                        {
+                            "text":  "are efecte similare cu nervul vag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă efecte antagonice stimulării parasimpatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este secretat de celulele enteroendocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "controlează secreția de pepsinogen și HCl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este secretat de celulele mucoasei gastrice",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele intestinului subțire produc următoarele enzime digestive:",
+        "answers":  [
+                        {
+                            "text":  "secretina care stimulează secreția enzimatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aminopeptidaza care acționează asupra peptidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleaza care acționează pe acizii nucleici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "carboxipeptidaza care este o enzimă proteolitică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zaharaza care scindează zaharoza în dizaharide",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enzime digestive sunt implicate în digestia proteinelor:",
+        "answers":  [
+                        {
+                            "text":  "carboxipeptiaza secretată de acinii pancreatici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tripsina ce acționează la pH neutru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maltaza ce scindează dipeptidele în aminoacizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lactaza ce acționează la pH acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pepsina secretată sub formă inactivă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În capilarele sanguine din vilozitățile intestinale sunt absorbite:",
+        "answers":  [
+                        {
+                            "text":  "monozaharidele - glucoză, galactoză și fructoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acizii grași cu lanț scurt",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii proveniți din acțiunea enzimelor pancreatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trigliceridele sub formă de chilomicroni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acizii grași cu lanț lung",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul intestinului gros se absorb:",
+        "answers":  [
+                        {
+                            "text":  "acizii nucleici ce nu sunt descompuși de nucleaze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ionul de sodiu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aproximativ 300-400 ml apă/zi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aminoacizii rezultați din acțiunea chimotripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "unele vitamine produse de bacteriile intestinale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Din compoziția bilei fac parte:",
+        "answers":  [
+                        {
+                            "text":  "urobilinogenul ce este eliminat prin fecale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colesterolul resorbit odată cu sărurile biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "bilirubina derivată din degradarea hemoglobinei globulelor roșii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apa și ioni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lecitina ce este un fosfolipid",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Ficatul îndeplinește următoarele funcții metabolice:",
+        "answers":  [
+                        {
+                            "text":  "glicogenoliză, reprezentând transformarea glucozei în glicogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gluconeogeneză, reprezentând formarea de glucoză din anumiți aminoacizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fagocitoza hematiilor și leucocitelor îmbătrânite",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza unor proteine plasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dezaminare, proces implicat în metabolismul lipidelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

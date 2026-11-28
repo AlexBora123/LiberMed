@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Nervii cranieni cu fibre senzoriale nu pot:",
+        "answers":  [
+                        {
+                            "text":  "avea distribuție la nivelul gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conduce excitații de la celule nervoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trece prin oase ale neurocraniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "avea originea reală în mezencefal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "transmite impulsuri de la baroreceptori",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin partea stângă a mezencefalului nu pot fi conduse impulsuri de la:",
+        "answers":  [
+                        {
+                            "text":  "antebratul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stânca temporalului pe partea dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobul frontal stâng",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "articulația coxo-femurală stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "jumătatea dreaptă a limbii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii mușchi nu sunt inspiratori:",
+        "answers":  [
+                        {
+                            "text":  "diafragm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gâtului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dințat mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intercostali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din peretele anterior al abdomenului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În cordonul lateral drept al măduvei spinării se află fibre ce conduc impulsuri de la neuroni:",
+        "answers":  [
+                        {
+                            "text":  "pseudounipolari drepți",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "multipolari de aceeași parte",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "multipolari corticali stângi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "extrapiramidali de partea opusă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate variantele sunt corecte",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Neuronii multipolari medulari nu pot face sinapsă cu neuroni:",
+        "answers":  [
+                        {
+                            "text":  "somatosenzitivi de partea opusă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prelungiri celulipete ale neuronilor pseudounipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corticali de comandă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "visceromotori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alți neuroni multipolari medulari",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația incorectă referitoare la corpusculii Ruffini:",
+        "answers":  [
+                        {
+                            "text":  "sunt stimulați de relaxarea musculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt mecanoreceptori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt localizați în structuri derivate din ecto- și mezoderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au capsulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi stimulați de temperaturi crescute",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul gambei se găsesc mușchi:",
+        "answers":  [
+                        {
+                            "text":  "posteriori, ce conțin receptori și efectori pentru un reflex miotatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anteriori, care fac toți extensia degetelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "care fac flexia degetelor, situați în loja anterioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "peronieri, situați antero-medial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tibiali, situați superficial",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre constituenții bilei:",
+        "answers":  [
+                        {
+                            "text":  "bilirubina este excretată prin bilă și reabsorbită ileal odată cu sărurile biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sărurile biliare, secretate activ de celulele ductale, activează lipazele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lecitina intră în alcătuirea miceliilor hidrosolubile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sărurile biliare ajung în vena centrală prin circuitul entero-hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colesterolul ajunge în duoden în perioadele interdigestive",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Chilomicronii:",
+        "answers":  [
+                        {
+                            "text":  "includ acizi grași liberi, fosfolipide și colesterol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt eliberați prin transport vezicular la nivelul membranei apicale a enterocitului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "străbat membrana apicală și bazo-laterală a enterocitului prin difuziune",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt transportați prin chiliferele centrale și vase limfatice către ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt formați în enterocite cu ajutorul unor proteine endogene",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă referitoare la diafragm:",
+        "answers":  [
+                        {
+                            "text":  "sângele venos drenează indirect în vena cavă superioară și direct în vena cavă inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primește inervație viscerosenzitivă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătut dinspre cranial spre caudal de canalul toracic și nervul splanhnic mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limfaticele sale ajung în final toate în canalul toracic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin contracție determină creșterea presiunii în venele mari din torace",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre procesele pe care le suferă apa la nivel renal, este corect:",
+        "answers":  [
+                        {
+                            "text":  "reabsorbția apei la nivelul tubului contort distal este controlată de o neurosecreție hipotalamică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "reabsorbția apei la nivelul tubului contort proximal este dependentă hormonal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția apei la nivelul tubului colector se realizează la schimb cu K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4% din apa filtrată este reabsorbită la nivelul nefronilor juxtamedulari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toată apa filtrată este reabsorbită",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la ionul de Na\u003csup\u003e+\u003c/sup\u003e este adevărată:",
+        "answers":  [
+                        {
+                            "text":  "valoarea sa plasmatică poate fi de 140 mg/dl",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe perioada depolarizării pătrunde în celulă prin transport pasiv",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi reabsorbit pasiv la nivel renal, cu ajutorul pompelor metabolice ale nefrocitului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi secretat la schimb ionic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul colonului ascendent, Na\u003csup\u003e+\u003c/sup\u003e trece din peretele colic în lumenul acestuia",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre raporturile stabilite de vezicula seminală sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "posterior cu rectul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "superior cu vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "anterior cu simfiza pubiană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral cu ductul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inferior cu diafragma perineală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prostata, spre deosebire de vezicula seminală:",
+        "answers":  [
+                        {
+                            "text":  "stabilește raport cu ductul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produsul de secreție străbate uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este vascularizată de ramuri din artera iliacă internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește inferior de vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "produsul de secreție străbate canalul ejaculator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cifra 7 poate reprezenta:",
+        "answers":  [
+                        {
+                            "text":  "numărul total de ganglioni juxtaviscerali și prevertebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lungimea tubei uterine și a vaginului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "o valoare normală a pH-ului sanguin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul de coaste articulate direct cu corpul sternului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "numărul de nervi cranieni cu origine aparentă la nivelul bulbului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În sângele din vena testiculară se află:",
+        "answers":  [
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "13 ml O\u003csub\u003e2\u003c/sub\u003e la 100 ml sânge, în efort fizic intens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5% carbaminohemoglobină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "0,3 ml O\u003csub\u003e2\u003c/sub\u003e liber în plasmă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "CO\u003csub\u003e2\u003c/sub\u003e la o presiune de 40 mmHg",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Structurile care intră în alcătuirea căii genitale feminine nu au în comun:",
+        "answers":  [
+                        {
+                            "text":  "sunt străbătute de celule haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt acoperite la interior de epiteliu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trec prin diafragma perineală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "primesc vascularizație arterială din două surse",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă contractilitate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ramurile ventrale ale nervilor spinali:",
+        "answers":  [
+                        {
+                            "text":  "sunt mixte deoarece conțin fibre somatice și vegetative",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "formează plexuri nervoase ca și ramurile dorsale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot forma nervii intercostali, care sunt în număr de 12",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin prelungiri celulipete mielinizate și axoni nemielinizați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu pot fi dispuse segmental",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele foliculare sunt implicate în sinteza unor substanțe active:",
+        "answers":  [
+                        {
+                            "text":  "cu rol în mineralizarea osoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "care influențează miocardul de lucru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "care relaxează musculatura netedă arteriolară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lipidice, a căror secreție este reglată prin feedback umoral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele portale pot conține sânge:",
+        "answers":  [
+                        {
+                            "text":  "bogat în nutrimente preluate din intestin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "provenit din artera hipofizară superioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cu neurohormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "provenit din două surse: arterială și venoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt caracteristici comune ale gușii endemice și gușii exoftalmice:",
+        "answers":  [
+                        {
+                            "text":  "se pot trata cu hormoni tiroidieni de substituție",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă consecința excesului de hormoni tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupun hipertrofia glandei tiroide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apar ca efect al carenței de iod din alimentație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre afirmațiile referitoare la celulele ductale sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "sunt implicate în secreția enzimelor pancreatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule conjunctive de formă cubică sau cilindrică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot conține receptori pentru o neurosecreție hipotalamică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă împreună cu celule binucleate la secreția bilei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe fața anterolaterală a măduvei prelungite se pot evidenția:",
+        "answers":  [
+                        {
+                            "text":  "un șanț care se lărgește și participă la delimitarea ventriculului IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "originile aparente pentru fibrele senzoriale a două perechi de nervi cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "un șanț median mai adânc, care separă fibrele piramidale cu origine în cei doi lobi frontali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nuclei proprii cu rol în reglarea sensibilității de control al mișcării",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Asociați corect substanța/ionul cu mecanismul de transport care o/îl caracterizează:",
+        "answers":  [
+                        {
+                            "text":  "Ca\u003csup\u003e2+\u003c/sup\u003e – transport activ secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "K\u003csup\u003e+\u003c/sup\u003e – pasiv prin componenta proteică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tirozină – cotransport",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "uree – difuziune fără cărăuș",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele procese se realizează cu consum de energie:",
+        "answers":  [
+                        {
+                            "text":  "ieșirea Na\u003csup\u003e+\u003c/sup\u003e din celulă când la nivelul membranei nu se produc impulsuri electrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "efluxul de K\u003csup\u003e+\u003c/sup\u003e în perioada repolarizării membranei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reintroducerea K\u003csup\u003e+\u003c/sup\u003e în celulă în timpul potențialului de repaus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "intrarea Na\u003csup\u003e+\u003c/sup\u003e în celulă când potențialul de membrană este de -80 mV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivel celular, produșii de secreție ai glandelor endocrine pot:",
+        "answers":  [
+                        {
+                            "text":  "acționa la nivelul membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "influența activitatea ribozomilor sau a mitocondriilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menține valoarea normală a calcemiei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "influența cantitatea de incluziuni citoplasmatice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre calea acustică este corect să afirmăm:",
+        "answers":  [
+                        {
+                            "text":  "axonii neuronilor diencefalici se proiectează în girul temporal superior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dendrite ale protoneuronului străbat membrana bazilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "axonii deutoneuronilor ies din stânca temporalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "impulsurile de la organul Corti drept pot străbate jumătatea stângă a mezencefalului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații referitoare la anticorpi sunt false:",
+        "answers":  [
+                        {
+                            "text":  "concentrația lor plasmatică este de 2,5 g/dl",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot fi sintetizați de limfocitul B",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot fi prezenți în secreții exocrine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt polizaharide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele cu secreție mucoasă pot primi inervație cu origine în toți ganglionii:",
+        "answers":  [
+                        {
+                            "text":  "prevertebrali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "juxtaviscerali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "paravertebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "simpatici toracali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre raporturile următoare sunt corecte:",
+        "answers":  [
+                        {
+                            "text":  "uterul se află posterior de vezica urinară și uretră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "diafragma perineală este străbătută de ductul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalul ejaculator se deschide în uretră deasupra prostatei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata se află posterior de simfiza pubiană",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În perioada preovulatorie, în tractul genital feminin se pot afla:",
+        "answers":  [
+                        {
+                            "text":  "ovocitul secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "foliculul ovarian cavitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celule haploide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule diploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În perioada postovulatorie pot avea loc următoarele evenimente:",
+        "answers":  [
+                        {
+                            "text":  "corpul alb degenerează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează țesut cicatricial în ovar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulele foliculare secretă estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovocitul secundar poate deveni ovul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre neuronii multipolari este corect să se afirme:",
+        "answers":  [
+                        {
+                            "text":  "pot trimite impulsuri la neuroni somatomotori de partea opusă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot face sinapsă cu neuroni din cornul posterior medular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot face sinapsă cu neuroni visceromotori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsesc atât în SNC, cât și în SNP",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vena renală stângă – selectați afirmațiile adevărate:",
+        "answers":  [
+                        {
+                            "text":  "are raport posterior cu aorta abdominală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conținutul de O\u003csub\u003e2\u003c/sub\u003e poate fi de 8 ml/dl în efort fizic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presiunea parțială a CO\u003csub\u003e2\u003c/sub\u003e este de 46 mmHg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate conține hormoni steroizi din sursă dublă de secreție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele peritubulare:",
+        "answers":  [
+                        {
+                            "text":  "conțin mai multă creatinină decât capilarele corpusculului renal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "asupra lor acționează aldosteronul și parathormonul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prezente numai în corticala renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primesc sânge cu O\u003csub\u003e2\u003c/sub\u003e la o presiune de 100 mmHg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre lecitină este corect să afirmăm:",
+        "answers":  [
+                        {
+                            "text":  "intră în structura miceliilor hidrosolubile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are rol în emulsionarea lipidelor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este de natură proteică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pătrunde în enterocit în procesul absorbției intestinale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Poate fi reglată direct prin feedback nehormonal secreția de:",
+        "answers":  [
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "parathormon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prelungirile celulifuge cu origine în ganglionul trigeminal stâng pot ajunge la:",
+        "answers":  [
+                        {
+                            "text":  "talamusul drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mușchi drepți care ridică sau coboară mandibula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dinți superiori stângi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "neuroni stângi mezencefalici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile incorecte:",
+        "answers":  [
+                        {
+                            "text":  "artera ovariană se desprinde din aortă între artera mezenterică superioară și cea renală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera testiculară străbate diafragma perineală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera femurală se află medial de vena femurală în partea superioară a coapsei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vena iliacă comună stângă se află postero-medial de artera omonimă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Colesterolul:",
+        "answers":  [
+                        {
+                            "text":  "intră în alcătuirea sărurilor biliare și corticotropinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "plasmatic este crescut sub acțiunea tiroxinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește în constituția chilomicronilor și a plasmalemei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "absorbit la nivel intestinal, ajunge prin vena portă la ficat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În ziua 20 a ciclului genital feminin:",
+        "answers":  [
+                        {
+                            "text":  "ovocitul secundar poate fi eliminat din tuba uterină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează corpul galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovocitul secundar poate fi fertilizat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mucusul cervical este mai puțin vâscos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cifra 8 reprezintă numărul:",
+        "answers":  [
+                        {
+                            "text":  "dinților inervați de nervul maxilar drept",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "de ganglioni juxtaviscerali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleilor pontini motori",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "de articulații stabilite de osul frontal cu oase pereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre raporturile următoare sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "glanda pineală este situată între corpul calos și partea posterioară a mezencefalului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epitalamusul se găsește posterior de talamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul se află anterior de pedunculii cerebrali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ventriculul III este delimitat lateral și inferior de hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile incorecte despre lipaze:",
+        "answers":  [
+                        {
+                            "text":  "sunt active numai în lumenul intestinal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pot avea activitate slabă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția lor este stimulată de glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lecitina poate favoriza activitatea lor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Motilitatea tubului digestiv poate fi stimulată de:",
+        "answers":  [
+                        {
+                            "text":  "sistemul nervos enteric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre colinergice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția celulelor canaliculelor biliare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmațiile corecte:",
+        "answers":  [
+                        {
+                            "text":  "diafragma este străbătută dinspre cranial spre caudal de nervii splanhnici mari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "masticația se poate desfășura voluntar prin intervenția fibrelor piramidale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nervul VII conduce în sensuri opuse impulsurile pentru gustul dulce și pentru închiderea ochiului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii de la nivelul capului pot avea prelungiri permanente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "SRAA proiectează cortical difuz impulsuri de la:",
+        "answers":  [
+                        {
+                            "text":  "chemoreceptori și baroreceptori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptori cu adaptare rapidă la stimul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "terminații nervoase libere din piele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "receptorii din labirintul membranos cu celule așezate pe două rânduri",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la prelungirile celulipete este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "pot stabili sinapse cu transmitere bidirecțională a impulsurilor în pereții organelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot traversa columela",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pot conduce impulsuri de la encefal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toate stabilesc contacte sinaptice cu receptorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prelungirile celulifuge ale neuronilor multipolari pot stabili sinapse cu neuroni:",
+        "answers":  [
+                        {
+                            "text":  "din trunchiul cerebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "multipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "bipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "medulari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul contracției mușchilor papilari:",
+        "answers":  [
+                        {
+                            "text":  "presiunea în ventricul crește",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se aude zgomotul 1",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "valvele semilunare se închid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "valvele atrioventriculare se deschid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Stomacul se învecinează cu:",
+        "answers":  [
+                        {
+                            "text":  "peretele anterior al abdomenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta abdominală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ficatul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul tubular renal, este adevărat:",
+        "answers":  [
+                        {
+                            "text":  "porțiunea tubului renal unde se desfășoară reabsorbția facultativă de apă se află numai în medulara renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reabsorbția la nivelul tubului contort proximal este independentă hormonal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivelul său se pot filtra hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vascularizația este asigurată de capilarele provenite din arteriola eferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți perechile de vase care se încrucișează:",
+        "answers":  [
+                        {
+                            "text":  "artera pulmonară dreaptă și vena cavă superioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera femurală și vena femurală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta abdominală și vena renală stângă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera iliacă comună dreaptă și vena cavă inferioară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La glandele mucoase ajung fibre din:",
+        "answers":  [
+                        {
+                            "text":  "toți ganglionii juxtaviscerali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ganglioni de pe traiectul nervilor cranieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ganglioni intramurali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "toți ganglionii prevertebrali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La inervația regiunii zigomatice contribuie fibre:",
+        "answers":  [
+                        {
+                            "text":  "celulipete care se termină cu ramificații butonate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "motorii cu origine pontină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "senzitive ce iau contact cu fibre intrafusale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celulifuge ce inervează fibre extrafusale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele componente ale urinei se filtrează și se secretă tubular:",
+        "answers":  [
+                        {
+                            "text":  "apa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "amoniac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "K\u003csup\u003e+\u003c/sup\u003e",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creatinina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Arteriola eferentă poate conține:",
+        "answers":  [
+                        {
+                            "text":  "CO\u003csub\u003e2\u003c/sub\u003e la o presiune de 40 mmHg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mai puțină apă decât arteriola aferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cataboliți azotați",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "H\u003csup\u003e+\u003c/sup\u003e dacă pH-ul este de 7,40",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Capilarele perialveolare:",
+        "answers":  [
+                        {
+                            "text":  "conțin în perete fibre elastice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dau naștere la venule ce conțin O\u003csub\u003e2\u003c/sub\u003e la o presiune de 40 mmHg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au aceeași structură ca și vasele limfatice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află în pereții tuturor componentelor lobulului pulmonar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Cifra 7 poate reprezenta:",
+        "answers":  [
+                        {
+                            "text":  "valoarea debitului respirator în boala Basedow",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coasta inferioară în dreptul căreia este poziționată glanda mamară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lățimea vaginului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "o valoare normală a presiunii diastolice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vaginul, spre deosebire de tuba uterină:",
+        "answers":  [
+                        {
+                            "text":  "poate fi străbătut de celule haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are în structura sa fibre musculare netede",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epiteliul de acoperire este unistratificat pavimentos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate avea o lungime de 9 cm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

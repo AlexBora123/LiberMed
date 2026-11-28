@@ -1,0 +1,777 @@
+﻿[
+    {
+        "question":  "Osul care conține foramen magnum este:",
+        "answers":  [
+                        {
+                            "text":  "occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "etmoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "frontal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sfenoid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul etmoid:",
+        "answers":  [
+                        {
+                            "text":  "formează maleola medială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este parte a centurii pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se articulează cu femurul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține șaua turcească",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "separă cavitatea nazală de cutia craniană",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Tuberozitatea tibială:",
+        "answers":  [
+                        {
+                            "text":  "se află pe fibulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este parte a craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este parte a osului coxal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situată pe femur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă loc de inserție a ligamentului patelar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Fosa mandibulară se găsește la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "osului zigomatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sternului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maxilei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osului temporal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osului frontal",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sunt oase tarsiene următoarele:",
+        "answers":  [
+                        {
+                            "text":  "oasele carpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul trapezoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul cuboid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul semilunar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul hamatum",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre scheletul axial se poate spune că:",
+        "answers":  [
+                        {
+                            "text":  "include coloana vertebrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include radiusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include femurul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include craniul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include humerusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele feței includ:",
+        "answers":  [
+                        {
+                            "text":  "osul temporal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul occipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul zigomatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul parietal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul lacrimal",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Discurile intervertebrale:",
+        "answers":  [
+                        {
+                            "text":  "se află înăuntrul corpurilor vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au un nucleu central",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt formate din cartilaj fibros",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află între corpurile vertebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se află între arcurile vertebrale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele centurii pectorale sunt:",
+        "answers":  [
+                        {
+                            "text":  "pectoralul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sternul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clavicula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scapula",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele gambei sunt:",
+        "answers":  [
+                        {
+                            "text":  "tibia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "talusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibula",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "patela",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "femurul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele antebrațului sunt:",
+        "answers":  [
+                        {
+                            "text":  "clavicula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scapula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ulna",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "radiusul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul coxal este format din:",
+        "answers":  [
+                        {
+                            "text":  "sacru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pubis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ischion",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "coccis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ilion",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Femurul prezintă:",
+        "answers":  [
+                        {
+                            "text":  "trohanter mare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maleolă medială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șa turcească",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apofiza coronoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trohanter mic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Tibia prezintă:",
+        "answers":  [
+                        {
+                            "text":  "condil lateral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maleolă laterală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "condil medial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "olecran",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maleolă medială",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sacrul:",
+        "answers":  [
+                        {
+                            "text":  "este os al craniului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la formarea pelvisului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este os al membrului inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din scheletul axial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu oasele coxale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sternul este alcătuit din:",
+        "answers":  [
+                        {
+                            "text":  "acromion",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "manubriu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "corp",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiză xifoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiză coracoidă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele carpiene:",
+        "answers":  [
+                        {
+                            "text":  "permit flexibilitatea încheieturii mâinii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu falangele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt situate distal de radius și de ulnă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt așezate pe un rând",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt așezate pe două rânduri",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Pelvisul feminin comparat cu cel masculin, are:",
+        "answers":  [
+                        {
+                            "text":  "osul sacru mai larg",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul coccis mai flexibil",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cavitate mai îngustă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cavitate mai scurtă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "distanța dintre tuberozitățile ischiadice mai mică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vertebra tipică prezintă:",
+        "answers":  [
+                        {
+                            "text":  "corp vertebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofize transversale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiză spinoasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "arc vertebral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiza zigomatică",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cușca toracică:",
+        "answers":  [
+                        {
+                            "text":  "protejează organele toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include claviculele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include sternul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include coastele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "include scapulele",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Maxila:",
+        "answers":  [
+                        {
+                            "text":  "este os pereche",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la formarea palatului dur",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face parte din oasele feței",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este vertebră cervicală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține sinus maxilar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Radiusul:",
+        "answers":  [
+                        {
+                            "text":  "se articulează cu humerusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat lateral în antebraț",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la articulația încheieturii mâinii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă proces stiloid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este os al gambei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ulna:",
+        "answers":  [
+                        {
+                            "text":  "se articulează cu oasele metacarpiene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă apofiză coronoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situată lateral în antebraț",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "participă la formarea cotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă olecran",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele tarsiene:",
+        "answers":  [
+                        {
+                            "text":  "se articulează cu metatacarpienele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "includ calcaneul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fac parte din oasele cutiei craniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fac parte din scheletul membrului inferior",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "includ talusul",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Oasele cutiei craniene includ:",
+        "answers":  [
+                        {
+                            "text":  "osul zigomatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mandibula",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "osul occipital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "osul frontal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maxila",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Coastele adevărate:",
+        "answers":  [
+                        {
+                            "text":  "sunt numite și coaste flotante",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt primele șapte perechi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează direct cu sternul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "participă la formarea cuștii toracice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fac parte din scheletul axial",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Coccisul:",
+        "answers":  [
+                        {
+                            "text":  "participă la formarea coloanei vertebrale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu vomerul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este alcătuit din vertebre fuzionate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat inferior față de sacru",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este mai rigid decât la bărbați",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Humerusul:",
+        "answers":  [
+                        {
+                            "text":  "prezintă fosa coronoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este principalul os al antebrațului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă fosa glenoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă trohanter mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă fosa olecraniană",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Scapula prezintă:",
+        "answers":  [
+                        {
+                            "text":  "acromion",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fosa glenoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiză coracoidă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "apofiză coronoidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tuberozitatea deltoidă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Clavicula:",
+        "answers":  [
+                        {
+                            "text":  "se articulează lateral cu humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "face parte din centura pectorală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "atașează scapula de partea superioară a sternului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "face parte din scheletul axial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este os al brațului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre femur sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "se articulează cu tibia",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește la nivelul piciorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă inferior capul femural",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se articulează cu oasele centurii pelvine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este cel mai mare os al corpului",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

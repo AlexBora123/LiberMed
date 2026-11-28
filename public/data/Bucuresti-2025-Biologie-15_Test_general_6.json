@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Despre laringe sunt adevărate următoarele afirmații:",
+        "answers":  [
+                        {
+                            "text":  "derivă embriologic din ectoderm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă continuarea traheei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are raporturi posterioare cu traheea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă prima componentă a sistemului respirator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă un cartilaj de tip elastic",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Sistemul port hipotalamo-hipofizar are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "reprezintă o legătură funcțională a lobului posterior hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă capilare la cele două extremități",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "leagă hipotalamusul mijlociu de neurohipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "include artera hipofizară superioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă tireostimulina",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre mușchiul solear sunt adevărate afirmațiile, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "este inervat de ramuri anterioare ale nervilor spinali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține unui mușchi cu trei origini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este vascularizat de artera tibială posterioară, ramură a arterei femurale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este situat anterior de mușchiul gastrocnemian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține lojei posterioare a gambei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din circuitul enterohepatic fac parte următoarele elemente:",
+        "answers":  [
+                        {
+                            "text":  "vena mezenterică inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera hepatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampula Vater",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalul Santorini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pilorul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mezencefalul are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "delimitează anterior ventriculul IV",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține corpii geniculați laterali",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primește fibre din tractul optic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă pe fața anterioară pedunculii cerebeloși",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă originea unor căi piramidale",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre spermatozoid sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "se formează în urma diviziunii spermiilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează la nivelul celulelor Leydig",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o celulă diploidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este viabil în tractul genital feminin cca 72 de ore",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă 23 de cromozomi perechi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre chimotripsină sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "este activată de tripsina produsă de celulele ductale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scindează aminoacizii rezultați sub acțiunea tripsinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acțiunea sa duce la formarea de dipeptide",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "necesită prezența sărurilor biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "protejează pancreasul de autodigestie",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Raporturile de vecinătate ale aortei ascendente sunt următoarele:",
+        "answers":  [
+                        {
+                            "text":  "anterior – artera pulmonară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "posterior – artera pulmonară stângă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral stânga – trunchiul pulmonar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "lateral dreapta – vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lateral stânga – venele pulmonare stângi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre calciu sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "transformă tromboplastina în trombină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ajută la menținerea potențialului membranar de repaus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează absorbția vitaminei D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în alcătuirea cromozomilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se secretă la nivelul nefronului sub acțiunea PTH",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre transportul gazelor sangvine:",
+        "answers":  [
+                        {
+                            "text":  "oxihemoglobina disociază la creșterea pH-ului plasmatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "CO\u003csub\u003e2\u003c/sub\u003e se transportă 95% în plasmă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la nivel tisular, presiunea parțială a O\u003csub\u003e2\u003c/sub\u003e este de 46 mm Hg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "carbaminohemoglobina se formează în urma migrării clorului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la efort fizic, coeficientul de cedare al O\u003csub\u003e2\u003c/sub\u003e crește cu 12%",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scapula are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "se articulează medial cu humerusul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează două articulații",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are baza orientată inferior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparține scheletului toracelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt greșite",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Centrul sațietății are următoarea localizare:",
+        "answers":  [
+                        {
+                            "text":  "nucleu amigdalian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus ventromedial",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "măduva prelungită",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamus lateral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipocamp",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre secreția renală de hidrogen putem afirma:",
+        "answers":  [
+                        {
+                            "text":  "ajută la menținerea echilibrului hidric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se realizează în tubul contort proximal sub acțiunea aldosteronului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate determina creșterea pH-ului urinar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se poate face prin schimb ionic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se realizează la nivelul capsulei Bowman",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre celulele ganglionare retiniene putem afirma:",
+        "answers":  [
+                        {
+                            "text":  "pot realiza conexiuni cu mai mulți neuroni bipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "formează primul strat al retinei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă originea căii optice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule de susținere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule de asociație",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați asocierile corecte:",
+        "answers":  [
+                        {
+                            "text":  "timus – glandă mixtă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GRH – hipotalamus mijlociu",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule alfa pancreatice – acini pancreatici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH – celule Leydig",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogen – osteoclaste",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce se caracterizează fibrele „în floare”:",
+        "answers":  [
+                        {
+                            "text":  "sunt dendrite ale neuronilor gamma",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsesc la periferia fibrelor intrafusale cu lanț nuclear",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt fibre musculare striate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt prelungiri celulifuge ale unor neuroni pseudounipolari",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt polinucleate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fața medială a emisferei cerebrale prezintă următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "talamusul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "șanțul parietooccipital",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scizura calcarină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trigonul cerebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "șanțul Rolando",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Țesut cartilaginos hialin întâlnim în:",
+        "answers":  [
+                        {
+                            "text":  "ligamente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tendoane",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "meniscuri articulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pavilionul urechii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cartilaje de creștere",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Mușchiul drept medial are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "are rol în apropierea coapselor de planul mediosagital",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este inervat de ramuri ale nervilor spinali cu originea în conul medular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este în aceeași lojă cu mușchiul croitor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este vascularizat de ramuri ale arterei femurale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce se caracterizează activitatea colonului proximal:",
+        "answers":  [
+                        {
+                            "text":  "are ca elemente componente cecul și apendicele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă apendici epiploici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are activitate motorie controlată de măduva S\u003csub\u003e2\u003c/sub\u003e–S\u003csub\u003e4\u003c/sub\u003e",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează absorbția apei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre acizii biliari sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "au rol în formarea miceliilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "facilitează emulsionarea lipidelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "intră în circuitul enterohepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "îi găsim în componența chilomicronilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Glucagonul și cortizolul au în comun următoarele:",
+        "answers":  [
+                        {
+                            "text":  "sunt produși de secreție ai unor celule epiteliale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scad lipoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "realizează proteoliza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cresc glicemia prin gluconeogeneză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre sistemul respirator sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "are origine endodermală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "drenează sângele atât în circulația sistemică, cât și în cea pulmonară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă un epiteliu pseudostratificat ciliat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are structuri cartilaginoase de tip elastic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Închiderea valvelor semilunare semnifică:",
+        "answers":  [
+                        {
+                            "text":  "începutul umplerii ventriculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "debutul diastolei izovolumetrice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sfârșitul fazei de ejecție",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "începutul diastolei generale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre granulocite sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "sunt implicate în sinteza de anticorpi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt subîmpărțite în cinci categorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au rol important în prima fază a hemostazei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt celule conjunctive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Atât calea acustică, cât și cea optică se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "ambele căi au stație mezencefalică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin fibre de proiecție corticale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au proiecție corticală bilaterală, având fibre directe și încrucișate",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "au al II-lea neuron situat diencefalic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre enzimele următoare sunt asociate microvililor enterocitari:",
+        "answers":  [
+                        {
+                            "text":  "nucleazele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tripeptidazele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "colesterol-lipaza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "maltoza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Întâlnim aspect tubuloacinos în următoarele:",
+        "answers":  [
+                        {
+                            "text":  "lobulii pulmonari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulele Langerhans",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pancreas",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glande exocrine",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Unde se găsesc trabecule:",
+        "answers":  [
+                        {
+                            "text":  "în epifiza humerală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe fața internă a ventriculului stâng",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "pe pereții interni ai atriului drept",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în structura ganglionilor limfatici inghinali drepți",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce se caracterizează capilarele peritubulare:",
+        "answers":  [
+                        {
+                            "text":  "conțin un volum sangvin mai mic decât cel din arteriola aferentă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt implicate în procesul de filtrare glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se continuă cu arteriola eferentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află doar în corticala renală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fasciculul piramidal direct are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "conține cca 75% din fibrele piramidale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "controlează motilitatea voluntară de partea opusă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are origine corticală și subcorticală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coboară prin cordonul anterior medular de aceeași parte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ce raporturi de vecinătate stabilește vezicula seminală:",
+        "answers":  [
+                        {
+                            "text":  "inferior – prostata",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "posterior – rectul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anterior – vezica urinară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "medial – canalul deferent",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele cu rol endocrin, de natură endodermală, pot secreta următoarele:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acetilcolină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hidrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Diafragma este străbătută dinspre superior spre inferior de:",
+        "answers":  [
+                        {
+                            "text":  "fibre mielinice cu originea în coarnele laterale medulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta ascendentă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vena cavă inferioară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fibre preganglionare parasimpatice cu originea în măduva prelungită",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Peristaltismul secundar se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este coordonat de sistemul nervos enteric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se continuă până când alimentele străbat orificiul piloric",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se datorează prezenței alimentelor în esofag",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este prezent în partea cranială a esofagului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracteristicile miofibrilei sunt următoarele:",
+        "answers":  [
+                        {
+                            "text":  "este acoperită de endomisium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este delimitată de sarcolemă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mitocondrii dispuse periferic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține benzi A (disc clar) și benzi I (disc întunecat)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Traseul prin care o moleculă de vitamina A ajunge direct după absorbția intestinală la retina dreaptă include:",
+        "answers":  [
+                        {
+                            "text":  "vena limfatică dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera carotidă comună dreaptă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "artera subclaviculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "artera vertebrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele roluri este îndeplinit în organism de proteine:",
+        "answers":  [
+                        {
+                            "text":  "transport plasmatic al oxigenului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sinteza hormonală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "răspunsul imun specific",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "contracție musculară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre bronhiola respiratorie putem afirma următoarele:",
+        "answers":  [
+                        {
+                            "text":  "participă la schimburile de gaze",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține surfactant",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "derivă din bronhiola lobulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este urmată de bronhiola terminală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care sunt factorii care influențează tonusul musculaturii netede arteriolare?",
+        "answers":  [
+                        {
+                            "text":  "concentrația unor metaboliți locali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "activitatea unor mediatori chimici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "presiunea arterială",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele simpatice postganglionare periarteriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre nervul maxilar sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "are originea aparentă pe fața anterolaterală a punții",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are originea reală în ganglionul trigeminal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține doar prelungiri celulipete",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se distribuie dinților arcadei superioare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele celule pot fi binucleate?",
+        "answers":  [
+                        {
+                            "text":  "hepatocitele",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "neuronii medulari din coarnele laterale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibra musculară striată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele cartilaginoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Prin ce se caracterizează colonul transvers:",
+        "answers":  [
+                        {
+                            "text":  "are ganglioni intramurali",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă superior raporturi de vecinătate cu curbura mare a stomacului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se proiectează în regiunea periombilicală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are două surse arteriale de vascularizație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre foliculul de Graaf sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "după ovulație este înlocuit de corpul galben",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă un ovocit situat excentric, înconjurat de zona pellucida",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează în perioada preovulatorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre urina finală sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "conține 0,6–0,8 g acid uric",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește în capilarele peritubulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate conține celule conjunctive",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nu are glucoză în mod normal datorită reabsorbției acesteia din urina primară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre canalul ejaculator sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "străbate prostata de la vârf spre bază",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se unește cu cel de partea opusă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se continuă cu canalul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un canal pereche",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele structuri sunt vascularizate de ramuri ale arterei iliace interne sau ramuri ale acestora:",
+        "answers":  [
+                        {
+                            "text":  "ovarul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "penisul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "rectul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "diafragma perineală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele oase participă la delimitarea orbitei:",
+        "answers":  [
+                        {
+                            "text":  "lacrimal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "maxilar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zigomatic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre macula otolitică sunt adevărate afirmațiile:",
+        "answers":  [
+                        {
+                            "text":  "la baza celulelor receptoare ajung dendrite ale unor neuroni bipolari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prezintă celule senzoriale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are celule de susținere situate pe membrana bazilară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este stimulată în condiții statice și dinamice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Zgomotul I cardiac are următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "are tonalitate joasă",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este generat de contracția miocardului atrial",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "precede faza izometrică a contracției ventriculare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "poate fi înregistrat grafic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un pacient cu grup AII Rh pozitiv prezintă în plasmă următoarele:",
+        "answers":  [
+                        {
+                            "text":  "antigen D",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aglutinine alfa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gamaglobuline",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrinogen",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Canalul deferent se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "trece medial de vezicula seminală corespunzătoare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "străbate de la bază spre vârf prostata",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă continuarea canalului ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are un segment la nivelul scrotului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Osul iliac prezintă următoarele caracteristici:",
+        "answers":  [
+                        {
+                            "text":  "conține măduvă osoasă roșie la vârstnici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu 5 oase ale coloanei vertebrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează din mezoderm",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se articulează cu osul ischionic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre fornix sunt adevărate următoarele:",
+        "answers":  [
+                        {
+                            "text":  "ajunge la nivelul hipotalamusului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se găsește superior de talamus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține prelungiri neuronale celulipete",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trece inferior de corpul calos",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Valva mitrală se caracterizează prin următoarele:",
+        "answers":  [
+                        {
+                            "text":  "are 2 cuspide legate de mușchi papilari",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "permite trecerea sângelui unidirecțional",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se deschide activ, cu contracție musculară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este responsabilă de apariția zgomotului diastolic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii hormoni intervin în metabolismul calciului:",
+        "answers":  [
+                        {
+                            "text":  "glucocorticoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calcitonina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul hipocondrului stâng se pot observa:",
+        "answers":  [
+                        {
+                            "text":  "stomacul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "splina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezenterul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ansele intestinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul mediastinului se găsesc următoarele elemente anatomice:",
+        "answers":  [
+                        {
+                            "text":  "nervii splanhnici, formați din fibre preganglionare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "canalul toracic, anterior de coloana vertebrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul, posterior de stern",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aorta ascendentă, posterior de vena pulmonară dreaptă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următorii hormoni acționează asupra corpului galben:",
+        "answers":  [
+                        {
+                            "text":  "progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "luteotrop",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele afirmații referitoare la epididim sunt adevărate:",
+        "answers":  [
+                        {
+                            "text":  "face parte din căile spermatice intratesticulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află pe marginea posterioară a testiculului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "conține canalele eferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "continuă canalul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

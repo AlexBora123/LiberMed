@@ -1,0 +1,1252 @@
+﻿[
+    {
+        "question":  "Alegeți afirmația corectă cu privire la sistemul reproducător feminin:",
+        "answers":  [
+                        {
+                            "text":  "în vestibul se deschid orificiul anal și uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompa uterină este organul copulator feminin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labia mare formează marginile vestibulului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul este locul fecundației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "uterul este situat anterior față de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vaginul este situat posterior față de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul larg al uterului conține ureterul",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezovarium leagă ovarul de ligamentul rotund al uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stratul intern al uterului este numit perimetru",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Fecundația are ca rezultat următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "rezultă sexul viitorului individ",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este finalizată a doua fază a meiozei a oocitului secundar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează zigotul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă o celulă cu 46 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se elimină primul globul polar",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "uterul prezintă de la interior spre exterior: endometru, miometru și perimetru",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vaginul reprezintă calea de expulzare a nou-născutului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompa uterină transportă zigotul pentru a fi fecundat de spermatozoizi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovarul produce oocite, dar și estrogeni și progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul asigură suportul nutritiv pentru dezvoltarea embrionului",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Procesul de oogeneză se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "debutează după pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se desfășoară în foliculii ovarieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "are ca rezultat obținerea de ovule diploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se află sub controlul LH-ului hipotalamic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celulele care inițiază oogeneza se numesc oocite primare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre trompele uterine este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "istmul este un segment lung în raport cu ovarul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "dinspre uter prezintă 3 regiuni: infundibul, ampulă, istm",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fimbriile prezintă un aspect regulat, ramificat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampula are pliuri și un epiteliu ciliat",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Miometrul:",
+        "answers":  [
+                        {
+                            "text":  "are un strat bazal activ în travaliu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se continuă cu mezoteliul ligamentului larg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un strat numit seroasă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se contractă ritmic în travaliul din timpul nașterii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este format din fibre musculare striate",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Foițele embrionare:",
+        "answers":  [
+                        {
+                            "text":  "din mezoderm derivă glanda pituitară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din mezoderm se dezvoltă structurile anexe ale tubului digestiv",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se diferențiază în procesul de gastrulație",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din endoderm derivă sistemul circulator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În procesul de fecundație se succed în ordine următoarele evenimente:",
+        "answers":  [
+                        {
+                            "text":  "capacitația spermatozoidului – deblocarea oocitului primar – penetrarea oocitului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia învelișului oocitului secundar – penetrarea unui spermatozoid – modificarea membranei oocitului secundar – ieșirea oocitului din metafaza II – finalizarea meiozei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "capacitația spermatozoizilor – eliberarea enzimelor din acrozomi – deblocarea metafazei oocitului secundar – modificarea membranei oocitului – penetrarea unui spermatozoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "enzimele din acrozomi digeră învelișul oocitului primar – un spermatozoid penetrează membrana oocitului – membrana oocitului se modifică, blocând intrarea altui spermatozoid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "digestia oocitului primar – penetrarea unui spermatozoid – ieșirea oocitului din metafaza II – finalizarea meiozei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "în luna a șaptea de dezvoltare se deschid ochii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la debutul travaliului, secreția de progesteron din placentă crește",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corionul este zona din interiorul amniosului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sistemele de organe iau naștere în perioada fetală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din endoderm se dezvoltă sistemul nervos",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Glandele vestibulare:",
+        "answers":  [
+                        {
+                            "text":  "se mai numesc glande Bartholin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "sunt situate anterior de clitoris",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se mai numesc glande Skene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aparțin aparatului genital masculin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prin secreția lor lubrifiază anusul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Ovogeneza:",
+        "answers":  [
+                        {
+                            "text":  "există aproximativ 200.000 de ovocite primare la pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu este influențată de FSH și LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune apariția celui de-al doilea globul polar, care degenerează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după finalizarea primei faze a meiozei, ovocitul secundar se transformă în primul globul polar care conține 46 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "începe în a 3-a lună după naștere",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații despre uter sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "are trei straturi în structura sa",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "protejează embrionul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este un organ cavitar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este locul fecundației",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "găzduiește fătul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Care dintre următoarele enunțuri despre ovar este corect:",
+        "answers":  [
+                        {
+                            "text":  "este un organ nepereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă în centrul său cortexul ovarian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este locul de maturare al ovocitului primar, care duce la formarea ovogoniilor la finalul primei diviziuni meiotice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este suspendat de ligamentul larg al uterului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este susținut de corpul uterin prin intermediul ligamentului suspensor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă cu privire la ligamentul larg al uterului:",
+        "answers":  [
+                        {
+                            "text":  "conține trompele uterine de-a lungul limitei superioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se continuă cu perimetrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține ureterele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține mezovarium",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reprezintă un repliu al peritoneului care se fixează pe pereții mediali și plafonul cavității pelvine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "himenul este o cută subțire de epiteliu ce acoperă orificiul vaginal, care se deschide în vestibul, posterior de orificiul uretral",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mezovarium leagă ovarul de ligamentul rotund al uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fornixul reprezintă locul de deschidere al istmului uterin în vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "mezoteliul ligamentului larg al uterului se continuă cu miometrul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompele uterine, care au o lungime de 12,5 mm, prezintă în apropierea uterului o porțiune numită infundibul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "mons pubis este situat în spatele simfizei pubiene, reprezentând o zonă de țesut adipos care nu suferă modificări la pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "orificiul uretral se deschide în vestibul împreună cu glandele Bartholin și parauretrale Skene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "orificiul vaginal se deschide în spațiul delimitat de labiile mici și este situat anterior de orificiul uretral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în partea anterioară, labiile mici vin în raport cu zona cutanată dintre anus și vulvă a perineului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labiile mici sunt acoperite de labiile mari, acestea din urmă fiind cute mucoase ce delimitează vestibulul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "canalele alveolare se deschid la nivelul mamelonului, care înconjoară areola mamară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limitele glandei mamare sunt între coastele II-IV, la nivelul regiunii toracice posterioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "limita profundă a glandei mamare (alveolare) este fascia mușchiului mic pectoral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "suptul determină o secreție lactată crescută, care se află sub controlul prolactinei secretate de hipotalamus",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul areolei mamare se găsesc glande sebacee și sudoripare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "menarha presupune eliminarea stratului bazal al endometrului împreună cu secrețiile glandulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "faza secretorie are loc între zilele 1–5 ale unui ciclu menstrual de 28 de zile și este marcată de o secreție crescută a glandelor endometriale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în timpul fazei menstruale, nivelul progesteronului este ridicat ca urmare a secreției crescute de LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la producerea menstruației contribuie vasodilatația și scăderea nivelului hormonilor ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în faza proliferativă a ciclului menstrual are loc dezvoltarea foliculilor ovarieni și formarea glandelor tubulare uterine",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "oogeneza începe în timpul vieții intrauterine, prima etapă fiind meioza II, în urma căreia rezultă primul globul polar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oocitul secundar, care este eliberat la ovulație, se găsește în anafaza II a celei de-a doua diviziuni meiotice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oocitele primare se găsesc la pubertate în profaza I a primei diviziuni meiotice",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "la pubertate se găsesc aproximativ 2 milioane de oocite primare, care își vor finaliza prima diviziune meiotică odată ce hipotalamusul începe să secrete hormonul inhibitor de gonadotropină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "prolactina secretată de hipotalamus stimulează secreția laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonul foliculostimulant, secretat de hipofiză, stimulează producția de estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "GnRH, secretat de hipofiză, stimulează producția de progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "oxitocina secretată de hipofiză stimulează eliberarea laptelui",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în producerea ovulației intervine FSH-ul secretat de hipotalamus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "foliculii primari se găsesc în corticala ovarului și conțin un oocit primar și antrul folicular",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul alb rămâne activ aproximativ 12 zile și produce cantități mari de progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la ovulație este eliminat din ovar un oocit primar, care este înconjurat de corona radiata",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul galben provine din corpul alb, care secretă progesteron și estrogen",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "primul și al doilea globul polar degenerează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "meioza I se definitivează la pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primul globul polar se formează la pubertate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "al doilea globul polar se formează doar dacă sunt prezenți spermatozoizii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "celula care rezultă la finalul celei de-a doua diviziuni meiotice a ovogoniei este diploidă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "etapa cu 8 celule, care rezultă în urma proceselor de segmentare a zigotului, se găsește în cavitatea uterină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "morula este o structură care presupune transformarea zigotului, în urma unui proces de meioză, în 16 sfere unicelulare solide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zigotul ajunge în uter în ziua a 5-a după ovulație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "blastocitul este structura embrionară care se implantează la nivelul trompei uterine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "etapa cu două celule, care rezultă în urma proceselor de segmentare a zigotului, se găsește în trompa uterină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți ordinea corectă a structurilor și proceselor implicate în procesul de fecundare:\u003cbr\u003e\n1. morulă, 2. blastocist, 3. capacitația spermatozoizilor, 4. zigot, 5. nidația, 6. etapa cu 2 celule, 7. etapa cu 4 celule, 8. etapa cu 8 celule",
+        "answers":  [
+                        {
+                            "text":  "3-4-6-7-8-1-2-5",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2-4-6-7-8-1-3-5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5-4-6-7-8-1-3-2",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3-1-6-7-8-1-2-5",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3-4-1-7-8-6-2-5",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "morula finalizează procesul de nidație în aproximativ 5 zile de la fecundație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capacitația este un proces prin care sunt eliberate enzimele din piesa intermediară a spermatozoidului, făcând posibilă astfel fecundația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "placenta este un organ exocrin, producând estrogen și progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după fecundare se formează zigotul, care în etapa imediat următoare suferă procese de segmentare ce duc la formarea blastocistului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capacitația are loc în timp ce spermatozoizii parcurg tractul genital feminin",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "ochii fătului se deschid în luna a cincea de gestație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "parturiția este un proces în care sunt implicate prostaglandinele și oxitocina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "punctele de osificare la nivelul scheletului cartilaginos sunt vizibile în luna a șaptea de dezvoltare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în 5% din cazuri, în timpul nașterii, primul segment care apare este capul copilului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "primele mișcări fetale sunt percepute începând cu luna a treia de sarcină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă cu privire la cordonul ombilical:",
+        "answers":  [
+                        {
+                            "text":  "face legătura între placentă și cavitatea corionică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține două vene ombilicale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este vizibil începând cu luna a șaptea",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conține o arteră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă gaze și nutrienți",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "pentru ultimele șase săptămâni de dezvoltare, fătul va prezenta sacul vitelin cuprins de membrana amniotică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din membrana amniotică se dezvoltă vilozitățile coriale care intră în structura placentei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "membrana corionică delimitează o cavitate din interiorul embrionului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alantoida contribuie la formarea cordonului ombilical și a vaselor de sânge ombilicale",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glanda care sintetizează hormonul de creștere se dezvoltă din endoderm",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "organele tractului genital feminin sunt cuprinse într-un pliu al pericardului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompele uterine se întind de-a lungul limitei superioare a ligamentului larg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompele uterine se deschid în cavitatea pelviană, lateral de ovare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gameții includ spermatozoizii și ovulele",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gameții se unesc în procesul fecundației, formând zigotul",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în producerea ovulației este implicat LH-ul hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarele produc ovule și hormoni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarul conține grupuri de celule care formează foliculi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fiecare ovar este susținut de o pereche de ligamente, numite ligamentul ovarian și ligamentul suspensor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarele sunt situate anterior de vezica urinară",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "corpus luteum secretă hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "oocitele se maturează în exteriorul foliculului ovarian",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarele secretă în special testosteron și progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "trompele uterine sunt situate de-a lungul marginii inferioare a ligamentului larg",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "imediat după ovulație, foliculul se reorganizează și devine corp alb",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri despre trompele uterine sunt adevărate, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "este locul fecundației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este nevoie de 3–4 zile pentru ca un ovul să treacă din infundibul în uter",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "măsoară aproximativ 12,5 cm lungime",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "infundibulul are numeroase prelungiri numite fimbrii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ampula este situată distal de infundibul și se deschide în cavitatea uterină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "uterul este situat paramedian, în porțiunea posterioară a cavității pelviene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "perimetrul este compus din strat funcțional și strat bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul este situat sub vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "miometrul este alcătuit din mușchi netezi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "istmul uterin se continuă cu fundul uterin",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Pe o secțiune sagitală prin bazin se observă că:",
+        "answers":  [
+                        {
+                            "text":  "rectul este situat posterior de uter",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trompa uterină este situată în partea inferioară a uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uterul este situat anterior de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovarul este situat anterior de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uretra este situată posterior față de vagin",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "organele genitale externe feminine se mai numesc vulvă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labiile mari conțin glande ce secretă un fluid care le lubrifiază suprafața internă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "labiile mari acoperă parțial labiile mici și structurile vestibulului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "clitorisul este o masă de țesut erectil care, în mod normal, proemină în vestibul, posterior de orificiul vaginal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mons pubis este situat în fața simfizei pubiene",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "secreția lactată și ejecția laptelui sunt controlate de prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția lactată este controlată de un hormon al hipofizei posterioare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "areola este înconjurată de mamelon și reprezintă zona de confluență a ductelor mamare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pielea din jurul mamelonului are o culoare mai deschisă decât pielea din jur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ejecția laptelui este controlată de oxitocină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele enunțuri sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "în faza menstruală, nivelul sanguin al estrogenilor și progesteronului este mare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în faza secretorie a ciclului, corpul galben secretă cantități mari de estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în faza proliferativă a ciclului, aportul sanguin la nivelul endometrului crește",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ciclul menstrual durează aproximativ 16 zile",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovulația are loc în a 6-a zi a ciclului menstrual",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Identificați afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "între zilele 6–14 ale ciclului se dezvoltă foliculii ovarieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la menopauză, ciclurile menstruale sunt absente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prima menstruație se numește menarhă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul galben nu secretă hormoni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "menstra este alcătuită din stratul funcțional al endometrului, secreții glandulare, mucus și sânge",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă privind desfășurarea ciclului menstrual:",
+        "answers":  [
+                        {
+                            "text":  "creșterea aportului sanguin și formarea de glande endometriale caracterizează faza secretorie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovulația are loc între faza proliferativă și cea secretorie",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "dacă fecundația nu a avut loc, corpul galben se dezvoltă sub acțiunea gonadotropinei corionice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "faza proliferativă urmează fazei secretorii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în faza proliferativă, nivelul estrogenilor și al progesteronului scade",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile false:\u003cbr\u003e\n1. GnRH este sintetizat de glanda hipofiză; 2. prolactina este sintetizată de hipotalamus; 3. estrogenii sunt sintetizați de foliculul ovarian; 4. FSH este sintetizat de hipofiză",
+        "answers":  [
+                        {
+                            "text":  "1 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "4",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1 și 2",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "1, 2 și 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "2 și 4",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "fornixul se găsește la locul de deschidere al colului uterin în vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vestibulul include deschiderea vaginului și a uretrei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ligamentul larg se fixează pe pereții anteriori și pe planșeul cavității pelviene",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "înainte de debutul activității sexuale, himenul blochează parțial sau complet intrarea în vagin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția laptelui este controlată de prolactină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt false, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "placenta ia naștere din membrana amniotică a uterului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "după ce a avut loc implantarea, este prezent în sânge hormonul hCG",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "implantarea blastocistului are loc la 15 zile de la fecundație",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stabilirea sexului embrionului este realizată de tipul de cromozomi prezenți în ovulul fecundat",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nucleul zigotului are 23 de cromozomi",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Un folicul ovarian matur:",
+        "answers":  [
+                        {
+                            "text":  "conține un globul polar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează în aproximativ 14 zile",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "migrează din medulară în corticala ovarului în timpul ovulației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este eliberat direct în uter în timpul ovulației",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se găsește într-o cavitate fără lichid numită antru",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Oocitul secundar:",
+        "answers":  [
+                        {
+                            "text":  "înainte de naștere intră în faza I a diviziunii meiotice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este prezent la naștere în ovar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se oprește în metafaza II a meiozei II",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se mai numește oogonie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la pubertate încheie prima fază a mitozei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "oocitul matur este eliberat în cavitatea peritoneală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "GnRH stimulează producerea de FSH și LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovulația are loc aproximativ în ziua a 14-a, fiind determinată de o creștere bruscă a secreției de FSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "foliculii primari sunt prezenți în ovarele femeii încă de la naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele Bartholin și glandele Skene lubrifiază vaginul în timpul actului sexual",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Din momentul formării placentei:",
+        "answers":  [
+                        {
+                            "text":  "se formează corpul galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aceasta devine și organ endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se formează corpul alb",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scăderea nivelului hormonilor ovarieni determină vasoconstricția, iar în lipsa aportului sanguin adecvat, celulele endometriale încep să se necrozeze",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul galben continuă să producă oxitocină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "pentru a se produce fecundația, ovulul trebuie capacitat prin fragilizarea membranei celulare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "din morulă ia naștere blastocistul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "blastocistul este structura care se implantează la nivelul peretelui uterin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "din ectoderm se dezvoltă sistemul nervos central",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "zigotul suferă un proces de segmentare, sau mitoză fără creștere celulară, pentru a forma morula",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă despre oocitul secundar:",
+        "answers":  [
+                        {
+                            "text":  "se formează odată cu un globul polar haploid",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este o celulă diploidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu va constitui ovulul matur",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are 46 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rămâne blocat în profaza I a meiozei I",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre corpus luteum, următoarele afirmații sunt corecte, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "produce cantități mari de progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rămâne activ aproximativ 12 zile, după care, dacă nu are loc fecundația, el degenerează",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se mai numește corp galben",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se formează din celulele foliculare din ovar, sub acțiunea LH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se transformă în corp alb dacă intervine fecundația",
+                            "isCorrect":  true
+                        }
+                    ]
+    }
+]

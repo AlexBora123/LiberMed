@@ -1,0 +1,1502 @@
+﻿[
+    {
+        "question":  "Nivelul calcemiei este influențat de următoarele substanțe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calciferol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "În imediatul contact cu medulosuprarenala se află zona corticosuprarenalei:",
+        "answers":  [
+                        {
+                            "text":  "reticulată",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fasciculată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organizată în șiruri celulare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glomerulară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "organizată în cordoane celulare",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipofuncția tiroidiană nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "intoleranță la cald",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "țesuturi îmbibate cu un edem mucos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la copilul mic produce o încetinire a dezvoltării somatice și psihice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piele îngroșată",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procese energetice reduse",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Principalul rol al glandelor endocrine este:",
+        "answers":  [
+                        {
+                            "text":  "este controlat de sistemul nervos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rolul de a integra diferitele organe în ansamblul funcțiilor organismului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are rolul de a regla pe cale umorală activitatea diferitelor organe",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "reglarea metabolismului celular",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este conceput ca un sistem anatomo-funcțional complex",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neurosecrețiile pot fi următoarele substanțe, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "ocitocină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasopresină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasotocină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melanină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "somatostatină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dacă este afectat sistemul vascular port hipotalamo-hipofizar, va fi influențată secreția unuia dintre următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "MSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți hormonii cu efect anabolizant proteic:",
+        "answers":  [
+                        {
+                            "text":  "hormonul timic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasotocină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmațiile reale referitoare la sindromul Cushing:",
+        "answers":  [
+                        {
+                            "text":  "hipotensiune arterială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea secreției de hormon adrenocorticotrop",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "scădere în greutate",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipoglicemie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "retenție masivă de sare și apă",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Scăderea secreției sudoripare depinde de:",
+        "answers":  [
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasotocină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul tubului digestiv pot acționa următorii hormoni, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tahicardia poate fi acțiunea unuia dintre următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tirozină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "norepinefrină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți acțiunea asupra metabolismului glucidic, la nivelul țesutului adipos, a insulinei:",
+        "answers":  [
+                        {
+                            "text":  "crește glicoliza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă gluconeogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește glicogenogeneza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește sinteza enzimelor lipogenetice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește sinteza de glicerol",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Modalitățile prin care PTH determină creșterea calcemiei sunt următoarele, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "stimulează reabsorbția tubulară a calciului în nefronul distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă reabsorbția tubulară a fosfaților anorganici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "este rezultatul activării osteoclastelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "crește absorbția intestinală a calciului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "nu există nicio excepție",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nivelul natremiei nu poate fi influențat de:",
+        "answers":  [
+                        {
+                            "text":  "boala Conn",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Addison",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "acțiunea unuia dintre hormonii secretați de glanda tiroidă",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Unul dintre următorii hormoni nu este produs la nivelul unei glande endocrine care are epiteliu secretor organizat în cordoane celulare:",
+        "answers":  [
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "TSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția lactată nu este influențată de:",
+        "answers":  [
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "LTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ocitocină",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Acromegalia nu se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "creșterea cordului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "talie de peste 2 m",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "creșterea limbii",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea maxilarului superior",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "alungirea exagerată a picioarelor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația reală:",
+        "answers":  [
+                        {
+                            "text":  "întunericul inhibă ovulația, prin creșterea secreției de melatonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "timusul este o glandă cu structură mixtă, formată din epiteliu secretor exocrin, eliminând celule limfoformatoare de tip T, și endocrin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactina este capabilă să prevină ovulația, deoarece crește gradat, atingând maximul la naștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "excesul de insulină provoacă compromiterea morfo-funcțională a unor țesuturi și organe de importanță vitală, similar hipersecreției de glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile sunt corecte",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Reglarea umorală a secreției hormonale nu se realizează la nivelul următoarelor glande:",
+        "answers":  [
+                        {
+                            "text":  "MSR",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testicul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "CSR",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovar",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii care nu influențează secreția biliară sunt:",
+        "answers":  [
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalină",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți hormonii care produc hiperglicemie, prin glicogenoliză:",
+        "answers":  [
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormoni tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii catabolizanți proteici sunt:",
+        "answers":  [
+                        {
+                            "text":  "cortizol – la nivel hepatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol – la nivelul mușchilor scheletici",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul marginii superioare a pancreasului se observă:",
+        "answers":  [
+                        {
+                            "text":  "trunchiul celiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "a. splenică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prima porțiune a duodenului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "v. splenică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Insulina are efect anabolizant glucidic prin următoarele acțiuni:",
+        "answers":  [
+                        {
+                            "text":  "glicogenogeneză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "crește transportul intracelular de glucoză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glicoliză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lipogeneză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii care influențează sinapsele, prin dezvoltarea normală a acestora, sunt:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În reacția de adaptare a organismului în fața diferitelor agresiuni interne și externe, un rol important îl au următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Contracția mușchilor netezi depinde de următorii hormoni, în mod obișnuit:",
+        "answers":  [
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormoni tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calciferol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nivelul de glicerol crește sub acțiunea următorilor hormoni:",
+        "answers":  [
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hipocalcemia:",
+        "answers":  [
+                        {
+                            "text":  "stimulează secreția de PTH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "inhibă secreția de PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibă secreția de calcitonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "stimulează secreția de calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tahicardia poate să apară în caz de:",
+        "answers":  [
+                        {
+                            "text":  "hipersecreție de insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sindrom Cushing",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Addison",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "boala Basedow",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Răspunsul imun poate fi influențat de următorii hormoni, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "glucocorticoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vasotocină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul timic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Compoziția urinei poate fi influențată de următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "renină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritropoetină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți următoarele structuri cu secreție endocrină temporară:",
+        "answers":  [
+                        {
+                            "text":  "hipofiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "timus",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epifiza",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "placenta",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Creșterea secreției salivare se poate datora acțiunii următorilor hormoni:",
+        "answers":  [
+                        {
+                            "text":  "norepinefrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți substanțele implicate în promptitudinea răspunsului unui reflex implicat în menținerea poziției corpului:",
+        "answers":  [
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormonii care pot acționa la nivelul colonului sunt:",
+        "answers":  [
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nervii simpatici pot influența secreția următorilor hormoni:",
+        "answers":  [
+                        {
+                            "text":  "epinefrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "triiodotironină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Proteoliza este influențată de:",
+        "answers":  [
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Debitul respirator depinde de următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "adrenalină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tiamină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Sinteza de trigliceride poate avea loc în următoarele celule:",
+        "answers":  [
+                        {
+                            "text":  "hepatocit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "enterocit",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule conjunctive aparținând unui tip de țesut conjunctiv moale, ce se poate găsi și în afara durei mater",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "celule de la nivelul coapselor, la sexul feminin, începând cu pubertatea",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Neurosecrețiile regiunii mediane hipotalamice controlează secreția următorilor hormoni, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "prolactină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ocitocină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Epiteliul secretor de tip mixt, organizat în cordoane celulare, se poate întâlni la nivelul următoarelor glande:",
+        "answers":  [
+                        {
+                            "text":  "tiroidă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lob anterior hipofizar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ovar",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "paratiroide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți hormonii care acționează asupra oaselor:",
+        "answers":  [
+                        {
+                            "text":  "estrogenii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "La nivelul sistemului nervos pot acționa următorii hormoni, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Mineralizarea osoasă poate fi influențată de următorii hormoni, cu excepția:",
+        "answers":  [
+                        {
+                            "text":  "tocoferol",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonul timic",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cantitatea cea mai mare de apă reabsorbită tubular, sub acțiunea ADH-ului, este la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "glandelor colice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tub colector",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glandelor salivare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tub contort distal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția salivară depinde de:",
+        "answers":  [
+                        {
+                            "text":  "aldosteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nucleul dorsal al vagului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ADH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "fibrele simpatice preganglionare, cu originea în primii ganglioni ai lanțului latero-vertebral",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hormoni digestivi nu pot fi:",
+        "answers":  [
+                        {
+                            "text":  "renină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "eritropoetină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistokinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Cantitatea cea mai mare a insulinei, imediat după secreție, poate fi la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "hepatocitului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesutului adipos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "venei porte",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "trunchiului celiac",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Dezvoltarea țesutului glandular al glandei mamare depinde de:",
+        "answers":  [
+                        {
+                            "text":  "ocitocină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "progesteron",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "LTH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Acțiunea LH-ului la sexul masculin realizează:",
+        "answers":  [
+                        {
+                            "text":  "stimulează dezvoltarea scheletului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția celulelor interstițiale Leydig",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ovulația",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "stimulează secreția de androgeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Motilitatea intestinală depinde de următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "săruri biliare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "colecistokinină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epinefrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Inhibiția corticală este realizată de următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "vasotocina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii tiroidieni",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "noradrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "adrenalina",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmații ireale:",
+        "answers":  [
+                        {
+                            "text":  "majoritatea efectelor STH-ului se realizează indirect, prin acțiunea unui sistem de factori de creștere",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hipotalamusul controlează și reglează secreția hipofizei, iar prin intermediul acesteia coordonează în cea mai mare parte activitatea sistemului endocrin",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "tractul nervos hipotalamo-hipofizar este format din axoni ai unor neuroni multipolari, similar tractului optic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lobul posterior hipofizar este o lamă simplă epitelială, aderentă lobului intermediar",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Hiposecreția de tireostimulină poate determina:",
+        "answers":  [
+                        {
+                            "text":  "poate fi urmarea prezenței unor substanțe chimice oxidante, numite gușogene, în alimente sau în apa de băut",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "țesuturile sunt îmbibate cu un edem, similar celui din boala Conn",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea metabolismului bazal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "apare senzația de frig",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Volumul bătaie variază indirect, în funcție de:",
+        "answers":  [
+                        {
+                            "text":  "tiroxină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "insulină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Activitatea secretorie a hipotalamusului mijlociu depinde de:",
+        "answers":  [
+                        {
+                            "text":  "stres",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ritmul cardiac",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "nivelul sangvin al cortizolului",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "aferențe de la receptori",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Secreția gastrică este influențată de următorii hormoni:",
+        "answers":  [
+                        {
+                            "text":  "gastrină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "cortizol",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glucagon",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acetilcolină",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Metabolismul mineral este influențat de:",
+        "answers":  [
+                        {
+                            "text":  "STH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "melatonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "PTH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "calcitonină",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Nivelul secretor al FSH-ului poate fi influențat de:",
+        "answers":  [
+                        {
+                            "text":  "GRH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "progesteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "estrogeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "testosteron",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]

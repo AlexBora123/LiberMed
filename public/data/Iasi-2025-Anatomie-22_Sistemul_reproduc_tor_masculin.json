@@ -1,0 +1,752 @@
+﻿[
+    {
+        "question":  "Alegeți afirmația falsă referitoare la testicule:",
+        "answers":  [
+                        {
+                            "text":  "la nivelul lor, în tubii drepți, are loc spermatogeneza",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "se dezvoltă în timpul vieții fetale în apropierea rinichilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se dezvoltă în timpul vieții fetale în cavitatea abdominală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "până la sfârșitul lunii a VII-a de sarcină, ele coboară în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coboară în scrot, traversând musculatura abdominală",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre veziculele seminale se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "secreția lor reprezintă 30% din volumul lichidului seminal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "sunt organe nepereche",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înconjoară uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "fluidul secretat asigură nutriția spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă și hormoni (testosteron)",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la dezvoltarea testiculelor, se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "are loc în perioada fetală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "după luna a șaptea de sarcină, testiculele încep să coboare în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se numește criptorhidie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "presupune traversarea musculaturii toracice și localizarea lor în scrot",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Referitor la sistemul reproducător masculin este adevărat că:",
+        "answers":  [
+                        {
+                            "text":  "celulele interstițiale fac parte din epiteliul tubilor seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimul este locul unde spermatozoizii devin mobili",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "mușchiul dartos este localizat în straturile superficiale ale pielii scrotului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "pe măsură ce testiculul traversează peretele abdominal, el nu este însoțit de nervi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În compoziția lichidului spermatic nu intră:",
+        "answers":  [
+                        {
+                            "text":  "secreția alcalină a glandelor bulbouretrale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția acidă a prostatei",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția alcalină a veziculelor seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția veziculelor seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "glanda prostatică este o glandă unică",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezicula seminală înconjoară uretra",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata prezintă fibre musculare striate cu rol de suport",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "secreția epididimului și a prostatei prezintă caracter acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală se deschide între canalul eferent și canalul ejaculator",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Caracterele sexuale secundare sunt determinate în mod direct de către:",
+        "answers":  [
+                        {
+                            "text":  "hormonii gonadotropi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "FSH și LH în prezența GnRH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "hormonii androgeni",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "hormonii secretați de hipofiză",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatogeneza:",
+        "answers":  [
+                        {
+                            "text":  "începe în lumenul tubului seminifer",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se finalizează cu diviziunea meiotică a spermatidelor care devin spermatozoizi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este stimulată de FSH",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "începe prin diviziunea meiotică a spermatogoniilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "se finalizează în prima fază a meiozei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre etapele meiozei din cursul procesului de spermatogeneză se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "rezultă spermatogonii din prima fază a meiozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "citokineza se produce doar în faza I a meiozei",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "telofaza II – se formează două celule cu câte 23 de cromozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "profaza I – cromozomii omologi formează o tetradă în cadrul complexului sinaptonemal",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "anafaza I – centromerii cromozomilor duplicați se divid",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În timpul spermatogenezei:",
+        "answers":  [
+                        {
+                            "text":  "spermatocitele secundare, celule diploide, devin spermatozoizi, celule haploide",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au loc două diviziuni mitotice: I și II",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "în anafaza I, centromerii cromozomilor duplicați se divid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "au loc diviziuni mitotice, în urma cărora spermatidele produc spermatocitele primare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "procesele din profaza I asigură variabilitatea genetică",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți asociația corectă dintre componentele unui spermatozoid și caracteristicile sale:",
+        "answers":  [
+                        {
+                            "text":  "coada – formată din filamente groase acoperite de membrană celulară",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gâtul – foarte lung",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "cap – rotund, conține microtubuli",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul – cu organite celulare (ribozomi)",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piesa intermediară – cu mitocondrii dispuse în stratul intern",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația falsă:",
+        "answers":  [
+                        {
+                            "text":  "scrotul conține vezicula seminală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "vezicula seminală se găsește posterior de vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală se găsește anterior de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent străbate canalul inghinal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata se găsește inferior de vezica urinară",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Selectați afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "rețeaua testiculară se continuă cu ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "înainte de a ajunge la glanda bulbouretrală, epididimul prezintă o porțiune dilatată numită ampulă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "piesa intermediară din structura spermatozoidului conține mitocondrii",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "acrozomul, situat la nivelul piesei intermediare a spermatozoidului, conține hormoni cu rol în fertilizare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "scrotul este situat deasupra perineului și posterior de anus",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "În constituția căilor sistemului reproducător masculin nu intră:",
+        "answers":  [
+                        {
+                            "text":  "uretra peniană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vas deferens",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "epididimul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rete testis",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele bulbouretrale",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți toate afirmațiile corecte:\u003cbr\u003e\n1. spermatozoizii sunt produși în epididim;\u003cbr\u003e\n2. vas deferens transportă spermatozoizii spre epididim;\u003cbr\u003e\n3. mușchiul dartos se găsește la nivelul scrotului;\u003cbr\u003e\n4. secreția veziculei seminale conține prostaglandine;\u003cbr\u003e\n5. uretra membranoasă primește secrețiile glandelor bulbouretrale;\u003cbr\u003e\n6. uretra peniană străbate planșeul muscular al cavității pelvine",
+        "answers":  [
+                        {
+                            "text":  "1, 2, 3",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "1, 4, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "5, 6",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "3, 4",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "2, 4, 5",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "vezicula seminală înconjoară uretra peniană în care se deschide ductul ejaculator",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda prostatică este o glandă unică, care este situată posterior față de rect",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezicula seminală contribuie la nutriția spermatozoizilor prin secreția de fructoză",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secreția epididimului și a prostatei prezintă caracter acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata este străbătută de uretră și prezintă fibre musculare striate cu rol de suport",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Tubii seminiferi:",
+        "answers":  [
+                        {
+                            "text":  "se unesc pentru a forma rete testis",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "secretă un lichid alcalin",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "conțin celule interstițiale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "produc hormoni sexuali masculini",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Anafaza II din cursul spermatogenezei se caracterizează prin:",
+        "answers":  [
+                        {
+                            "text":  "formarea complexului sinaptonemal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "centromerii se clivează",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "gruparea cromozomilor în placa ecuatorială",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "rezultă 4 celule fiice",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "are loc condensarea cromozomilor",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Componentele unui spermatozoid sunt reprezentate de:",
+        "answers":  [
+                        {
+                            "text":  "piesa intermediară ce conține preponderent ribozomi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "capul, format dintr-un nucleu diploid și acrozom",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coada, formată din filamente subțiri înconjurate de un înveliș membranos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "gâtul, care se continuă cu coada spermatozoidului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți varianta corectă:",
+        "answers":  [
+                        {
+                            "text":  "mărirea veziculei seminale poate îngreuna urinarea la vârstnici",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coborârea testiculelor în scrot se numește criptorhidie",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "un hormon care favorizează sinteza de testosteron este FSH",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "lichidul produs de vezicula seminală și glanda prostatică este acid",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul care pleacă de la testicule și trece prin canalul inghinal în cavitatea abdominală se numește duct deferent",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "veziculele seminale sunt situate medial față de ampula ductului deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "corpul cavernos al penisului este traversat de uretra peniană",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "porțiunea membranoasă a uretrei traversează plafonul cavității pelvine",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "albugineea trimite în profunzime septuri care delimitează lobulii testiculari constituiți din canalele eferente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul deferent încrucișează ureterul în drumul său spre baza vezicii urinare",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Alegeți afirmația corectă:",
+        "answers":  [
+                        {
+                            "text":  "gubernaculul are rol în coborârea testiculului, care are raport direct posterior cu glanda bulbouretrală",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata este o glandă unică situată deasupra vezicii seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glandele bulbouretrale sunt situate inferior de prostată și se deschid în uretra prostatică",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductul ejaculator se deschide în uretra peniană și eliberează conținutul în uretră",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "toate afirmațiile de mai sus sunt false",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre scrot nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "conține mușchiul dartos",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este împărțit în două compartimente",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este o structură sacciformă",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prezintă o proeminență numită rafeu",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este situat posterior de anus",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre canalul inghinal nu se poate afirma că:",
+        "answers":  [
+                        {
+                            "text":  "este un punct de rezistență slabă a peretelui abdominal",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este străbătut de cordonul spermatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi locul prin care poate protruziona o structură a cavității abdominale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "poate fi locul de producere al herniilor inghinale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "leagă compartimentele scrotului de cavitatea posterioară a corpului",
+                            "isCorrect":  true
+                        }
+                    ]
+    },
+    {
+        "question":  "Rețeaua testiculară se continuă în afara testiculului cu:",
+        "answers":  [
+                        {
+                            "text":  "ductul deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubii seminiferi",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "canalele eferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "epididimul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "ductele ejaculatorii",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Spermatidele rezultă din diviziunea:",
+        "answers":  [
+                        {
+                            "text":  "spermatocitelor primare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatogoniilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "spermatocitelor secundare",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "spermatozoizilor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "niciun răspuns corect",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Testosteronul nu are rol în:",
+        "answers":  [
+                        {
+                            "text":  "sinteza proteinelor",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "creșterea masei musculare",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "inhibarea maturării spermatozoizilor",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "producerea caracterelor sexuale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "coborârea testiculelor în scrot",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Vezicula seminală are raporturi directe cu următoarele structuri anatomice, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "rectul",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "glanda bulbouretrală",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ampula ductului deferent",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "vezica urinară",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostata",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Celulele sustentaculare se găsesc la nivelul:",
+        "answers":  [
+                        {
+                            "text":  "uretrei membranoase",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "tubilor seminiferi",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "veziculei seminale",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "uretrei peniene",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "prostatei",
+                            "isCorrect":  false
+                        }
+                    ]
+    },
+    {
+        "question":  "Despre epididim se pot afirma următoarele, cu o excepție:",
+        "answers":  [
+                        {
+                            "text":  "are raport cu marginea posterioară a testiculului",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "la nivelul său sunt resorbiți spermatozoizii deteriorați",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "transportă spermatozoizii spre canalele eferente",
+                            "isCorrect":  true
+                        },
+                        {
+                            "text":  "ajustează compoziția lichidului spermatic",
+                            "isCorrect":  false
+                        },
+                        {
+                            "text":  "este locul unde spermatozoizii devin mobili",
+                            "isCorrect":  false
+                        }
+                    ]
+    }
+]
