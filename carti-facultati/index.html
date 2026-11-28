@@ -317,8 +317,7 @@
 
       <!-- Question -->
       <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6 dark:border-slate-800 dark:bg-slate-900">
-        <p class="text-xs font-semibold uppercase tracking-widest text-osi">Întrebarea <span x-text="quizIdx+1"></span></p>
-        <p class="mt-3 text-lg font-semibold leading-relaxed" x-text="currentQuestion?.question"></p>
+         <p class="mt-3 text-lg font-semibold leading-relaxed" x-text="currentQuestion?.question"></p>
       </div>
 
       <!-- Answers -->
@@ -333,15 +332,26 @@
               x-text="'ABCDE'[i]"></span>
             <span class="flex-1 text-sm leading-relaxed" x-text="ans.text"></span>
             <!-- Icons after answer -->
-            <template x-if="quizAnswered && ans.isCorrect">
-              <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-emerald-500"><use href="#i-check"/></svg>
-            </template>
-            <template x-if="quizAnswered && quizSelected.includes(i) && !ans.isCorrect">
-              <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-red-500"><use href="#i-x"/></svg>
-            </template>
-            <template x-if="quizAnswered && !quizSelected.includes(i) && ans.isCorrect">
-              <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-red-500"><use href="#i-x"/></svg>
-            </template>
+            <!-- Răspuns corect selectat: check verde -->
+<template x-if="quizAnswered && ans.isCorrect && quizSelected.includes(i)">
+  <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-emerald-500">
+    <use href="#i-check"/>
+  </svg>
+</template>
+
+<!-- Răspuns corect neselectat: check roșu -->
+<template x-if="quizAnswered && ans.isCorrect && !quizSelected.includes(i)">
+  <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-red-500">
+    <use href="#i-check"/>
+  </svg>
+</template>
+
+<!-- Răspuns greșit selectat: X roșu -->
+<template x-if="quizAnswered && !ans.isCorrect && quizSelected.includes(i)">
+  <svg class="ico mt-0.5 h-5 w-5 shrink-0 text-red-500">
+    <use href="#i-x"/>
+  </svg>
+</template>
           </button>
         </template>
       </div>
@@ -790,27 +800,43 @@ Alpine.data('app', () => ({
   },
 
   // ── Answer CSS ────────────────────────────────────
-  ansClass(ans, i) {
-    if (!this.quizAnswered) {
-      return this.quizSelected.includes(i)
-        ? 'border-sky-500 bg-sky-50 dark:bg-sky-950'
-        : ''
-    }
-    if (ans.isCorrect) return 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950'
-    if (this.quizSelected.includes(i)) return 'border-red-500 bg-red-50 dark:bg-red-950'
-    return 'opacity-40'
-  },
+ ansClass(ans, i) {
+  if (!this.quizAnswered) {
+    return this.quizSelected.includes(i)
+      ? 'border-sky-500 bg-sky-50 dark:bg-sky-950'
+      : ''
+  }
+
+  if (ans.isCorrect && this.quizSelected.includes(i))
+    return 'border-emerald-500 bg-emerald-50 dark:bg-emerald-950'
+
+  if (ans.isCorrect && !this.quizSelected.includes(i))
+    return 'border-red-500 bg-red-50 dark:bg-red-950'
+
+  if (this.quizSelected.includes(i))
+    return 'border-red-500 bg-red-50 dark:bg-red-950'
+
+  return 'opacity-40'
+},
 
   letterClass(ans, i) {
-    if (!this.quizAnswered) {
-      return this.quizSelected.includes(i)
-        ? 'border-sky-500 bg-sky-500 text-white'
-        : 'border-slate-300 text-slate-500 group-hover:border-osi group-hover:text-osi dark:border-slate-600'
-    }
-    if (ans.isCorrect) return 'border-emerald-500 bg-emerald-500 text-white'
-    if (this.quizSelected.includes(i)) return 'border-red-500 bg-red-500 text-white'
-    return 'border-slate-200 text-slate-400 dark:border-slate-700'
-  },
+  if (!this.quizAnswered) {
+    return this.quizSelected.includes(i)
+      ? 'border-sky-500 bg-sky-500 text-white'
+      : 'border-slate-300 text-slate-500 group-hover:border-osi group-hover:text-osi dark:border-slate-600'
+  }
+
+  if (ans.isCorrect && this.quizSelected.includes(i))
+    return 'border-emerald-500 bg-emerald-500 text-white'
+
+  if (ans.isCorrect && !this.quizSelected.includes(i))
+    return 'border-red-500 bg-red-500 text-white'
+
+  if (this.quizSelected.includes(i))
+    return 'border-red-500 bg-red-500 text-white'
+
+  return 'border-slate-200 text-slate-400 dark:border-slate-700'
+},
 
   // ── Progress ──────────────────────────────────────
   progressKey(facId, book, chapter) {
