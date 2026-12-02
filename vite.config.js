@@ -7,7 +7,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(process.cwd(), 'index.html'),
-        despre: resolve(process.cwd(), 'despre/index.html'),
         cartiFacultati: resolve(process.cwd(), 'carti-facultati/index.html'),
       },
     },
